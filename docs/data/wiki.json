@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -606,9 +606,30 @@
     "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
     "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
     "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.19"
+    "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
   ],
   "entries": [
+    {
+      "id": "2026-11-29-513c7c66a31d",
+      "date": "2026-11-29",
+      "title": "Ollama v0.40.20-rc0が公開、llama-serverを更新",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "category": "フロントエンド・ランタイム",
+      "priority": "中",
+      "summary": "ローカルLLMランタイムのOllamaがバージョンv0.40.20-rc0を公開しました。今回のリリースでは、内部で使用しているllama-serverのバージョンアップが行われています。",
+      "impact": "llama.cppベースのバックエンド更新により、最新の量子化モデルや対応ハードウェアでのパフォーマンスおよび互換性の向上が期待されます。",
+      "details": "Ollamaの公式GitHubリポジトリにおいて、v0.40.20-rc0（Release Candidate）が公開されました。主な変更点として、バックエンドのllama-serverコンポーネントがアップデートされています。現時点ではリリース候補版であり、正式リリースに向けた動作検証やバグ修正が含まれる見込みです。ローカル環境での推論安定性や最新モデルへの追従を目的として利用されます。",
+      "tags": [
+        "Ollama",
+        "GitHub Release"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-11-28-27d290073f8a",
       "date": "2026-11-27",
