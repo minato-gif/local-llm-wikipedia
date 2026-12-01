@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-01"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -607,9 +607,32 @@
     "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
     "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
     "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+    "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "https://mistral.ai/news/mistral-multimodal-embed/"
   ],
   "entries": [
+    {
+      "id": "2026-12-01-4d4917285cbc",
+      "date": "2026-11-30",
+      "title": "Mistral AI、画像・動画・多言語テキストを統合するオープンウェイト埋め込みモデル「Clipstral」を発表",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Mistral AIは、画像、動画、多言語テキストを単一の共有埋め込み空間に統合する12億パラメータのオープンウェイト埋め込みモデル「Mistral Multimodal Embed（別名：Clipstral）」を公開した。Apache 2.0ライセンスの下で重みと推論コードが提供されており、高い検索・分類性能と効率的な処理を両立している。",
+      "impact": "最大4B規模の既存モデルを凌駕する画像・動画検索性能を持ちながら、ネイティブ解像度や任意の長さに対応し、ローカル環境でのマルチモーダル検索や分類の実装を大きく効率化する。",
+      "details": "本モデルは、画像や動画クリップをネイティブ解像度やアスペクト比のまま処理し、あらゆる長さの多言語テキストを同時に埋め込むことが可能である。パラメータ数は12億と比較的軽量でありながら、より大規模なオープンウェイトモデルを上回るゼロショット検索・分類性能を実現している。Hugging Face上ではApache 2.0ライセンスで重みとコードが公開されており、ローカル環境における高度なマルチモーダル検索やベクトルデータベース構築の基盤として利用可能である。",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "マルチモーダル"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-11-29-513c7c66a31d",
       "date": "2026-11-29",
