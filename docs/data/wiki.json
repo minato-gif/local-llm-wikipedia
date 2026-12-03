@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-04"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -608,9 +608,721 @@
     "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.0",
     "https://github.com/ollama/ollama/releases/tag/v0.40.19",
     "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-    "https://mistral.ai/news/mistral-multimodal-embed/"
+    "https://mistral.ai/news/mistral-multimodal-embed/",
+    "https://openai.com/index/openai-aws-reinvent-2026/",
+    "https://mistral.ai/news/content-authenticity/",
+    "https://huggingface.co/Amida-AI/Shikigami-594B-A17B-GGUF",
+    "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-GGUF",
+    "https://mistral.ai/news/glm-5-4/",
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
   ],
   "entries": [
+    {
+      "id": "2026-12-04-8cfb2c10d0b5",
+      "date": "2026-12-02",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider. Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace . This is part of our broader partnership with AWS: helping customers put OpenAI to work in the environments they already trust. Developers can build with Astra and our other frontier models, and use Codex on Amazon Bedrock. Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks. AWS engineering teams are using Codex… Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-04-5248eaf65bb0",
+      "date": "2026-12-02",
+      "title": "Content authenticity and detection tools for generative AI transparency | Mistral",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/content-authenticity/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Mistral Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently. The feature is enabled by default in Vibe, while API and Studio users can opt in, supporting compliance with regulations like the EU AI Act. Detection tools, including an API and public verification page, help users verify content provenance, with watermarking embedded imperceptibly and metadata added to… Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral relies on two complementary, but independent techniques to achieve this: metadata and watermarking. Earlier this summer, we open-sourced a watermarking solution in close partnership with the Open Source community. We designed the solution with these partners and framewor…",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "マルチモーダル",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-04-4a57fb4dfc56",
+      "date": "2026-12-04",
+      "title": "Hugging Face: Amida-AI/Shikigami-594B-A17B-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Amida-AI/Shikigami-594B-A17B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Amida-AI/Shikigami-594B-A17B-GGUF license=apache-2.0 base_model=thinkingmachines/Inkling-2-Small architecture=不明 context_length=不明 downloads=5,186 likes=0 quantizations=TQ1, TQ2, BF16, Q4_K_M recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 2.3, \"system_ram_min_gib\": 5.0, \"system_ram_recommended_gib\": 7.5, \"full_gpu_vram_rough_gib\": 4.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 license_link: https://www.apache.org/licenses/LICENSE-2.0 base_model: - thinkingmachines/Inkling-2-Small base_model_relation: quantized tags: - gguf - moe - quantized - trellis - inkling2 - inkling2_loop --- # Shikigami-594B-A17B-GGUF [日本語](#日本語) | [English](#english) ## 日本語 [Inkling 2 Small](https://huggingface.co/thinkingmachines/Inkling-2-Small)（594B / active 17B MoE…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "trellis",
+        "gguf",
+        "moe",
+        "quantized",
+        "inkling2",
+        "inkling2_loop",
+        "license:apache-2.0",
+        "endpoints_compatible"
+      ],
+      "model_meta": {
+        "model_id": "Amida-AI/Shikigami-594B-A17B-GGUF",
+        "author": "Amida-AI",
+        "license": "apache-2.0",
+        "base_model": "thinkingmachines/Inkling-2-Small",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "trellis",
+        "downloads": 5186,
+        "likes": 0,
+        "last_modified": "2026-12-03T21:57:19.000Z",
+        "quantizations": [
+          "TQ1",
+          "TQ2",
+          "BF16",
+          "Q4_K_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 655419808,
+            "files": [
+              "mmproj-BF16.gguf"
+            ],
+            "size": "625.1 MB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2471541440,
+            "files": [
+              "dspark-Shikigami-594B-A17B-Looped-Q4_K_M-v32k.gguf",
+              "dspark-Shikigami-594B-A17B-Q4_K_M-v32k.gguf"
+            ],
+            "size": "2.3 GB"
+          },
+          {
+            "quantization": "TQ1",
+            "size_bytes": 116151420544,
+            "files": [
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00009-of-00009.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00007-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00007-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00005-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00005-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00002-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00002-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00006-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00006-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00004-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00004-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00003-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00003-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00008-of-00009.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00008-of-00008.gguf",
+              "TQ1T/Shikigami-594B-A17B-TQ1T-00001-of-00008.gguf",
+              "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00001-of-00009.gguf"
+            ],
+            "size": "108.2 GB"
+          },
+          {
+            "quantization": "TQ2",
+            "size_bytes": 158183986592,
+            "files": [
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00011-of-00011.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00004-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00004-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00006-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00006-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00007-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00007-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00002-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00002-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00005-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00005-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00008-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00008-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00010-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00010-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00003-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00003-of-00010.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00001-of-00010.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00001-of-00011.gguf",
+              "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00009-of-00011.gguf",
+              "TQ2T/Shikigami-594B-A17B-TQ2T-00009-of-00010.gguf"
+            ],
+            "size": "147.3 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2471541440,
+            "files": [
+              "dspark-Shikigami-594B-A17B-Looped-Q4_K_M-v32k.gguf",
+              "dspark-Shikigami-594B-A17B-Q4_K_M-v32k.gguf"
+            ],
+            "size": "2.3 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2471541440,
+            "files": [
+              "dspark-Shikigami-594B-A17B-Looped-Q4_K_M-v32k.gguf",
+              "dspark-Shikigami-594B-A17B-Q4_K_M-v32k.gguf"
+            ],
+            "size": "2.3 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2471541440,
+            "files": [
+              "dspark-Shikigami-594B-A17B-Looped-Q4_K_M-v32k.gguf",
+              "dspark-Shikigami-594B-A17B-Q4_K_M-v32k.gguf"
+            ],
+            "size": "2.3 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 2.3,
+          "system_ram_min_gib": 5.0,
+          "system_ram_recommended_gib": 7.5,
+          "full_gpu_vram_rough_gib": 4.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "明示あり",
+            "basis": "モデルカードにLM Studioに関する記載があります。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "高",
+            "basis": "日本語対応を示す記載があります。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 41,
+        "gguf_files": [
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00009-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 114142144,
+            "size": "108.9 MB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00011-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 114142144,
+            "size": "108.9 MB"
+          },
+          {
+            "name": "mmproj-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 655419808,
+            "size": "625.1 MB"
+          },
+          {
+            "name": "dspark-Shikigami-594B-A17B-Looped-Q4_K_M-v32k.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 1235770720,
+            "size": "1.2 GB"
+          },
+          {
+            "name": "dspark-Shikigami-594B-A17B-Q4_K_M-v32k.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 1235770720,
+            "size": "1.2 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00007-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7229721760,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00007-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7229721760,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00005-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7236135232,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00005-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7236135232,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00002-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7240106816,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00002-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7240106816,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00006-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7241385792,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00006-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7241385792,
+            "size": "6.7 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00004-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7257409760,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00004-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7257409760,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00003-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7262544192,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00003-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7262544192,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00008-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7263892608,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00008-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7263892608,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T/Shikigami-594B-A17B-TQ1T-00001-of-00008.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7287442848,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ1T-Looped/Shikigami-594B-A17B-TQ1T-Looped-00001-of-00009.gguf",
+            "quantization": "TQ1",
+            "size_bytes": 7287443232,
+            "size": "6.8 GB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00004-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7841784032,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T/Shikigami-594B-A17B-TQ2T-00004-of-00010.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7841784032,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00006-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7865906112,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T/Shikigami-594B-A17B-TQ2T-00006-of-00010.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7865906112,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00007-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7882878112,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T/Shikigami-594B-A17B-TQ2T-00007-of-00010.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7882878112,
+            "size": "7.3 GB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00002-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7895038688,
+            "size": "7.4 GB"
+          },
+          {
+            "name": "TQ2T/Shikigami-594B-A17B-TQ2T-00002-of-00010.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7895038688,
+            "size": "7.4 GB"
+          },
+          {
+            "name": "TQ2T-Looped/Shikigami-594B-A17B-TQ2T-Looped-00005-of-00011.gguf",
+            "quantization": "TQ2",
+            "size_bytes": 7899146272,
+            "size": "7.4 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 108.9 MB〜7.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Amida-AI/Shikigami-594B-A17B-GGUF」が更新されています。確認時点の指標は downloads=5,186、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは thinkingmachines/Inkling-2-Small。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は TQ1, TQ2, BF16, Q4_K_M。GGUFファイルは 41 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 108.9 MB〜7.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-04-363e34f93be1",
+      "date": "2026-12-04",
+      "title": "Hugging Face: Xylolabs/Qwen3.5-4B-Base-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Xylolabs/Qwen3.5-4B-Base-GGUF license=apache-2.0 base_model=Qwen/Qwen3.5-4B-Base architecture=不明 context_length=不明 downloads=1,093 likes=0 quantizations=Q4_K_M recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 2.59, \"system_ram_min_gib\": 5.0, \"system_ram_recommended_gib\": 7.5, \"full_gpu_vram_rough_gib\": 4.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: - Qwen/Qwen3.5-4B-Base base_model_relation: quantized library_name: gguf pipeline_tag: text-generation language: - en - ko tags: - gguf - llama-cpp - quantized - qwen3.5 - base-model --- <div align=\"center\"> <img class=\"block dark:hidden mx-auto\" src=\"https://raw.githubusercontent.com/XylolabsInc/tensix-bfp-gptq/main/assets/xylolabs-lockup.svg\" alt=\"Xylolabs\" width=\"256\" height=\"40\"> <img…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "quantized",
+        "qwen3.5",
+        "base-model",
+        "text-generation",
+        "en",
+        "ko"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/Qwen3.5-4B-Base-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen3.5-4B-Base",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 1093,
+        "likes": 0,
+        "last_modified": "2026-12-03T21:42:37.000Z",
+        "quantizations": [
+          "Q4_K_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2783446752,
+            "files": [
+              "Qwen3.5-4B-Base-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2783446752,
+            "files": [
+              "Qwen3.5-4B-Base-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2783446752,
+            "files": [
+              "Qwen3.5-4B-Base-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2783446752,
+            "files": [
+              "Qwen3.5-4B-Base-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 2.59,
+          "system_ram_min_gib": 5.0,
+          "system_ram_recommended_gib": 7.5,
+          "full_gpu_vram_rough_gib": 4.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 1,
+        "gguf_files": [
+          {
+            "name": "Qwen3.5-4B-Base-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 2783446752,
+            "size": "2.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 2.6 GB〜2.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/Qwen3.5-4B-Base-GGUF」が更新されています。確認時点の指標は downloads=1,093、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen3.5-4B-Base。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q4_K_M。GGUFファイルは 1 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 2.6 GB〜2.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-04-5c7decefa03e",
+      "date": "2026-12-02",
+      "title": "GLM 5.4 is now available on Mistral Cloud | Mistral",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/glm-5-4/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Mistral Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Mistral Cloud now offers GLM-5.4, Z.ai’s latest flagship coding and agentic model, featuring advanced reasoning, image input support, and a 1M-token context window. Built on Z.ai’s Loop Transformer architecture, it enables deeper reasoning without added parameters, making it ideal for coding agents, multi-step tasks, and visual coding workflows. Available via Mistral’s European infrastructure, GLM-5.4 joins Mistral Large 4 as a top-tier option for enterprises seeking sovereign AI solutions. Mistral develops open-weight frontier AI models that enterprises and institutions around the world rely on for sovereign AI . They need control over how their AI is customized, deployed and operated, including the freedom to choose different models for different tasks. Mistral Cloud provides that with Mistral models and select 3rd party, open-weight models available through one API on European infras…",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-04-6658fc9d337b",
+      "date": "2026-12-02",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle : We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表",
+        "量子化"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-01-4d4917285cbc",
       "date": "2026-11-30",
