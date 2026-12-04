@@ -614,9 +614,693 @@
     "https://huggingface.co/Amida-AI/Shikigami-594B-A17B-GGUF",
     "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-GGUF",
     "https://mistral.ai/news/glm-5-4/",
-    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://huggingface.co/Xylolabs/KORMo-Web-11B-GGUF",
+    "https://huggingface.co/Xylolabs/Kolibri-1.1-GGUF",
+    "https://mistral.ai/news/keyrings-textorca-watermark/",
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
   ],
   "entries": [
+    {
+      "id": "2026-12-04-7f4332c5f68d",
+      "date": "2026-12-04",
+      "title": "KORMo-Web-11BのGGUF量子化モデルが公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/KORMo-Web-11B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Xylolabsは、視覚言語モデルおよびGUI・Webエージェント向けベースモデルであるKORMo-Web-11BのGGUF量子化版を公開しました。Q4_K_MやQ8_0など複数の量子化フォーマットが提供されており、llama.cpp等の互換ランタイムでのローカル実行に対応しています。",
+      "impact": "Webエージェントや画像認識を含むマルチモーダルタスクをローカル環境で検証したい研究者や開発者にとって有用な選択肢となります。",
+      "details": "model_idはXylolabs/KORMo-Web-11B-GGUFで、ライセンスはApache-2.0です。推奨されるQ4_K_M量子化モデルの場合、ファイルサイズは約6.11GBであり、動作にはシステムRAMとして最低約9.5GB、推奨約12.5GB、GPU VRAMとしては約8.5GBの概算メモリが必要です。実際の実行時には、コンテキスト長やKVキャッシュのサイズ、ランタイムの実装によって必要なリソースが変動する点に注意してください。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "quantized",
+        "kormo",
+        "gui-agent",
+        "web-agent",
+        "image-text-to-text",
+        "ko"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/KORMo-Web-11B-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "KORMo-VL/KORMo-Web-11B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 2678,
+        "likes": 0,
+        "last_modified": "2026-12-04T11:24:37.000Z",
+        "quantizations": [
+          "Q8_0",
+          "F16",
+          "IQ3_M",
+          "Q3_K_M",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 871520416,
+            "files": [
+              "mmproj-KORMo-Web-11B-F16.gguf"
+            ],
+            "size": "831.1 MB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 4983963328,
+            "files": [
+              "KORMo-Web-11B-IQ3_M.gguf"
+            ],
+            "size": "4.6 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 5314543296,
+            "files": [
+              "KORMo-Web-11B-Q3_K_M.gguf"
+            ],
+            "size": "4.9 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 5895167680,
+            "files": [
+              "KORMo-Web-11B-IQ4_XS.gguf"
+            ],
+            "size": "5.5 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 6233136832,
+            "files": [
+              "KORMo-Web-11B-Q4_K_S.gguf"
+            ],
+            "size": "5.8 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6556819136,
+            "files": [
+              "KORMo-Web-11B-Q4_K_M.gguf"
+            ],
+            "size": "6.1 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 7659118272,
+            "files": [
+              "KORMo-Web-11B-Q5_K_M.gguf"
+            ],
+            "size": "7.1 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 8830172864,
+            "files": [
+              "KORMo-Web-11B-Q6_K.gguf"
+            ],
+            "size": "8.2 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 12028143104,
+            "files": [
+              "mmproj-KORMo-Web-11B-Q8_0.gguf",
+              "KORMo-Web-11B-Q8_0.gguf"
+            ],
+            "size": "11.2 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6556819136,
+            "files": [
+              "KORMo-Web-11B-Q4_K_M.gguf"
+            ],
+            "size": "6.1 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 7659118272,
+            "files": [
+              "KORMo-Web-11B-Q5_K_M.gguf"
+            ],
+            "size": "7.1 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 4983963328,
+            "files": [
+              "KORMo-Web-11B-IQ3_M.gguf"
+            ],
+            "size": "4.6 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 6.11,
+          "system_ram_min_gib": 9.5,
+          "system_ram_recommended_gib": 12.5,
+          "full_gpu_vram_rough_gib": 8.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 11,
+        "gguf_files": [
+          {
+            "name": "KORMo-Web-11B.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 13234848,
+            "size": "12.6 MB"
+          },
+          {
+            "name": "mmproj-KORMo-Web-11B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 592848928,
+            "size": "565.4 MB"
+          },
+          {
+            "name": "mmproj-KORMo-Web-11B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 871520416,
+            "size": "831.1 MB"
+          },
+          {
+            "name": "KORMo-Web-11B-IQ3_M.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 4983963328,
+            "size": "4.6 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 5314543296,
+            "size": "4.9 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 5895167680,
+            "size": "5.5 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 6233136832,
+            "size": "5.8 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 6556819136,
+            "size": "6.1 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 7659118272,
+            "size": "7.1 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 8830172864,
+            "size": "8.2 GB"
+          },
+          {
+            "name": "KORMo-Web-11B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 11435294176,
+            "size": "10.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 12.6 MB〜10.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/KORMo-Web-11B-GGUF」が更新されています。確認時点の指標は downloads=2,678、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは KORMo-VL/KORMo-Web-11B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, F16, IQ3_M, Q3_K_M, IQ4_XS, Q4_K_S, Q4_K_M, Q5_K_M, Q6_K。GGUFファイルは 11 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 12.6 MB〜10.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-04-f5376ef02eea",
+      "date": "2026-12-04",
+      "title": "Aleph-AlphaのMoEモデル「Kolibri-1.1」のGGUF量子化版が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/Kolibri-1.1-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Xylolabsは、Aleph-AlphaのMixture of Experts（MoE）モデルであるKolibri-1.1のGGUF量子化版を公開しました。ドイツ語および英語に対応し、llama.cpp等のローカル環境での実行が可能になっています。",
+      "impact": "大規模なMoEモデルをローカルで効率的に検証したい上級ユーザーや、多言語テキスト生成の研究に活用できます。",
+      "details": "model_idはXylolabs/Kolibri-1.1-GGUFで、ベースモデルはAleph-Alpha/Kolibri-1.1、ライセンスはApache-2.0です。推奨量子化であるQ4_K_Mのファイルサイズは約42.36GBであり、システムRAMは最低約51.0GB、推奨約61.5GB、フルGPU VRAMとしては約50.0GBのメモリ容量が概算として求められます。MoEアーキテクチャの特性上、コンテキスト長やオフロード率に応じた十分なハードウェアリソースの確保が必要です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "quantized",
+        "moe",
+        "text-generation",
+        "de",
+        "en",
+        "license:apache-2.0"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/Kolibri-1.1-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "Aleph-Alpha/Kolibri-1.1",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 6005,
+        "likes": 1,
+        "last_modified": "2026-12-04T11:24:22.000Z",
+        "quantizations": [
+          "Q5_K_M",
+          "Q2_K",
+          "Q6_K",
+          "Q3_K_M",
+          "Q8_0",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 27539825312,
+            "files": [
+              "Kolibri-1.1-Q2_K.gguf"
+            ],
+            "size": "25.6 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 35958579872,
+            "files": [
+              "Kolibri-1.1-Q3_K_M.gguf"
+            ],
+            "size": "33.5 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 40142398112,
+            "files": [
+              "Kolibri-1.1-IQ4_XS.gguf"
+            ],
+            "size": "37.4 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 42753352352,
+            "files": [
+              "Kolibri-1.1-Q4_K_S.gguf"
+            ],
+            "size": "39.8 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 45482271392,
+            "files": [
+              "Kolibri-1.1-Q4_K_M.gguf"
+            ],
+            "size": "42.4 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 53362320224,
+            "files": [
+              "Kolibri-1.1-Q5_K_M-00002-of-00002.gguf",
+              "Kolibri-1.1-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "49.7 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 61718160224,
+            "files": [
+              "Kolibri-1.1-Q6_K-00002-of-00002.gguf",
+              "Kolibri-1.1-Q6_K-00001-of-00002.gguf"
+            ],
+            "size": "57.5 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 79952302720,
+            "files": [
+              "Kolibri-1.1-Q8_0-00002-of-00002.gguf",
+              "Kolibri-1.1-Q8_0-00001-of-00002.gguf"
+            ],
+            "size": "74.5 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 45482271392,
+            "files": [
+              "Kolibri-1.1-Q4_K_M.gguf"
+            ],
+            "size": "42.4 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 53362320224,
+            "files": [
+              "Kolibri-1.1-Q5_K_M-00002-of-00002.gguf",
+              "Kolibri-1.1-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "49.7 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q3_K_M",
+            "size_bytes": 35958579872,
+            "files": [
+              "Kolibri-1.1-Q3_K_M.gguf"
+            ],
+            "size": "33.5 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 42.36,
+          "system_ram_min_gib": 51.0,
+          "system_ram_recommended_gib": 61.5,
+          "full_gpu_vram_rough_gib": 50.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 11,
+        "gguf_files": [
+          {
+            "name": "Kolibri-1.1-Q5_K_M-00002-of-00002.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 26368813088,
+            "size": "24.6 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q5_K_M-00001-of-00002.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 26993507136,
+            "size": "25.1 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q2_K.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 27539825312,
+            "size": "25.6 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q6_K-00002-of-00002.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 30513309728,
+            "size": "28.4 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q6_K-00001-of-00002.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 31204850496,
+            "size": "29.1 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 35958579872,
+            "size": "33.5 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q8_0-00002-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 39557277728,
+            "size": "36.8 GB"
+          },
+          {
+            "name": "Kolibri-1.1-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 40142398112,
+            "size": "37.4 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q8_0-00001-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 40395024992,
+            "size": "37.6 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 42753352352,
+            "size": "39.8 GB"
+          },
+          {
+            "name": "Kolibri-1.1-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 45482271392,
+            "size": "42.4 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 24.6 GB〜42.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/Kolibri-1.1-GGUF」が更新されています。確認時点の指標は downloads=6,005、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Aleph-Alpha/Kolibri-1.1。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q5_K_M, Q2_K, Q6_K, Q3_K_M, Q8_0, IQ4_XS, Q4_K_S, Q4_K_M。GGUFファイルは 11 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 24.6 GB〜42.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-04-644dd0c573e2",
+      "date": "2026-12-02",
+      "title": "Mistral AI、歪みのない電子透かし技術「Keyrings」と検出器「TextOrca」を発表",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "category": "新技術・業界動向",
+      "priority": "中",
+      "summary": "Mistral AIは、Gumbel-maxサンプリングと秘密鍵を用いた歪みのないLLM向け電子透かし技術「Keyrings」および、その検出器である「TextOrca」を発表しました。出力の多様性を維持しつつ、推論時のspeculative decodingにも対応しています。",
+      "impact": "LLM出力の安全性確保や著作権保護、生成物の検証を効率的に行うための新しい手法として、企業での導入が進む可能性があります。",
+      "details": "Keyringsはロジットバイアスや再重み付けを行わずにサンプリング時のトークン分布を歪めず保持し、複数の中間鍵やGaussian-copulaを組み合わせることで生成の多様性を維持します。TextOrcaは確率ビンの重み付けを用いて保守的なp値を算出し、従来の検出器と比較して高い検出力を示します。APIおよびサポートされるデコーディング環境での利用を想定した技術となっています。",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "マルチモーダル"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-04-4d59dab76a12",
+      "date": "2026-12-01",
+      "title": "Mistral AI、音声認識モデル「Voxtral Transcribe 3」の技術詳細を公開",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "category": "新技術・業界動向",
+      "priority": "中",
+      "summary": "Mistral AIは、音声認識と話者分離で高い性能を持つ音声認識モデル「Voxtral Transcribe 3」および「Voxtral Transcribe Realtime 3」のアーキテクチャとトレーニング方法の技術詳細を公開しました。欧州言語やアジア言語を含む53言語に対応しています。",
+      "impact": "多言語音声の文字起こしやリアルタイム処理において、ドメイン固有の語彙を反映するコンテキストバイアス機能などを活用した高精度な音声処理が可能になります。",
+      "details": "SmallモデルはMistral Small 4をベースにしており、MiniバリアントはMinistral 3Bを採用することで、最長60分の音声に対して高速かつ正確な書き起こしを実現しています。話者分離機能や多言語ノーマライザーのオープンソース化も含まれており、実運用での活用を見据えた設計が行われています。本発表はAPIおよびクラウドサービスでの提供を前提としています。",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-04-8cfb2c10d0b5",
       "date": "2026-12-02",
