@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-05"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -618,9 +618,609 @@
     "https://huggingface.co/Xylolabs/KORMo-Web-11B-GGUF",
     "https://huggingface.co/Xylolabs/Kolibri-1.1-GGUF",
     "https://mistral.ai/news/keyrings-textorca-watermark/",
-    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+    "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+    "https://huggingface.co/ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
+    "https://huggingface.co/Xylolabs/gemma-4-E4B-it-GGUF",
+    "https://mistral.ai/news/mistral-crash-dynamics/"
   ],
   "entries": [
+    {
+      "id": "2026-12-05-963ac999549f",
+      "date": "2026-12-05",
+      "title": "KoboldCpp v1.126がリリース、Qwen4-35B-A3B等の新モデルに対応",
+      "source": "GitHub Releases / LostRuins/koboldcpp",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "KoboldCppのバージョン1.126が公開され、Qwen4-35B-A3Bをはじめとする新しいテキスト生成モデルのサポートが追加されました。複数ファイルに分かれたモデル構造やエングラムの処理、Ollama互換性の向上など多くの機能改善とバグ修正が含まれています。",
+      "impact": "Qwen4-35B-A3Bなどの最新モデルをローカル環境で直接実行できるようになり、ランタイム側の互換性や安定性が大幅に向上します。",
+      "details": "今回のアップデートでは、上流からの変更を取り入れてQwen4-35B-A3Bなどの新モデルに対応しました。Qwen4モデルで一般的なモデルファイル（00001）とエングラム（00002）の組み合わせや置き換えをサポートしています。また、Inking2 miniの修正や速度改善、ドラフティング機能でのビジョン対応、オートスワップのレースコンディション修正、Ollama互換性の強化、K40のクラッシュ修正などが実施されています。",
+      "tags": [
+        "KoboldCpp",
+        "GitHub Release",
+        "GGUF",
+        "ROCm",
+        "Vision",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-05-3c89671ced0f",
+      "date": "2026-12-05",
+      "title": "Qwen4-35B-A3Bのik_llama.cpp向けGGUF量子化モデルが公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Hugging Face上で、Qwen4-35B-A3Bをベースにしたik_llama.cpp向けのGGUF量子化モデルが公開されました。独自の量子化ファイル形式に対応し、さまざまな精度でのローカル実行が可能となっています。",
+      "impact": "最新のQwen4-35B-A3Bモデルを、特殊な量子化形式（_KSなど）を用いてローカル環境で効率的に動かす選択肢が増加します。",
+      "details": "ライセンスはApache-2.0です。標準のHugging Faceダウンロードウィジェットではik_llama.cpp独自の`_KS`、`_KT`、`NVFP4_KS`といったGGUFファイルを直接認識しないため、提供されているテーブルから個別にファイルをダウンロードする必要があります。モデルの実行に必要なシステムメモリやVRAMの見積もりは、コンテキスト長やオフロード率によって変動します。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "ik_llama",
+        "qwen4",
+        "imatrix",
+        "mtp",
+        "text-only",
+        "text-generation",
+        "base_model:Qwen/Qwen4-35B-A3B"
+      ],
+      "model_meta": {
+        "model_id": "ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
+        "author": "ji-farthing",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "",
+        "downloads": 2022,
+        "likes": 2,
+        "last_modified": "2026-12-05T04:05:17.000Z",
+        "quantizations": [
+          "Q8_0",
+          "BF16",
+          "IQ3_KS",
+          "IQ4_KS",
+          "FP8"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 431124512,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-DFlash2-Q8_0.gguf"
+            ],
+            "size": "411.2 MB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 801484832,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-DFlash2-BF16.gguf"
+            ],
+            "size": "764.4 MB"
+          },
+          {
+            "quantization": "IQ3_KS",
+            "size_bytes": 38663967008,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-IQ3_KS.gguf"
+            ],
+            "size": "36.0 GB"
+          },
+          {
+            "quantization": "IQ4_KS",
+            "size_bytes": 43005071648,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-IQ4_KS.gguf"
+            ],
+            "size": "40.1 GB"
+          },
+          {
+            "quantization": "FP8",
+            "size_bytes": 62904832544,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-FP8.gguf"
+            ],
+            "size": "58.6 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "quality": {
+            "quantization": "Q8_0",
+            "size_bytes": 431124512,
+            "files": [
+              "Qwen4-35B-A3B-ik_llama-DFlash2-Q8_0.gguf"
+            ],
+            "size": "411.2 MB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q8_0",
+          "model_file_size_gib": 0.4,
+          "system_ram_min_gib": 2.5,
+          "system_ram_recommended_gib": 5.0,
+          "full_gpu_vram_rough_gib": 1.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "Qwen4-35B-A3B-ik_llama-DFlash2-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 431124512,
+            "size": "411.2 MB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-ik_llama-DFlash2-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 801484832,
+            "size": "764.4 MB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-ik_llama-IQ3_KS.gguf",
+            "quantization": "IQ3_KS",
+            "size_bytes": 38663967008,
+            "size": "36.0 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-ik_llama-IQ4_KS.gguf",
+            "quantization": "IQ4_KS",
+            "size_bytes": 43005071648,
+            "size": "40.1 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-ik_llama-FP8.gguf",
+            "quantization": "FP8",
+            "size_bytes": 62904832544,
+            "size": "58.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 411.2 MB〜58.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF」が更新されています。確認時点の指標は downloads=2,022、likes=2 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, BF16, IQ3_KS, IQ4_KS, FP8。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 411.2 MB〜58.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-05-9aef7d9aff24",
+      "date": "2026-12-05",
+      "title": "Gemma 4 E4B ITのGGUF量子化モデルが公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/gemma-4-E4B-it-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "GoogleのGemma 4 E4B ITをベースにしたGGUF量子化モデルが公開されました。複数の量子化フォーマットが用意されており、ローカル環境での推論に利用できます。",
+      "impact": "Gemma 4系モデルをllama.cpp系のランタイムを用いて手元のハードウェアで軽量に実行できるようになります。",
+      "details": "ライセンスはApache-2.0です。推奨される量子化フォーマットとしてQ4_K_Mなどが用意されており、モデルファイルサイズは約4.64GBとなっています。システムメモリは最小約7.5GB、推奨約10.5GB、VRAMは約6.5GBが目安となりますが、実際の要件はコンテキスト長やKVキャッシュによって変化します。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "quantized",
+        "gemma4",
+        "text-generation",
+        "en",
+        "ko",
+        "license:apache-2.0"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/gemma-4-E4B-it-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "google/gemma-4-E4B-it",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 12631,
+        "likes": 0,
+        "last_modified": "2026-12-05T03:59:33.000Z",
+        "quantizations": [
+          "IQ2_M",
+          "Q2_K",
+          "IQ3_M",
+          "Q3_K_M",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_S",
+          "Q5_K_M",
+          "Q6_K"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "IQ2_M",
+            "size_bytes": 3545051584,
+            "files": [
+              "gemma-4-E4B-it-IQ2_M.gguf"
+            ],
+            "size": "3.3 GB"
+          },
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 3642766784,
+            "files": [
+              "gemma-4-E4B-it-Q2_K.gguf"
+            ],
+            "size": "3.4 GB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 3717093824,
+            "files": [
+              "gemma-4-E4B-it-IQ3_M.gguf"
+            ],
+            "size": "3.5 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 4058129856,
+            "files": [
+              "gemma-4-E4B-it-Q3_K_M.gguf"
+            ],
+            "size": "3.8 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 4715398592,
+            "files": [
+              "gemma-4-E4B-it-IQ4_XS.gguf"
+            ],
+            "size": "4.4 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 4844813760,
+            "files": [
+              "gemma-4-E4B-it-Q4_K_S.gguf"
+            ],
+            "size": "4.5 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 4977119680,
+            "files": [
+              "gemma-4-E4B-it-Q4_K_M.gguf"
+            ],
+            "size": "4.6 GB"
+          },
+          {
+            "quantization": "Q5_K_S",
+            "size_bytes": 5404777920,
+            "files": [
+              "gemma-4-E4B-it-Q5_K_S.gguf"
+            ],
+            "size": "5.0 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 5481726400,
+            "files": [
+              "gemma-4-E4B-it-Q5_K_M.gguf"
+            ],
+            "size": "5.1 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 7072964032,
+            "files": [
+              "gemma-4-E4B-it-Q6_K.gguf"
+            ],
+            "size": "6.6 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 4977119680,
+            "files": [
+              "gemma-4-E4B-it-Q4_K_M.gguf"
+            ],
+            "size": "4.6 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 5481726400,
+            "files": [
+              "gemma-4-E4B-it-Q5_K_M.gguf"
+            ],
+            "size": "5.1 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 3717093824,
+            "files": [
+              "gemma-4-E4B-it-IQ3_M.gguf"
+            ],
+            "size": "3.5 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 4.64,
+          "system_ram_min_gib": 7.5,
+          "system_ram_recommended_gib": 10.5,
+          "full_gpu_vram_rough_gib": 6.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 10,
+        "gguf_files": [
+          {
+            "name": "gemma-4-E4B-it-IQ2_M.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 3545051584,
+            "size": "3.3 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q2_K.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 3642766784,
+            "size": "3.4 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-IQ3_M.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 3717093824,
+            "size": "3.5 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 4058129856,
+            "size": "3.8 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 4715398592,
+            "size": "4.4 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 4844813760,
+            "size": "4.5 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 4977119680,
+            "size": "4.6 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q5_K_S.gguf",
+            "quantization": "Q5_K_S",
+            "size_bytes": 5404777920,
+            "size": "5.0 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 5481726400,
+            "size": "5.1 GB"
+          },
+          {
+            "name": "gemma-4-E4B-it-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 7072964032,
+            "size": "6.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 3.3 GB〜6.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/gemma-4-E4B-it-GGUF」が更新されています。確認時点の指標は downloads=12,631、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは google/gemma-4-E4B-it。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は IQ2_M, Q2_K, IQ3_M, Q3_K_M, IQ4_XS, Q4_K_S, Q4_K_M, Q5_K_S, Q5_K_M, Q6_K。GGUFファイルは 10 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 3.3 GB〜6.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-05-98c7a6c4440a",
+      "date": "2026-12-03",
+      "title": "Mistral AIが物理基礎モデル「Crashtral」を発表",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "category": "新技術・業界動向",
+      "priority": "中",
+      "summary": "Mistral AIは、自動車などの前面衝突時の変形挙動をミリメートル単位の精度で数秒以内に予測する物理基礎モデル「Mistral Crash Dynamics（通称：Crashtral）」を発表しました。企業向け「Forged models」の早期プレビューとして提供され、モデルの重み公開は2027年1月に予定されています。",
+      "impact": "テキストや画像にとどまらず、複雑な物理エンジニアリングの分野を対象とした専門的なAIモデルの活用領域が広がります。",
+      "details": "Crashtralは自動車や航空宇宙などの技術分野向けに設計された物理基礎モデルであり、TimestralやClipstralに続く「Forged models」シリーズの第1弾として位置づけられています。現時点では早期プレビュー段階であり、オープンウェイトとしての重み公開は2027年1月を予定しているため、現時点で直接ローカル実行することはできません。",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-04-7f4332c5f68d",
       "date": "2026-12-04",
