@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-06"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -622,9 +622,56 @@
     "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
     "https://huggingface.co/ji-farthing/Qwen4-35B-A3B-ik-llama-GGUF",
     "https://huggingface.co/Xylolabs/gemma-4-E4B-it-GGUF",
-    "https://mistral.ai/news/mistral-crash-dynamics/"
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
   ],
   "entries": [
+    {
+      "id": "2026-12-06-09d79c7543a8",
+      "date": "2026-12-05",
+      "title": "KoboldCpp v1.126.1リリース、Qwen4-35B-A3B等の新モデルに対応",
+      "source": "GitHub Releases / LostRuins/koboldcpp",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "KoboldCppのバージョン1.126.1がリリースされ、Qwen4-35B-A3BやErgoを含む新しいテキスト生成モデルへの対応が追加されました。また、自動スワップの競合状態の修正やOllama互換性の向上なども含まれています。",
+      "impact": "ローカルLLMランタイムの更新により、最新のQwen4シリーズなどのモデルをローカル環境で利用できるようになります。",
+      "details": "本リリースでは、upstreamからの取り込みによりQwen4-35B-A3Bなどの新モデルサポートが追加されました。Qwen4モデルは通常2つのパーツに分かれて配布され、モデル本体とengramの両方が必要となります。そのほか、Inking2 miniの修正や速度改善、オートスワップのバグ修正、Ollama互換性の改善などが実施されています。API専用の発表ではなく、ローカルランタイムの機能拡張となります。",
+      "tags": [
+        "KoboldCpp",
+        "GitHub Release",
+        "GGUF",
+        "ROCm",
+        "Vision",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-06-127bf47141cd",
+      "date": "2026-12-02",
+      "title": "Google DeepMind、科学文献ワークフロー向けエージェント機能「Google Antigravity」を発表",
+      "source": "Google DeepMind News",
+      "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "category": "新技術・業界動向",
+      "priority": "中",
+      "summary": "Google DeepMindは、科学研究を支援するエージェント型ワークベンチ「Google Antigravity」に、新しい文献カスタマイズ機能「Dataset Curator」と「Citation Checker」を追加しました。これにより、研究者はデータセットのキュレーションや引用の検証を効率的に行うことができます。",
+      "impact": "科学分野の研究者向けツールであり、ローカルLLMの直接的な実行環境の変更はありません。",
+      "details": "Google AntigravityのScientific Literatureプラグインの一部として提供され、膨大な論文からのデータ抽出や引用検証のボトルネックを解消することを目的としています。現時点ではクラウドベースの科学ワークベンチ向けの機能であり、オープンウェイトモデルとしてローカル環境へ直接ダウンロードして実行する性質のものではありません。",
+      "tags": [
+        "Google DeepMind",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-05-963ac999549f",
       "date": "2026-12-05",
