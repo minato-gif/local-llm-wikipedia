@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-06"
+    "last_updated": "2026-12-07"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -624,9 +624,986 @@
     "https://huggingface.co/Xylolabs/gemma-4-E4B-it-GGUF",
     "https://mistral.ai/news/mistral-crash-dynamics/",
     "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
-    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "https://huggingface.co/SolsticeAI/Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/Xylolabs/OmniEVIE-4B-GGUF",
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
   ],
   "entries": [
+    {
+      "id": "2026-12-07-d30df5da92a7",
+      "date": "2026-12-05",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement . We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s re…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表",
+        "量子化"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-07-688aca4b1f1e",
+      "date": "2026-12-02",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement ⁠ (opens in a new window) . We strongly support the government’s call ⁠ (opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. T…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表",
+        "量子化"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-07-5c82d2fa6f3e",
+      "date": "2026-12-07",
+      "title": "Hugging Face: SolsticeAI/Qwen4-35B-A3B-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/SolsticeAI/Qwen4-35B-A3B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=SolsticeAI/Qwen4-35B-A3B-GGUF license=apache-2.0 base_model=Qwen/Qwen4-35B-A3B architecture=不明 context_length=不明 downloads=13,088 likes=3 quantizations=F16, BF16, IQ2_M, IQ3_XXS, Q2_K_XL, Q3_K_XL, Q4_K_M, Q4_K_XL, IQ2_XS, Q2_K, IQ3_M, IQ4_NL, IQ4_XS, Q3_K_L, Q3_K_M, Q3_K_S, Q4_K_S, Q5_K_M, Q5_K_S, Q5_K_XL, Q6_K, Q8_0, Q6_K_XL, Q8_K_XL recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 104.25, \"system_ram_min_gib\": 122.0, \"system_ram_recommended_gib\": 145.0, \"full_gpu_vram_rough_gib\": 121.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: Qwen/Qwen4-35B-A3B base_model_relation: quantized pipeline_tag: image-text-to-text language: - en - zh tags: - gguf - llama.cpp - qwen - qwen4 - qwen4exp - moe - imatrix - unsloth - unsloth-dynamic - bartow…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "qwen",
+        "qwen4",
+        "qwen4exp",
+        "moe",
+        "imatrix",
+        "unsloth"
+      ],
+      "model_meta": {
+        "model_id": "SolsticeAI/Qwen4-35B-A3B-GGUF",
+        "author": "SolsticeAI",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 13088,
+        "likes": 3,
+        "last_modified": "2026-12-07T04:06:15.000Z",
+        "quantizations": [
+          "F16",
+          "BF16",
+          "IQ2_M",
+          "IQ3_XXS",
+          "Q2_K_XL",
+          "Q3_K_XL",
+          "Q4_K_M",
+          "Q4_K_XL",
+          "IQ2_XS",
+          "Q2_K",
+          "IQ3_M",
+          "IQ4_NL",
+          "IQ4_XS",
+          "Q3_K_L",
+          "Q3_K_M",
+          "Q3_K_S",
+          "Q4_K_S",
+          "Q5_K_M",
+          "Q5_K_S",
+          "Q5_K_XL"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 899283168,
+            "files": [
+              "mmproj-F16.gguf"
+            ],
+            "size": "857.6 MB"
+          },
+          {
+            "quantization": "IQ2_XS",
+            "size_bytes": 25679700480,
+            "files": [
+              "IQ2_XS/Qwen4-35B-A3B-IQ2_XS-00001-of-00002.gguf",
+              "IQ2_XS/Qwen4-35B-A3B-IQ2_XS-00002-of-00002.gguf"
+            ],
+            "size": "23.9 GB"
+          },
+          {
+            "quantization": "Q2_K_XL",
+            "size_bytes": 27681796608,
+            "files": [
+              "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf",
+              "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "25.8 GB"
+          },
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 28143034880,
+            "files": [
+              "Q2_K/Qwen4-35B-A3B-Q2_K-00001-of-00002.gguf",
+              "Q2_K/Qwen4-35B-A3B-Q2_K-00002-of-00002.gguf"
+            ],
+            "size": "26.2 GB"
+          },
+          {
+            "quantization": "Q3_K_S",
+            "size_bytes": 30384783872,
+            "files": [
+              "Q3_K_S/Qwen4-35B-A3B-Q3_K_S-00002-of-00002.gguf",
+              "Q3_K_S/Qwen4-35B-A3B-Q3_K_S-00001-of-00002.gguf"
+            ],
+            "size": "28.3 GB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 30677795328,
+            "files": [
+              "IQ3_M/Qwen4-35B-A3B-IQ3_M-00002-of-00002.gguf",
+              "IQ3_M/Qwen4-35B-A3B-IQ3_M-00001-of-00002.gguf"
+            ],
+            "size": "28.6 GB"
+          },
+          {
+            "quantization": "Q3_K_XL",
+            "size_bytes": 30881001984,
+            "files": [
+              "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+              "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "28.8 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 32039928320,
+            "files": [
+              "Q3_K_M/Qwen4-35B-A3B-Q3_K_M-00002-of-00002.gguf",
+              "Q3_K_M/Qwen4-35B-A3B-Q3_K_M-00001-of-00002.gguf"
+            ],
+            "size": "29.8 GB"
+          },
+          {
+            "quantization": "Q3_K_L",
+            "size_bytes": 33454719488,
+            "files": [
+              "Q3_K_L/Qwen4-35B-A3B-Q3_K_L-00002-of-00002.gguf",
+              "Q3_K_L/Qwen4-35B-A3B-Q3_K_L-00001-of-00002.gguf"
+            ],
+            "size": "31.2 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 34057470464,
+            "files": [
+              "IQ4_XS/Qwen4-35B-A3B-IQ4_XS-00002-of-00002.gguf",
+              "IQ4_XS/Qwen4-35B-A3B-IQ4_XS-00001-of-00002.gguf"
+            ],
+            "size": "31.7 GB"
+          },
+          {
+            "quantization": "IQ4_NL",
+            "size_bytes": 35126723072,
+            "files": [
+              "IQ4_NL/Qwen4-35B-A3B-IQ4_NL-00002-of-00002.gguf",
+              "IQ4_NL/Qwen4-35B-A3B-IQ4_NL-00001-of-00002.gguf"
+            ],
+            "size": "32.7 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 35211919872,
+            "files": [
+              "Q4_K_S/Qwen4-35B-A3B-Q4_K_S-00002-of-00002.gguf",
+              "Q4_K_S/Qwen4-35B-A3B-Q4_K_S-00001-of-00002.gguf"
+            ],
+            "size": "32.8 GB"
+          },
+          {
+            "quantization": "Q4_K_XL",
+            "size_bytes": 36239364608,
+            "files": [
+              "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+              "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "33.8 GB"
+          },
+          {
+            "quantization": "Q5_K_S",
+            "size_bytes": 40683761952,
+            "files": [
+              "Q5_K_S/Qwen4-35B-A3B-Q5_K_S-00002-of-00002.gguf",
+              "Q5_K_S/Qwen4-35B-A3B-Q5_K_S-00001-of-00002.gguf"
+            ],
+            "size": "37.9 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 41492746528,
+            "files": [
+              "Q5_K_M/Qwen4-35B-A3B-Q5_K_M-00002-of-00002.gguf",
+              "Q5_K_M/Qwen4-35B-A3B-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "38.6 GB"
+          },
+          {
+            "quantization": "Q5_K_XL",
+            "size_bytes": 43198981120,
+            "files": [
+              "UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf",
+              "UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "40.2 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 51730030880,
+            "files": [
+              "Q6_K/Qwen4-35B-A3B-Q6_K-00002-of-00002.gguf",
+              "Q6_K/Qwen4-35B-A3B-Q6_K-00001-of-00002.gguf"
+            ],
+            "size": "48.2 GB"
+          },
+          {
+            "quantization": "Q6_K_XL",
+            "size_bytes": 52211487232,
+            "files": [
+              "UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf",
+              "UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "48.6 GB"
+          },
+          {
+            "quantization": "IQ2_M",
+            "size_bytes": 53502170112,
+            "files": [
+              "UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf",
+              "IQ2_M/Qwen4-35B-A3B-IQ2_M-00001-of-00002.gguf",
+              "IQ2_M/Qwen4-35B-A3B-IQ2_M-00002-of-00002.gguf",
+              "UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf"
+            ],
+            "size": "49.8 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 57566295040,
+            "files": [
+              "UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf",
+              "IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00002-of-00002.gguf",
+              "IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf",
+              "UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf"
+            ],
+            "size": "53.6 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 60329738528,
+            "files": [
+              "Q8_0/Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf",
+              "Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf"
+            ],
+            "size": "56.2 GB"
+          },
+          {
+            "quantization": "Q8_K_XL",
+            "size_bytes": 62290657792,
+            "files": [
+              "UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00002-of-00002.gguf",
+              "UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "58.0 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 111932618240,
+            "files": [
+              "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+              "Q4_K_M/Qwen4-35B-A3B-Q4_K_M-00002-of-00002.gguf",
+              "UD-Q4_K_M-Plus/Qwen4-35B-A3B-UD-Q4_K_M-Plus-00002-of-00002.gguf",
+              "Q4_K_M/Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
+              "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+              "UD-Q4_K_M-Plus/Qwen4-35B-A3B-UD-Q4_K_M-Plus-00001-of-00002.gguf"
+            ],
+            "size": "104.2 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 226524798144,
+            "files": [
+              "mmproj-BF16.gguf",
+              "BF16/Qwen4-35B-A3B-BF16-00002-of-00002.gguf",
+              "BF16/Qwen4-35B-A3B-BF16-00001-of-00002.gguf",
+              "BF16-backup/Qwen4-35B-A3B-BF16.gguf"
+            ],
+            "size": "211.0 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 111932618240,
+            "files": [
+              "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+              "Q4_K_M/Qwen4-35B-A3B-Q4_K_M-00002-of-00002.gguf",
+              "UD-Q4_K_M-Plus/Qwen4-35B-A3B-UD-Q4_K_M-Plus-00002-of-00002.gguf",
+              "Q4_K_M/Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
+              "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+              "UD-Q4_K_M-Plus/Qwen4-35B-A3B-UD-Q4_K_M-Plus-00001-of-00002.gguf"
+            ],
+            "size": "104.2 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 41492746528,
+            "files": [
+              "Q5_K_M/Qwen4-35B-A3B-Q5_K_M-00002-of-00002.gguf",
+              "Q5_K_M/Qwen4-35B-A3B-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "38.6 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 30677795328,
+            "files": [
+              "IQ3_M/Qwen4-35B-A3B-IQ3_M-00002-of-00002.gguf",
+              "IQ3_M/Qwen4-35B-A3B-IQ3_M-00001-of-00002.gguf"
+            ],
+            "size": "28.6 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 104.25,
+          "system_ram_min_gib": 122.0,
+          "system_ram_recommended_gib": 145.0,
+          "full_gpu_vram_rough_gib": 121.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 59,
+        "gguf_files": [
+          {
+            "name": "reproduce/artifacts/imatrix-Qwen4-35B-A3B-calibv6.gguf",
+            "quantization": "",
+            "size_bytes": 399202688,
+            "size": "380.7 MB"
+          },
+          {
+            "name": "reproduce/artifacts/imatrix-Qwen4-35B-A3B-calibv7.gguf",
+            "quantization": "",
+            "size_bytes": 399202688,
+            "size": "380.7 MB"
+          },
+          {
+            "name": "mmproj-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 899283168,
+            "size": "857.6 MB"
+          },
+          {
+            "name": "mmproj-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822112,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00002-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf",
+            "quantization": "Q3_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+            "quantization": "Q4_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "IQ2_XS/Qwen4-35B-A3B-IQ2_XS-00001-of-00002.gguf",
+            "quantization": "IQ2_XS",
+            "size_bytes": 11599384896,
+            "size": "10.8 GB"
+          },
+          {
+            "name": "IQ2_M/Qwen4-35B-A3B-IQ2_M-00001-of-00002.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 12808859968,
+            "size": "11.9 GB"
+          },
+          {
+            "name": "Q2_K/Qwen4-35B-A3B-Q2_K-00001-of-00002.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 14062719296,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ2_M/Qwen4-35B-A3B-IQ2_M-00002-of-00002.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ2_XS/Qwen4-35B-A3B-IQ2_XS-00002-of-00002.gguf",
+            "quantization": "IQ2_XS",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ3_M/Qwen4-35B-A3B-IQ3_M-00002-of-00002.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00002-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ4_NL/Qwen4-35B-A3B-IQ4_NL-00002-of-00002.gguf",
+            "quantization": "IQ4_NL",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ4_XS/Qwen4-35B-A3B-IQ4_XS-00002-of-00002.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q2_K/Qwen4-35B-A3B-Q2_K-00002-of-00002.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q3_K_L/Qwen4-35B-A3B-Q3_K_L-00002-of-00002.gguf",
+            "quantization": "Q3_K_L",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q3_K_M/Qwen4-35B-A3B-Q3_K_M-00002-of-00002.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q3_K_S/Qwen4-35B-A3B-Q3_K_S-00002-of-00002.gguf",
+            "quantization": "Q3_K_S",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q4_K_M/Qwen4-35B-A3B-Q4_K_M-00002-of-00002.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Q4_K_S/Qwen4-35B-A3B-Q4_K_S-00002-of-00002.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "UD-Q4_K_M-Plus/Qwen4-35B-A3B-UD-Q4_K_M-Plus-00002-of-00002.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "IQ3_XXS/Qwen4-35B-A3B-IQ3_XXS-00001-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 14750757184,
+            "size": "13.7 GB"
+          },
+          {
+            "name": "UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 15092736320,
+            "size": "14.1 GB"
+          },
+          {
+            "name": "Q5_K_M/Qwen4-35B-A3B-Q5_K_M-00002-of-00002.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 15360344256,
+            "size": "14.3 GB"
+          },
+          {
+            "name": "Q5_K_S/Qwen4-35B-A3B-Q5_K_S-00002-of-00002.gguf",
+            "quantization": "Q5_K_S",
+            "size_bytes": 15360344256,
+            "size": "14.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 380.7 MB〜105.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「SolsticeAI/Qwen4-35B-A3B-GGUF」が更新されています。確認時点の指標は downloads=13,088、likes=3 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, BF16, IQ2_M, IQ3_XXS, Q2_K_XL, Q3_K_XL, Q4_K_M, Q4_K_XL, IQ2_XS, Q2_K, IQ3_M, IQ4_NL, IQ4_XS, Q3_K_L, Q3_K_M, Q3_K_S, Q4_K_S, Q5_K_M, Q5_K_S, Q5_K_XL, Q6_K, Q8_0, Q6_K_XL, Q8_K_XL。GGUFファイルは 59 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 380.7 MB〜105.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-07-44a5208fa196",
+      "date": "2026-12-07",
+      "title": "Hugging Face: Xylolabs/OmniEVIE-4B-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/OmniEVIE-4B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Xylolabs/OmniEVIE-4B-GGUF license=apache-2.0 base_model=tencent/OmniEVIE-4B architecture=不明 context_length=不明 downloads=3,830 likes=2 quantizations=Q8_0, BF16, Q4_K_S, Q4_K_M, Q5_K_M, Q6_K recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 2.56, \"system_ram_min_gib\": 5.0, \"system_ram_recommended_gib\": 7.5, \"full_gpu_vram_rough_gib\": 4.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: - tencent/OmniEVIE-4B base_model_relation: quantized library_name: gguf pipeline_tag: feature-extraction tags: - gguf - llama-cpp - quantized - multi-vector - late-interaction - retrieval - multimodal --- <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/XylolabsInc/tensix-bfp-gptq/main/assets…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "quantized",
+        "multi-vector",
+        "late-interaction",
+        "retrieval",
+        "multimodal",
+        "feature-extraction"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/OmniEVIE-4B-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "tencent/OmniEVIE-4B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "feature-extraction",
+        "library_name": "gguf",
+        "downloads": 3830,
+        "likes": 2,
+        "last_modified": "2026-12-07T04:00:24.000Z",
+        "quantizations": [
+          "Q8_0",
+          "BF16",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 2570769952,
+            "files": [
+              "OmniEVIE-4B-Q4_K_S.gguf"
+            ],
+            "size": "2.4 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2744194592,
+            "files": [
+              "OmniEVIE-4B-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 3095303712,
+            "files": [
+              "OmniEVIE-4B-Q5_K_M.gguf"
+            ],
+            "size": "2.9 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 3468357152,
+            "files": [
+              "OmniEVIE-4B-Q6_K.gguf"
+            ],
+            "size": "3.2 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 4854869856,
+            "files": [
+              "mmproj-OmniEVIE-4B-Q8_0.gguf",
+              "OmniEVIE-4B-Q8_0.gguf"
+            ],
+            "size": "4.5 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 9110450016,
+            "files": [
+              "mmproj-OmniEVIE-4B-BF16.gguf",
+              "OmniEVIE-4B-BF16.gguf"
+            ],
+            "size": "8.5 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 2744194592,
+            "files": [
+              "OmniEVIE-4B-Q4_K_M.gguf"
+            ],
+            "size": "2.6 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 3095303712,
+            "files": [
+              "OmniEVIE-4B-Q5_K_M.gguf"
+            ],
+            "size": "2.9 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_S",
+            "size_bytes": 2570769952,
+            "files": [
+              "OmniEVIE-4B-Q4_K_S.gguf"
+            ],
+            "size": "2.4 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 2.56,
+          "system_ram_min_gib": 5.0,
+          "system_ram_recommended_gib": 7.5,
+          "full_gpu_vram_rough_gib": 4.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 8,
+        "gguf_files": [
+          {
+            "name": "mmproj-OmniEVIE-4B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 366895424,
+            "size": "349.9 MB"
+          },
+          {
+            "name": "mmproj-OmniEVIE-4B-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 675569984,
+            "size": "644.3 MB"
+          },
+          {
+            "name": "OmniEVIE-4B-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 2570769952,
+            "size": "2.4 GB"
+          },
+          {
+            "name": "OmniEVIE-4B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 2744194592,
+            "size": "2.6 GB"
+          },
+          {
+            "name": "OmniEVIE-4B-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 3095303712,
+            "size": "2.9 GB"
+          },
+          {
+            "name": "OmniEVIE-4B-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 3468357152,
+            "size": "3.2 GB"
+          },
+          {
+            "name": "OmniEVIE-4B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 4487974432,
+            "size": "4.2 GB"
+          },
+          {
+            "name": "OmniEVIE-4B-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 8434880032,
+            "size": "7.9 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 349.9 MB〜7.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/OmniEVIE-4B-GGUF」が更新されています。確認時点の指標は downloads=3,830、likes=2 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは tencent/OmniEVIE-4B。用途タグは feature-extraction。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, BF16, Q4_K_S, Q4_K_M, Q5_K_M, Q6_K。GGUFファイルは 8 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 349.9 MB〜7.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-07-40b9f6956c09",
+      "date": "2026-12-05",
+      "title": "KoboldCpp: koboldcpp-1.126.2",
+      "source": "GitHub Releases / LostRuins/koboldcpp",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "LostRuins/koboldcppでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "# koboldcpp-1.126.2 - **NEW:** Added support from upstream for various new textgen models, including [Qwen4-35B-A3B](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) and Ergo and more - Usually Qwen4 models are distributed in two parts. The `00001` will be the model, and the `00002` will be the engram. You will need both. Sometimes, they will be combined together too. You can swap the engram by replacing the `00002` part with the renamed new file. - Merged upstream fixes and speed improvements for Inking2 mini, allow dspark and smartcache to be used, and drafting to be used with vision. Thanks @askmyteapot for highlighting - Fixed a race condition with autoswap that could cause a model reload failure. - Added autoswap for music models - Made the rocm rolling build smaller - Fixed assistant prefill in some cases - Fixed llama.cpp qwen3tts loading - Disable kcpp agent's `view_image` if…",
+      "tags": [
+        "KoboldCpp",
+        "GitHub Release",
+        "GGUF",
+        "ROCm",
+        "Vision",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-07-67413522af8c",
+      "date": "2026-12-06",
+      "title": "Ollama: v0.40.22",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "ollama/ollamaでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "## What's Changed * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178 * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127 * mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745 * llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "Metal"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-06-09d79c7543a8",
       "date": "2026-12-05",
