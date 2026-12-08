@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -630,9 +630,691 @@
     "https://huggingface.co/SolsticeAI/Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/Xylolabs/OmniEVIE-4B-GGUF",
     "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+    "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+    "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+    "https://huggingface.co/richardyoung/gemma-4-31B-it-ARA-heretic-GGUF",
+    "https://lmstudio.ai/changelog/bionic-v1.2.5"
   ],
   "entries": [
+    {
+      "id": "2026-12-08-f4282e227eae",
+      "date": "2026-12-08",
+      "title": "Qwen4ベースのMoEモデル「DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Qwen/Qwen4-35B-A3Bをベースに多様な推論モードやAI構成を付与したカスタムGGUFモデルがHugging Faceで公開されました。BF16から各種IQ量子化まで幅広くサポートされています。",
+      "impact": "ローカル環境でQwen4アーキテクチャのMoEモデルを様々な量子化フォーマットで実行できるようになります。",
+      "details": "model_idはDavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUFで、ライセンスはApache 2.0です。多言語に対応し、多数の指示モードや推論モード、AI構築タグを含んでいます。推奨量子化であるQ4_K_M形式の場合、モデルファイルサイズは約67.2GBであり、実行には約79.5GB以上のシステムRAM、あるいは同等のVRAM容量が概算として必要になります。コンテキスト長やKVキャッシュ、ランタイムの実装により必要なメモリ量は変動するため注意が必要です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "Mixture of Experts",
+        "MOE",
+        "Qwen4",
+        "qwen4_moe",
+        "Turbo-Brilliance V 2.0",
+        "54 instruct modes",
+        "54 low reasoning modes"
+      ],
+      "model_meta": {
+        "model_id": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+        "author": "DavidAU",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 2675,
+        "likes": 106,
+        "last_modified": "2026-12-08T08:05:34.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ4_XS",
+          "IQ2_S",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K",
+          "Q2_K_XL",
+          "IQ3_XXS",
+          "IQ3_S",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 902822048,
+            "files": [
+              "mmproj-Qwen4-35B-A3B-BF16.gguf"
+            ],
+            "size": "861.0 MB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 31182396512,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00001-of-00002.gguf"
+            ],
+            "size": "29.0 GB"
+          },
+          {
+            "quantization": "IQ2_S",
+            "size_bytes": 35147120928,
+            "files": [
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ2_S-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ2_S-00002-of-00002.gguf"
+            ],
+            "size": "32.7 GB"
+          },
+          {
+            "quantization": "Q2_K_XL",
+            "size_bytes": 36223656224,
+            "files": [
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-Q2_K_XL-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-Q2_K_XL-00002-of-00002.gguf"
+            ],
+            "size": "33.7 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 37298643232,
+            "files": [
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_XXS-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_XXS-00002-of-00002.gguf"
+            ],
+            "size": "34.7 GB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 38374678816,
+            "files": [
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_S-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_S-00002-of-00002.gguf"
+            ],
+            "size": "35.7 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 39739229536,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "37.0 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 43628825184,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q6_K-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q6_K-00001-of-00002.gguf"
+            ],
+            "size": "40.6 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 59993473120,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q8_0-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q8_0-00001-of-00002.gguf"
+            ],
+            "size": "55.9 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 72156867072,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-Q4_K_M.gguf"
+            ],
+            "size": "67.2 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 72156867072,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00001-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-Q4_K_M.gguf"
+            ],
+            "size": "67.2 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 39739229536,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00001-of-00002.gguf"
+            ],
+            "size": "37.0 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 31182396512,
+            "files": [
+              "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00001-of-00002.gguf"
+            ],
+            "size": "29.0 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 67.2,
+          "system_ram_min_gib": 79.5,
+          "system_ram_recommended_gib": 95.0,
+          "full_gpu_vram_rough_gib": 78.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "明示あり",
+            "basis": "モデルカードにLM Studioに関する記載があります。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 24,
+        "gguf_files": [
+          {
+            "name": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822048,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00002-of-00002.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "ngram-hotswap/Qwen4-35B-A3B-ngramQ--4_0.gguf",
+            "quantization": "",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ2_S-00001-of-00002.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 13386633312,
+            "size": "12.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00002-of-00002.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00002-of-00002.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q6_K-00002-of-00002.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "ngram-hotswap/Qwen4-35B-A3B-ngram-Q--5_0.gguf",
+            "quantization": "",
+            "size_bytes": 14080315584,
+            "size": "13.1 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-Q2_K_XL-00001-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 14463168608,
+            "size": "13.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_XXS-00001-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 15538155616,
+            "size": "14.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_S-00001-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16614191200,
+            "size": "15.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-IQ4_XS-00001-of-00002.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 19662138272,
+            "size": "18.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ2_S-00002-of-00002.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_S-00002-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-IQ3_XXS-00002-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-GSQ-RCO-TBrill-2.0-200x-Q2_K_XL-00002-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q8_0-00002-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "ngram-hotswap/Qwen4-35B-A3B-ngram-Q--8_0.gguf",
+            "quantization": "",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q4_K_M-00001-of-00002.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 21998118048,
+            "size": "20.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q5_K_M-00001-of-00002.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 25658913952,
+            "size": "23.9 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q6_K-00001-of-00002.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 29548509600,
+            "size": "27.5 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 36078433440,
+            "size": "33.6 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-TBrill-2.0-200x-Q8_0-00001-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 38232985504,
+            "size": "35.6 GB"
+          },
+          {
+            "name": "ngram-hotswap/Qwen4-35B-A3B-ngramBF--16.gguf",
+            "quantization": "",
+            "size_bytes": 40960917696,
+            "size": "38.1 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 861.0 MB〜38.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF」が更新されています。確認時点の指標は downloads=2,675、likes=106 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ4_XS, IQ2_S, Q4_K_M, Q5_K_M, Q6_K, Q2_K_XL, IQ3_XXS, IQ3_S, Q8_0。GGUFファイルは 24 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 861.0 MB〜38.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-08-548f58eafa94",
+      "date": "2026-12-08",
+      "title": "GoogleのGemma 4ベースの非検閲版モデル「richardyoung/gemma-4-31B-it-ARA-heretic-GGUF」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/richardyoung/gemma-4-31B-it-ARA-heretic-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "google/gemma-4-31B-itをベースに、Heretic 2.0のARA（Arbitrary-Rank Ablation）を用いて拒絶応答を削除した非検閲版GGUFモデルが公開されました。IQ4_XSからQ8_0までの量子化に対応しています。",
+      "impact": "Gemma 4の31Bモデルをローカル環境で制限なく検証・利用できるようになります。",
+      "details": "ライセンスはApache 2.0であり、google/gemma-4-31B-itのライセンス条項に準拠します。ベースモデルは拒絶応答の削除処理が行われており、リサーチ用途やカスタムプロンプトでの挙動確認を目的としています。推奨量子化のQ4_K_Mにおけるモデルファイルサイズは約17.4GBで、最低約22.5GBのシステムRAM、フルオフロードの場合は約21.5GBのVRAMが概算として必要になります。実際の動作にはKVキャッシュやコンテキスト長に応じた追加メモリの考慮が必要です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "ollama",
+        "heretic",
+        "abliterated",
+        "uncensored",
+        "imatrix",
+        "research"
+      ],
+      "model_meta": {
+        "model_id": "richardyoung/gemma-4-31B-it-ARA-heretic-GGUF",
+        "author": "richardyoung",
+        "license": "apache-2.0",
+        "base_model": "richardyoung/gemma-4-31B-it-ARA-heretic",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "",
+        "downloads": 776,
+        "likes": 1,
+        "last_modified": "2026-12-08T07:59:47.000Z",
+        "quantizations": [
+          "IQ4_XS",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735791872,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-IQ4_XS.gguf"
+            ],
+            "size": "15.6 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687064832,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-Q4_K_M.gguf"
+            ],
+            "size": "17.4 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 21845572352,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-Q5_K_M.gguf"
+            ],
+            "size": "20.3 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 32635677120,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-Q8_0.gguf"
+            ],
+            "size": "30.4 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687064832,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-Q4_K_M.gguf"
+            ],
+            "size": "17.4 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 21845572352,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-Q5_K_M.gguf"
+            ],
+            "size": "20.3 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735791872,
+            "files": [
+              "gemma-4-31B-it-ARA-heretic-IQ4_XS.gguf"
+            ],
+            "size": "15.6 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 17.4,
+          "system_ram_min_gib": 22.5,
+          "system_ram_recommended_gib": 27.5,
+          "full_gpu_vram_rough_gib": 21.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "gemma-4-31B-it-ARA-heretic-imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 27520224,
+            "size": "26.2 MB"
+          },
+          {
+            "name": "gemma-4-31B-it-ARA-heretic-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735791872,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "gemma-4-31B-it-ARA-heretic-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687064832,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31B-it-ARA-heretic-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 21845572352,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "gemma-4-31B-it-ARA-heretic-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 32635677120,
+            "size": "30.4 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 26.2 MB〜30.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「richardyoung/gemma-4-31B-it-ARA-heretic-GGUF」が更新されています。確認時点の指標は downloads=776、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは richardyoung/gemma-4-31B-it-ARA-heretic。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は IQ4_XS, Q4_K_M, Q5_K_M, Q8_0。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 26.2 MB〜30.4 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-08-715eccc4ad7f",
+      "date": "2026-12-08",
+      "title": "LM Studio向け「Bionic 1.2.5」の更新情報が公開",
+      "source": "LM Studio Changelog",
+      "source_url": "https://lmstudio.ai/changelog/bionic-v1.2.5",
+      "category": "フロントエンド",
+      "priority": "中",
+      "summary": "LM Studioのチェンジログにおいて、Bionic v1.2.5の更新内容が発表されました。詳細は公式ページおよびチェンジログを参照してください。",
+      "impact": "ローカルLLMフロントエンドであるLM Studioの機能改善やバグ修正が適用されます。",
+      "details": "LM Studioの公式チェンジログに掲載されたアップデートであり、ローカルでのモデル読み込みや実行環境の利便性向上に関わる変更が含まれています。具体的な詳細や破壊的変更の有無については、公式のリリースノートやチェンジログの原文を確認する必要があります。",
+      "tags": [
+        "LM Studio Changelog"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-07-d30df5da92a7",
       "date": "2026-12-05",
