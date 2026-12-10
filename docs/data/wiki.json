@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -639,9 +639,454 @@
     "https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.5-9B-Uncensored-GGUF",
     "https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF",
     "https://openai.com/index/expanding-our-salesforce-partnership/",
-    "https://lmstudio.ai/changelog/bionic-v1.2.4"
+    "https://lmstudio.ai/changelog/bionic-v1.2.4",
+    "https://huggingface.co/corbanyax/andy-select-v2-2b-GGUF",
+    "https://huggingface.co/Xylolabs/SingVL_S1_27B-GGUF"
   ],
   "entries": [
+    {
+      "id": "2026-12-10-eed3805cc154",
+      "date": "2026-12-10",
+      "title": "Qwen3.5-2BベースのAndroid操作エージェント向けGGUFモデル「andy-select-v2-2b-GGUF」",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/corbanyax/andy-select-v2-2b-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Qwen/Qwen3.5-2Bをベースにファインチューニングされたモバイルエージェント向けモデルのGGUF版が公開されました。AndroidのUIアクション選択タスクにおいて特定の精度を達成しています。",
+      "impact": "オンデバイスでのAndroid操作やGUIエージェント研究において、軽量な2Bクラスモデルのローカル検証を促進します。",
+      "details": "ライセンスはApache-2.0です。量子化形式としてQ4_K_MやBF16などが提供されており、モデルファイルサイズは約1.19 GiBとなっています。システム要件の概算として最小3.5 GiB、推奨6.0 GiBのシステムRAM、約2.5 GiBのGPU VRAMが必要です。なお、後継バージョンとしてv3がすでに存在します。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "android",
+        "gui-agent",
+        "mobile-agent",
+        "on-device",
+        "action-selection",
+        "calibration"
+      ],
+      "model_meta": {
+        "model_id": "corbanyax/andy-select-v2-2b-GGUF",
+        "author": "corbanyax",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen3.5-2B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 204,
+        "likes": 1,
+        "last_modified": "2026-12-10T11:04:12.000Z",
+        "quantizations": [
+          "Q4_K_M",
+          "BF16"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1274396384,
+            "files": [
+              "andy-select-v2-2b-Q4_K_M.gguf"
+            ],
+            "size": "1.2 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 3775708576,
+            "files": [
+              "andy-select-v2-2b-BF16.gguf"
+            ],
+            "size": "3.5 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1274396384,
+            "files": [
+              "andy-select-v2-2b-Q4_K_M.gguf"
+            ],
+            "size": "1.2 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1274396384,
+            "files": [
+              "andy-select-v2-2b-Q4_K_M.gguf"
+            ],
+            "size": "1.2 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1274396384,
+            "files": [
+              "andy-select-v2-2b-Q4_K_M.gguf"
+            ],
+            "size": "1.2 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 1.19,
+          "system_ram_min_gib": 3.5,
+          "system_ram_recommended_gib": 6.0,
+          "full_gpu_vram_rough_gib": 2.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 2,
+        "gguf_files": [
+          {
+            "name": "andy-select-v2-2b-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 1274396384,
+            "size": "1.2 GB"
+          },
+          {
+            "name": "andy-select-v2-2b-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 3775708576,
+            "size": "3.5 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 1.2 GB〜3.5 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「corbanyax/andy-select-v2-2b-GGUF」が更新されています。確認時点の指標は downloads=204、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen3.5-2B。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q4_K_M, BF16。GGUFファイルは 2 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 1.2 GB〜3.5 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-10-0ad387c44f0f",
+      "date": "2026-12-10",
+      "title": "マルチモーダル対応の大型GGUFモデル「SingVL_S1_27B-GGUF」",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/SingVL_S1_27B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "画像・テキスト入力に対応するマルチモーダルモデル「SingVL_S1_27B」のGGUF量子化版が公開されました。Hugging Face上でダウンロード数が伸びを示しています。",
+      "impact": "27Bパラメータ規模のマルチモーダルモデルをローカル環境でllama.cpp等を用いて実行・検証できるようになります。",
+      "details": "ベースモデルはinclusionAI/SingVL_S1_27Bで、ライセンスはApache-2.0です。Q8_0、F16、Q4_K_M、Q6_Kなどの量子化形式が含まれており、推奨されるQ4_K_Mのファイルサイズは約15.66 GiBです。実行には最小20.5 GiB（推奨25.5 GiB）のシステムRAMと、約19.5 GiBのGPU VRAMの概算メモリが必要となります。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "qwen3_5",
+        "quantized",
+        "multimodal",
+        "image-text-to-text",
+        "license:apache-2.0",
+        "endpoints_compatible"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/SingVL_S1_27B-GGUF",
+        "author": "Xylolabs",
+        "license": "apache-2.0",
+        "base_model": "inclusionAI/SingVL_S1_27B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 1685,
+        "likes": 0,
+        "last_modified": "2026-12-10T10:55:52.000Z",
+        "quantizations": [
+          "Q8_0",
+          "F16",
+          "Q4_K_M",
+          "Q6_K"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 927607008,
+            "files": [
+              "mmproj-SingVL_S1_27B-F16.gguf"
+            ],
+            "size": "884.6 MB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 16817243840,
+            "files": [
+              "SingVL_S1_27B-Q4_K_M.gguf"
+            ],
+            "size": "15.7 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 22082528960,
+            "files": [
+              "SingVL_S1_27B-Q6_K.gguf"
+            ],
+            "size": "20.6 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 29221471008,
+            "files": [
+              "mmproj-SingVL_S1_27B-Q8_0.gguf",
+              "SingVL_S1_27B-Q8_0.gguf"
+            ],
+            "size": "27.2 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 16817243840,
+            "files": [
+              "SingVL_S1_27B-Q4_K_M.gguf"
+            ],
+            "size": "15.7 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q6_K",
+            "size_bytes": 22082528960,
+            "files": [
+              "SingVL_S1_27B-Q6_K.gguf"
+            ],
+            "size": "20.6 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 16817243840,
+            "files": [
+              "SingVL_S1_27B-Q4_K_M.gguf"
+            ],
+            "size": "15.7 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 15.66,
+          "system_ram_min_gib": 20.5,
+          "system_ram_recommended_gib": 25.5,
+          "full_gpu_vram_rough_gib": 19.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "mmproj-SingVL_S1_27B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 625708128,
+            "size": "596.7 MB"
+          },
+          {
+            "name": "mmproj-SingVL_S1_27B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 927607008,
+            "size": "884.6 MB"
+          },
+          {
+            "name": "SingVL_S1_27B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 16817243840,
+            "size": "15.7 GB"
+          },
+          {
+            "name": "SingVL_S1_27B-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 22082528960,
+            "size": "20.6 GB"
+          },
+          {
+            "name": "SingVL_S1_27B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 28595762880,
+            "size": "26.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 596.7 MB〜26.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/SingVL_S1_27B-GGUF」が更新されています。確認時点の指標は downloads=1,685、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは inclusionAI/SingVL_S1_27B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, F16, Q4_K_M, Q6_K。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 596.7 MB〜26.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-09-1c768e2b3b8a",
       "date": "2026-12-05",
