@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -644,9 +644,610 @@
     "https://huggingface.co/Xylolabs/SingVL_S1_27B-GGUF",
     "https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
     "https://huggingface.co/Xylolabs/gemma-4-31B-GGUF",
-    "https://lmstudio.ai/changelog/bionic-v1.2.6"
+    "https://lmstudio.ai/changelog/bionic-v1.2.6",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://huggingface.co/CueOrb/Cue-Models-GGUF",
+    "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF"
   ],
   "entries": [
+    {
+      "id": "2026-12-12-343a90aef549",
+      "date": "2026-12-11",
+      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAIは、コーディングや視覚デザインなどの難度の高い業務に対応する新フラッグシップモデル「GPT-6.3 Astra」を発表しました。Terminal-Bench 4.1などのベンチマークで高いスコアを記録しています。",
+      "impact": "プロフェッショナル向けの高精度なマルチモーダル処理と開発効率の大幅な向上をもたらしますが、API専用モデルでありローカル環境では実行できません。",
+      "details": "OpenAIが発表した「GPT-6.3 Astra」は、コーディングや視覚デザイン、法的タスクといった高度な専門業務をエンドツーエンドで処理できる新フラッグシップモデルです。評価ベンチマークのTerminal-Bench 4.1において、他社モデルを上回る性能をより低いコストで実現したとされています。ただし、本モデルはOpenAIのクラウドインフラストラクチャを前提としたAPI専用のプロプライエタリモデルであり、ローカルLLMとしての公開やウェイトのダウンロード提供はありません。",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-12-362e01610276",
+      "date": "2026-12-12",
+      "title": "Cue Browser向けの公式ローカルAIフリート「CueOrb/Cue-Models-GGUF」が更新",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/CueOrb/Cue-Models-GGUF",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "自律的なブラウザ操作やRAG検索向けに微調整されたGGUFモデル「CueOrb/Cue-Models-GGUF」がHugging Faceで更新されました。Q4_K_Mなどの量子化版が利用可能です。",
+      "impact": "デスクトップ自動化やエージェント用途に最適化されたローカルAIを手軽に導入できるようになりますが、ベースモデルやアーキテクチャの詳細は明かされていません。",
+      "details": "CueOrbが公開した「CueOrb/Cue-Models-GGUF」は、独自ブラウザでのエージェント動作や厳格なJSONスキーマ出力、ハイブリッドRAG検索向けにファインチューニングされたGGUF形式のモデル群です。F16、Q4_K_M、Q8_0などの量子化バリエーションが提供されており、推奨されるQ4_K_M版の実行には約37GB以上のシステムRAM（フルGPUオフロード時は約36GBのVRAM）の目安が必要です。ライセンスはApache-2.0ですが、具体的なベースモデルや詳細なアーキテクチャ情報は公開されていません。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "cue",
+        "cue-browser",
+        "agent",
+        "rag",
+        "local-ai",
+        "text-generation"
+      ],
+      "model_meta": {
+        "model_id": "CueOrb/Cue-Models-GGUF",
+        "author": "CueOrb",
+        "license": "apache-2.0",
+        "base_model": "",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 2411,
+        "likes": 2,
+        "last_modified": "2026-12-12T12:10:31.000Z",
+        "quantizations": [
+          "F16",
+          "Q4_K_M",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 639150592,
+            "files": [
+              "Cue-RAG-Embed-0.6B-Q8_0.gguf"
+            ],
+            "size": "609.5 MB"
+          },
+          {
+            "quantization": "F16",
+            "size_bytes": 1791380576,
+            "files": [
+              "mmproj-Cue-UltraLite-0.8B-F16.gguf",
+              "mmproj-Cue-Lite-2B-F16.gguf",
+              "mmproj-Cue-Mid-9B-F16.gguf"
+            ],
+            "size": "1.7 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 32617986944,
+            "files": [
+              "Cue-UltraLite-0.8B-Q4_K_M.gguf",
+              "Cue-Lite-2B-Q4_K_M.gguf",
+              "Cue-RAG-Embed-4B-Q4_K_M.gguf",
+              "Cue-RAG-Rerank-4B-Q4_K_M.gguf",
+              "Cue-Mid-9B-Q4_K_M.gguf",
+              "Cue-Heavy-30B-Q4_K_M.gguf"
+            ],
+            "size": "30.4 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 32617986944,
+            "files": [
+              "Cue-UltraLite-0.8B-Q4_K_M.gguf",
+              "Cue-Lite-2B-Q4_K_M.gguf",
+              "Cue-RAG-Embed-4B-Q4_K_M.gguf",
+              "Cue-RAG-Rerank-4B-Q4_K_M.gguf",
+              "Cue-Mid-9B-Q4_K_M.gguf",
+              "Cue-Heavy-30B-Q4_K_M.gguf"
+            ],
+            "size": "30.4 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q8_0",
+            "size_bytes": 639150592,
+            "files": [
+              "Cue-RAG-Embed-0.6B-Q8_0.gguf"
+            ],
+            "size": "609.5 MB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 32617986944,
+            "files": [
+              "Cue-UltraLite-0.8B-Q4_K_M.gguf",
+              "Cue-Lite-2B-Q4_K_M.gguf",
+              "Cue-RAG-Embed-4B-Q4_K_M.gguf",
+              "Cue-RAG-Rerank-4B-Q4_K_M.gguf",
+              "Cue-Mid-9B-Q4_K_M.gguf",
+              "Cue-Heavy-30B-Q4_K_M.gguf"
+            ],
+            "size": "30.4 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 30.38,
+          "system_ram_min_gib": 37.0,
+          "system_ram_recommended_gib": 45.5,
+          "full_gpu_vram_rough_gib": 36.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 17,
+        "gguf_files": [
+          {
+            "name": "adapters/cue-rag-embed-0.6b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 20212416,
+            "size": "19.3 MB"
+          },
+          {
+            "name": "adapters/cue-ultralite-0.8b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 25572704,
+            "size": "24.4 MB"
+          },
+          {
+            "name": "adapters/cue-lite-2b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 43660608,
+            "size": "41.6 MB"
+          },
+          {
+            "name": "adapters/cue-heavy-30b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 53504128,
+            "size": "51.0 MB"
+          },
+          {
+            "name": "adapters/cue-rag-embed-4b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 66095168,
+            "size": "63.0 MB"
+          },
+          {
+            "name": "adapters/cue-rag-rerank-4b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 66095200,
+            "size": "63.0 MB"
+          },
+          {
+            "name": "adapters/cue-mid-9b-lora.gguf",
+            "quantization": "",
+            "size_bytes": 116409952,
+            "size": "111.0 MB"
+          },
+          {
+            "name": "mmproj-Cue-UltraLite-0.8B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 204987232,
+            "size": "195.5 MB"
+          },
+          {
+            "name": "Cue-UltraLite-0.8B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 534701728,
+            "size": "509.9 MB"
+          },
+          {
+            "name": "Cue-RAG-Embed-0.6B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 639150592,
+            "size": "609.5 MB"
+          },
+          {
+            "name": "mmproj-Cue-Lite-2B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 668227264,
+            "size": "637.3 MB"
+          },
+          {
+            "name": "mmproj-Cue-Mid-9B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 918166080,
+            "size": "875.6 MB"
+          },
+          {
+            "name": "Cue-Lite-2B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 1285207712,
+            "size": "1.2 GB"
+          },
+          {
+            "name": "Cue-RAG-Embed-4B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 2496703776,
+            "size": "2.3 GB"
+          },
+          {
+            "name": "Cue-RAG-Rerank-4B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 2496717472,
+            "size": "2.3 GB"
+          },
+          {
+            "name": "Cue-Mid-9B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 6880892832,
+            "size": "6.4 GB"
+          },
+          {
+            "name": "Cue-Heavy-30B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18923763424,
+            "size": "17.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 19.3 MB〜17.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「CueOrb/Cue-Models-GGUF」が更新されています。確認時点の指標は downloads=2,411、likes=2 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, Q4_K_M, Q8_0。GGUFファイルは 17 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 19.3 MB〜17.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-12-61fb562ca40d",
+      "date": "2026-12-12",
+      "title": "Qwen4ベースの改変モデル「Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "Qwen/Qwen4-35B-A3Bをベースに、量子化グリッドの適用とアブレーション処理を施した非検閲版GGUFモデルがHugging Faceで公開されました。",
+      "impact": "ローカル環境でQwen4の35Bスケールの非検閲モデルを実行可能にし、多様な量子化フォーマットの選択肢を提供します。",
+      "details": "Abirayが公開した本モデルは、Qwen4-35B-A3BをベースにISTA-DASLabのGSQ-RCO量子化とOpenUncensoredによるアブレーション処理を組み合わせて再構築したGGUFビルドです。BF16、IQ4_NL、Q8_0など多数の量子化フォーマットが含まれており、Q8_0版のファイルサイズは約20.27GB、実行には25.5GB以上のシステムRAMまたは約24.5GBのVRAMが推奨されます。ライセンスはApache-2.0に準拠しています。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "gsq-rco",
+        "imatrix",
+        "uncensored",
+        "abliterated",
+        "qwen4",
+        "qwen4exp",
+        "moe"
+      ],
+      "model_meta": {
+        "model_id": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "author": "Abiray",
+        "license": "apache-2.0",
+        "base_model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 85759,
+        "likes": 44,
+        "last_modified": "2026-12-12T12:05:24.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ4_NL",
+          "IQ2_S",
+          "Q2_K_XL",
+          "IQ3_XXS",
+          "IQ3_S",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 902822656,
+            "files": [
+              "mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf"
+            ],
+            "size": "861.0 MB"
+          },
+          {
+            "quantization": "IQ4_NL",
+            "size_bytes": 11520258272,
+            "files": [
+              "ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ],
+            "size": "10.7 GB"
+          },
+          {
+            "quantization": "IQ2_S",
+            "size_bytes": 13814210912,
+            "files": [
+              "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ2_S-00001-of-00002.gguf"
+            ],
+            "size": "12.9 GB"
+          },
+          {
+            "quantization": "Q2_K_XL",
+            "size_bytes": 15389868384,
+            "files": [
+              "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "14.3 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 16343220576,
+            "files": [
+              "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf"
+            ],
+            "size": "15.2 GB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 17335370080,
+            "files": [
+              "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_S-00001-of-00002.gguf"
+            ],
+            "size": "16.1 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 21760487616,
+            "files": [
+              "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf"
+            ],
+            "size": "20.3 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "quality": {
+            "quantization": "Q8_0",
+            "size_bytes": 21760487616,
+            "files": [
+              "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf"
+            ],
+            "size": "20.3 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q8_0",
+          "model_file_size_gib": 20.27,
+          "system_ram_min_gib": 25.5,
+          "system_ram_recommended_gib": 31.5,
+          "full_gpu_vram_rough_gib": 24.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "明示あり",
+            "basis": "モデルカードにLM Studioに関する記載があります。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "明示あり",
+            "basis": "モデルカードにKoboldCppに関する記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "情報不足",
+            "basis": "対話用途を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 7,
+        "gguf_files": [
+          {
+            "name": "mmproj-Qwen4-35B-A3B-Uncensored-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822656,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "quantization": "IQ4_NL",
+            "size_bytes": 11520258272,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ2_S-00001-of-00002.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 13814210912,
+            "size": "12.9 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 15389868384,
+            "size": "14.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 16343220576,
+            "size": "15.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_S-00001-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 17335370080,
+            "size": "16.1 GB"
+          },
+          {
+            "name": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 861.0 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF」が更新されています。確認時点の指標は downloads=85,759、likes=44 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF, OpenUncensored/Qwen4-35B-A3B-Uncensored。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ4_NL, IQ2_S, Q2_K_XL, IQ3_XXS, IQ3_S, Q8_0。GGUFファイルは 7 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 861.0 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-11-b68673b96c46",
       "date": "2026-12-11",
