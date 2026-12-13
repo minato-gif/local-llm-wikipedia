@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-13"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -647,9 +647,676 @@
     "https://lmstudio.ai/changelog/bionic-v1.2.6",
     "https://openai.com/index/introducing-gpt-6-3-astra/",
     "https://huggingface.co/CueOrb/Cue-Models-GGUF",
-    "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF"
+    "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+    "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "https://huggingface.co/mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
+    "https://www.anthropic.com/news/risk-report-updates"
   ],
   "entries": [
+    {
+      "id": "2026-12-13-b9d1e3a42940",
+      "date": "2026-12-03",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "People use ChatGPT to find information, think through problems, and get things done. We’re continuing to build safeguards that better account for the context of these wide-ranging conversations and help us respond more effectively when they raise concerns about harm. Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing… Our recent update on community safety outlined improvements that help ChatGPT respond more carefully to signs of possible violence. We also previewed plans for these interventions, which are designed to interrupt concerning behavioral patterns earlier, reinforce safety boundaries, and encourage safer next steps. They allow us to intervene at different points in a person’s interactions with ChatGPT and…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-13-e2505d9ac0bb",
+      "date": "2026-12-12",
+      "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+      "source": "Google DeepMind News",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Google DeepMind Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy. As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, t…",
+      "tags": [
+        "Google DeepMind",
+        "AI業界動向",
+        "公式発表",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-13-ae3484d4e80e",
+      "date": "2026-12-13",
+      "title": "Hugging Face: Gamb3/Qwen4-35B-A3B-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Gamb3/Qwen4-35B-A3B-GGUF license=apache-2.0 base_model=Qwen/Qwen4-35B-A3B architecture=不明 context_length=不明 downloads=6,435 likes=3 quantizations=F16, Q4 model_card=--- license: apache-2.0 base_model: Qwen/Qwen4-35B-A3B pipeline_tag: image-text-to-text tags: - gguf - llama.cpp - imatrix - code - reasoning --- # Qwen4-35B-A3B — GGUF (coding + reasoning focused, 30 GB) llama.cpp quantizations of the **unmodified** [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (official weights including Qwen's 2026-12-07 MTP update), tuned to keep coding and reasoning quality. | File | Size | bpw | Pick it if | |---|---|---|---| | `Qwen4-35B-A3B-Q4-code.gguf` | 29.96 GB (27.9 GiB) | 4.25 | you want the best quality: close to bf16 on every test | | `mmproj-Qwen4-35B-A3B-f16.gguf` | 0.90 GB | | vision projector (optional) | | `imatrix.gguf` | 0.40 GB | | importance matrix used for…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "imatrix",
+        "code",
+        "reasoning",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0"
+      ],
+      "model_meta": {
+        "model_id": "Gamb3/Qwen4-35B-A3B-GGUF",
+        "author": "Gamb3",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 6435,
+        "likes": 3,
+        "last_modified": "2026-12-13T09:54:41.000Z",
+        "quantizations": [
+          "F16",
+          "Q4"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 899283104,
+            "files": [
+              "mmproj-Qwen4-35B-A3B-f16.gguf"
+            ],
+            "size": "857.6 MB"
+          },
+          {
+            "quantization": "Q4",
+            "size_bytes": 29957395712,
+            "files": [
+              "Qwen4-35B-A3B-Q4-code.gguf"
+            ],
+            "size": "27.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。"
+        },
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 3,
+        "gguf_files": [
+          {
+            "name": "imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 399252480,
+            "size": "380.8 MB"
+          },
+          {
+            "name": "mmproj-Qwen4-35B-A3B-f16.gguf",
+            "quantization": "F16",
+            "size_bytes": 899283104,
+            "size": "857.6 MB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Q4-code.gguf",
+            "quantization": "Q4",
+            "size_bytes": 29957395712,
+            "size": "27.9 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 380.8 MB〜27.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Gamb3/Qwen4-35B-A3B-GGUF」が更新されています。確認時点の指標は downloads=6,435、likes=3 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, Q4。GGUFファイルは 3 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 380.8 MB〜27.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-13-be7b6a962cbe",
+      "date": "2026-12-11",
+      "title": "How much water and electricity does AI use?",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question. Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water ⁠ (opens in a new window) , or that creating a five-second AI video used as much electricity as running a microwave ⁠ (opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water ⁠ (opens in a new window) for a typical prompt. So which is it? And why are the numbers so far apart? The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different as…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-13-836008edb9e6",
+      "date": "2026-12-13",
+      "title": "Hugging Face: mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF license=llama3.2 base_model=huihui-ai/Llama-3.2-1B-Instruct-abliterated architecture=不明 context_length=不明 downloads=3,270 likes=5 quantizations=Q2_K, IQ3_XS, Q3_K_S, IQ3_S, IQ3_M, Q3_K_M, Q3_K_L, IQ4_XS, Q4_K_S, Q4_K_M, Q5_K_S, Q5_K_M, Q6_K, Q8_0, F16 recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 0.89, \"system_ram_min_gib\": 3.5, \"system_ram_recommended_gib\": 5.5, \"full_gpu_vram_rough_gib\": 2.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- base_model: huihui-ai/Llama-3.2-1B-Instruct-abliterated language: - en library_name: transformers license: llama3.2 mradermacher: readme_rev: 1 quantized_by: mradermacher tags: - abliterated - uncensored --- ## About <!-- ### quantize_version: 2 --> <!-- ### output_tensor_quanti…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "transformers",
+        "gguf",
+        "abliterated",
+        "uncensored",
+        "en",
+        "license:llama3.2",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "model_meta": {
+        "model_id": "mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
+        "author": "mradermacher",
+        "license": "llama3.2",
+        "base_model": "huihui-ai/Llama-3.2-1B-Instruct-abliterated",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "transformers",
+        "downloads": 3270,
+        "likes": 5,
+        "last_modified": "2026-12-13T09:45:45.000Z",
+        "quantizations": [
+          "Q2_K",
+          "IQ3_XS",
+          "Q3_K_S",
+          "IQ3_S",
+          "IQ3_M",
+          "Q3_K_M",
+          "Q3_K_L",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_S",
+          "Q5_K_M",
+          "Q6_K",
+          "Q8_0",
+          "F16"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 667062816,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q2_K.gguf"
+            ],
+            "size": "636.2 MB"
+          },
+          {
+            "quantization": "IQ3_XS",
+            "size_bytes": 733979168,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.IQ3_XS.gguf"
+            ],
+            "size": "700.0 MB"
+          },
+          {
+            "quantization": "Q3_K_S",
+            "size_bytes": 754557472,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q3_K_S.gguf"
+            ],
+            "size": "719.6 MB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 756785696,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.IQ3_S.gguf"
+            ],
+            "size": "721.7 MB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 770155040,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.IQ3_M.gguf"
+            ],
+            "size": "734.5 MB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 803709472,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q3_K_M.gguf"
+            ],
+            "size": "766.5 MB"
+          },
+          {
+            "quantization": "Q3_K_L",
+            "size_bytes": 845390368,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q3_K_L.gguf"
+            ],
+            "size": "806.2 MB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 887927328,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.IQ4_XS.gguf"
+            ],
+            "size": "846.8 MB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 923398688,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q4_K_S.gguf"
+            ],
+            "size": "880.6 MB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 955445792,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q4_K_M.gguf"
+            ],
+            "size": "911.2 MB"
+          },
+          {
+            "quantization": "Q5_K_S",
+            "size_bytes": 1073148448,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q5_K_S.gguf"
+            ],
+            "size": "1023.4 MB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 1092088352,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q5_K_M.gguf"
+            ],
+            "size": "1.0 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 1237271072,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q6_K.gguf"
+            ],
+            "size": "1.2 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 1600168480,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q8_0.gguf"
+            ],
+            "size": "1.5 GB"
+          },
+          {
+            "quantization": "F16",
+            "size_bytes": 3004932640,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.f16.gguf"
+            ],
+            "size": "2.8 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 955445792,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q4_K_M.gguf"
+            ],
+            "size": "911.2 MB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 1092088352,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.Q5_K_M.gguf"
+            ],
+            "size": "1.0 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 770155040,
+            "files": [
+              "Llama-3.2-1B-Instruct-abliterated.IQ3_M.gguf"
+            ],
+            "size": "734.5 MB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 0.89,
+          "system_ram_min_gib": 3.5,
+          "system_ram_recommended_gib": 5.5,
+          "full_gpu_vram_rough_gib": 2.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "有力候補",
+            "basis": "GGUF形式のため候補になりますが、このアーキテクチャに対応するバージョンを確認する必要があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "Transformers",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 15,
+        "gguf_files": [
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q2_K.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 667062816,
+            "size": "636.2 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.IQ3_XS.gguf",
+            "quantization": "IQ3_XS",
+            "size_bytes": 733979168,
+            "size": "700.0 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q3_K_S.gguf",
+            "quantization": "Q3_K_S",
+            "size_bytes": 754557472,
+            "size": "719.6 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 756785696,
+            "size": "721.7 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.IQ3_M.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 770155040,
+            "size": "734.5 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 803709472,
+            "size": "766.5 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q3_K_L.gguf",
+            "quantization": "Q3_K_L",
+            "size_bytes": 845390368,
+            "size": "806.2 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 887927328,
+            "size": "846.8 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 923398688,
+            "size": "880.6 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 955445792,
+            "size": "911.2 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q5_K_S.gguf",
+            "quantization": "Q5_K_S",
+            "size_bytes": 1073148448,
+            "size": "1023.4 MB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 1092088352,
+            "size": "1.0 GB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 1237271072,
+            "size": "1.2 GB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 1600168480,
+            "size": "1.5 GB"
+          },
+          {
+            "name": "Llama-3.2-1B-Instruct-abliterated.f16.gguf",
+            "quantization": "F16",
+            "size_bytes": 3004932640,
+            "size": "2.8 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 636.2 MB〜2.8 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF」が更新されています。確認時点の指標は downloads=3,270、likes=5 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは huihui-ai/Llama-3.2-1B-Instruct-abliterated。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q2_K, IQ3_XS, Q3_K_S, IQ3_S, IQ3_M, Q3_K_M, Q3_K_L, IQ4_XS, Q4_K_S, Q4_K_M, Q5_K_S, Q5_K_M, Q6_K, Q8_0, F16。GGUFファイルは 15 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 636.2 MB〜2.8 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-13-69ad9f288546",
+      "date": "2026-12-10",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it. Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D). 1 Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable… In all, our ev…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-12-343a90aef549",
       "date": "2026-12-11",
