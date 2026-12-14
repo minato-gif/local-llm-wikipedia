@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-13"
+    "last_updated": "2026-12-14"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -653,9 +653,124 @@
     "https://huggingface.co/Gamb3/Qwen4-35B-A3B-GGUF",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
     "https://huggingface.co/mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
-    "https://www.anthropic.com/news/risk-report-updates"
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://huggingface.co/barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit"
   ],
   "entries": [
+    {
+      "id": "2026-12-14-a0ab5cc07afc",
+      "date": "2026-12-14",
+      "title": "Apple Silicon向け2bit量子化モデル「Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "Apple Siliconでの動作を想定したMLX形式の2bit量子化モデルが公開されました。Qwen3.8-27BをベースにしたTernary-Bonsai-2.5-27Bに対し、非検閲化の編集とマルチトークン予測ヘッドが組み込まれています。",
+      "impact": "Apple Silicon環境において、軽量な2bit量子化により大規模な27Bパラメータモデルのローカル実行を効率化します。",
+      "details": "モデルはMLXライブラリを使用し、Apple Silicon Mac上で動作するように設計されています。言語ウェイトとFP16のビジョンタワーを含め約8.6GBのサイズとなっており、MTP（マルチトークン予測）用ドラフトヘッドも同梱されています。ベースモデルの特性を引き継ぎつつ、非検閲版として調整されていますが、実際のローカル実行時には対応するMLXランタイムや十分なハードウェアリソースが必要です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "mlx",
+        "safetensors",
+        "prism_hadamard_qwen35",
+        "apple-silicon",
+        "2-bit",
+        "ternary",
+        "bonsai",
+        "prismml"
+      ],
+      "model_meta": {
+        "model_id": "barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit",
+        "author": "barozp",
+        "license": "apache-2.0",
+        "base_model": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF, prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit, Qwen/Qwen3.8-27B",
+        "architectures": [],
+        "model_type": "prism_hadamard_qwen35",
+        "context_length": 262144,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "mlx",
+        "downloads": 2207,
+        "likes": 0,
+        "last_modified": "2026-12-14T01:58:54.000Z",
+        "quantizations": [],
+        "quantization_options": [],
+        "quantization_recommendation": {},
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "MLX",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          },
+          {
+            "label": "長文コンテキスト",
+            "rating": "高",
+            "basis": "config/APIから最大コンテキスト長 262,144 tokens を確認。実用上の推奨値はメモリ量で変わります。"
+          }
+        ],
+        "gguf_file_count": 0,
+        "gguf_files": [],
+        "hardware_hint": "GGUF容量をAPIから確認できませんでした。対象ファイルの容量とランタイム側のメモリ見積もりを確認してください。",
+        "runtime_hint": ""
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit」が更新されています。確認時点の指標は downloads=2,207、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF, prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit, Qwen/Qwen3.8-27B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "GGUF容量をAPIから確認できませんでした。対象ファイルの容量とランタイム側のメモリ見積もりを確認してください。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-13-b9d1e3a42940",
       "date": "2026-12-03",
