@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-16"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -654,9 +654,797 @@
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
     "https://huggingface.co/mradermacher/Llama-3.2-1B-Instruct-abliterated-GGUF",
     "https://www.anthropic.com/news/risk-report-updates",
-    "https://huggingface.co/barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit"
+    "https://huggingface.co/barozp/Ternary-Bonsai-2.5-27B-Uncensored-MLX-2bit",
+    "https://openai.com/index/enterprise-ai-in-2027/",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://huggingface.co/GetAwen/Qwen4-35B-A3B-VQ64-GGUF",
+    "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+    "https://huggingface.co/blog/MiniMaxAI/forge-v2"
   ],
   "entries": [
+    {
+      "id": "2026-12-16-89d446739107",
+      "date": "2026-12-14",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Frontier firms preview how enterprise AI will evolve in 2027. AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November. Frontier firms offer a glimpse into how AI is reshaping everyday work. For example, regular use of AI agents to navigate websites and operate software was 7x as common at frontier firms as at typical firms. At a typical firm, an engineer may ask AI to explain code or suggest a fix. At a frontier firm, an engineer might coordinate multiple agents to tackle work previously too resource-intensive to pursue. Engineers at Asana , a frontier firm that makes work management software, used up to four Codex agents in parallel to replace an outdated testing syst…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-16-9d16164b7cd4",
+      "date": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "Google DeepMind News",
+      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Google DeepMind Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+      "tags": [
+        "Google DeepMind",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-16-df10eccdb325",
+      "date": "2026-12-16",
+      "title": "Hugging Face: GetAwen/Qwen4-35B-A3B-VQ64-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/GetAwen/Qwen4-35B-A3B-VQ64-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=GetAwen/Qwen4-35B-A3B-VQ64-GGUF license=apache-2.0 base_model=Qwen/Qwen4-35B-A3B architecture=不明 context_length=不明 downloads=16,326 likes=3 quantizations=Q6, Q2, Q4_0, BF16, Q2_PURE80_S3, Q2_S3 recommended_quantization=Q4_0 memory_estimate={\"basis_quantization\": \"Q4_0\", \"model_file_size_gib\": 1.02, \"system_ram_min_gib\": 3.5, \"system_ram_recommended_gib\": 5.5, \"full_gpu_vram_rough_gib\": 2.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: Qwen/Qwen4-35B-A3B tags: - gguf - vq64 - moe - qwen4 --- # Qwen4-35B-A3B-VQ64-GGUF Single-file 16 KiB-aligned `VQ64` (tile16 fused `gate|up` + `down` MoE experts, 720 KiB/expert) quantization of **Qwen4-35B-A3B** built directly from BF16 weights (`unsloth/Qwen4-35B-A3B-GGUF` commit `baa46a43ed24a6d0a8f058087cab2cae7f4e84cd`) with per-expert `imatrix` calibrat…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "vq64",
+        "moe",
+        "qwen4",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "model_meta": {
+        "model_id": "GetAwen/Qwen4-35B-A3B-VQ64-GGUF",
+        "author": "GetAwen",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "",
+        "downloads": 16326,
+        "likes": 3,
+        "last_modified": "2026-12-15T16:29:48.000Z",
+        "quantizations": [
+          "Q6",
+          "Q2",
+          "Q4_0",
+          "BF16",
+          "Q2_PURE80_S3",
+          "Q2_S3"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q2",
+            "size_bytes": 545652736,
+            "files": [
+              "experiments/mtp-qwen4-w5-nvq2-s3.gguf",
+              "experiments/mtp-qwen4-w6-nvq2-s3.gguf"
+            ],
+            "size": "520.4 MB"
+          },
+          {
+            "quantization": "Q4_0",
+            "size_bytes": 1100415456,
+            "files": [
+              "experiments/dflash2-kitty-q4_0.gguf",
+              "experiments/dflash2-kitty-v2-q4_0.gguf",
+              "experiments/mtp-qwen4-w5-q4_0-s3.gguf"
+            ],
+            "size": "1.0 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 1602945440,
+            "files": [
+              "experiments/dflash2-kitty-bf16.gguf",
+              "experiments/dflash2-kitty-v2-bf16.gguf"
+            ],
+            "size": "1.5 GB"
+          },
+          {
+            "quantization": "Q2_PURE80_S3",
+            "size_bytes": 23137648640,
+            "files": [
+              "experiments/qwen4_w6_nvq2_pure80_s3.gguf"
+            ],
+            "size": "21.5 GB"
+          },
+          {
+            "quantization": "Q2_S3",
+            "size_bytes": 23867162624,
+            "files": [
+              "experiments/qwen4_w5_nvq2_s3.gguf"
+            ],
+            "size": "22.2 GB"
+          },
+          {
+            "quantization": "Q6",
+            "size_bytes": 135283060160,
+            "files": [
+              "mtp-qwen4-35b-a3b-vq64-shared.gguf",
+              "qwen4_vq64_fused.gguf",
+              "experiments/qwen4_vq64_w4_dense.gguf",
+              "experiments/qwen4_vq64_weighted_w1.gguf",
+              "experiments/qwen4_vq64_w4_gsq18.gguf",
+              "experiments/qwen4_vq64_weighted_w2.gguf",
+              "experiments/qwen4_vq64_weighted_w3b1.gguf"
+            ],
+            "size": "126.0 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_0",
+            "size_bytes": 1100415456,
+            "files": [
+              "experiments/dflash2-kitty-q4_0.gguf",
+              "experiments/dflash2-kitty-v2-q4_0.gguf",
+              "experiments/mtp-qwen4-w5-q4_0-s3.gguf"
+            ],
+            "size": "1.0 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_0",
+          "model_file_size_gib": 1.02,
+          "system_ram_min_gib": 3.5,
+          "system_ram_recommended_gib": 5.5,
+          "full_gpu_vram_rough_gib": 2.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "有力候補",
+            "basis": "GGUF形式のため候補になりますが、このアーキテクチャに対応するバージョンを確認する必要があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 16,
+        "gguf_files": [
+          {
+            "name": "mtp-qwen4-35b-a3b-vq64-shared.gguf",
+            "quantization": "Q6",
+            "size_bytes": 238595520,
+            "size": "227.5 MB"
+          },
+          {
+            "name": "experiments/mtp-qwen4-w5-nvq2-s3.gguf",
+            "quantization": "Q2",
+            "size_bytes": 272826368,
+            "size": "260.2 MB"
+          },
+          {
+            "name": "experiments/mtp-qwen4-w6-nvq2-s3.gguf",
+            "quantization": "Q2",
+            "size_bytes": 272826368,
+            "size": "260.2 MB"
+          },
+          {
+            "name": "experiments/dflash2-kitty-q4_0.gguf",
+            "quantization": "Q4_0",
+            "size_bytes": 297418976,
+            "size": "283.6 MB"
+          },
+          {
+            "name": "experiments/dflash2-kitty-v2-q4_0.gguf",
+            "quantization": "Q4_0",
+            "size_bytes": 297419008,
+            "size": "283.6 MB"
+          },
+          {
+            "name": "experiments/mtp-qwen4-w5-q4_0-s3.gguf",
+            "quantization": "Q4_0",
+            "size_bytes": 505577472,
+            "size": "482.2 MB"
+          },
+          {
+            "name": "experiments/dflash2-kitty-bf16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 801472704,
+            "size": "764.3 MB"
+          },
+          {
+            "name": "experiments/dflash2-kitty-v2-bf16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 801472736,
+            "size": "764.3 MB"
+          },
+          {
+            "name": "qwen4_vq64_fused.gguf",
+            "quantization": "Q6",
+            "size_bytes": 21073592320,
+            "size": "19.6 GB"
+          },
+          {
+            "name": "experiments/qwen4_vq64_w4_dense.gguf",
+            "quantization": "Q6",
+            "size_bytes": 21878046720,
+            "size": "20.4 GB"
+          },
+          {
+            "name": "experiments/qwen4_vq64_weighted_w1.gguf",
+            "quantization": "Q6",
+            "size_bytes": 22472392704,
+            "size": "20.9 GB"
+          },
+          {
+            "name": "experiments/qwen4_vq64_w4_gsq18.gguf",
+            "quantization": "Q6",
+            "size_bytes": 22796599296,
+            "size": "21.2 GB"
+          },
+          {
+            "name": "experiments/qwen4_vq64_weighted_w2.gguf",
+            "quantization": "Q6",
+            "size_bytes": 22996680704,
+            "size": "21.4 GB"
+          },
+          {
+            "name": "experiments/qwen4_w6_nvq2_pure80_s3.gguf",
+            "quantization": "Q2_PURE80_S3",
+            "size_bytes": 23137648640,
+            "size": "21.5 GB"
+          },
+          {
+            "name": "experiments/qwen4_vq64_weighted_w3b1.gguf",
+            "quantization": "Q6",
+            "size_bytes": 23827152896,
+            "size": "22.2 GB"
+          },
+          {
+            "name": "experiments/qwen4_w5_nvq2_s3.gguf",
+            "quantization": "Q2_S3",
+            "size_bytes": 23867162624,
+            "size": "22.2 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 227.5 MB〜22.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「GetAwen/Qwen4-35B-A3B-VQ64-GGUF」が更新されています。確認時点の指標は downloads=16,326、likes=3 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q6, Q2, Q4_0, BF16, Q2_PURE80_S3, Q2_S3。GGUFファイルは 16 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 227.5 MB〜22.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-16-6ee5fc4009d9",
+      "date": "2026-12-16",
+      "title": "Hugging Face: CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF license=apache-2.0 base_model=ukisai/Swift-Qwen4-35B-A3B, OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic, Blackfrost-AI/Cyber-Frost-35B, rezraf/Qwen4-35B-A3B-Cyber, ukisai/Swift-Qwen4-35B-A3B-GGUF architecture=不明 context_length=不明 downloads=2,027 likes=1 quantizations=BF16, IQ2_S, IQ3_S, IQ3_XXS, Q2_K_XL, IQ4_XS, Q4_K_XL, Q5_K_XL, Q6_K_XL, Q8_K_XL recommended_quantization=IQ4_XS memory_estimate={\"basis_quantization\": \"IQ4_XS\", \"model_file_size_gib\": 30.21, \"system_ram_min_gib\": 37.0, \"system_ram_recommended_gib\": 45.0, \"full_gpu_vram_rough_gib\": 36.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: - ukisai/Swift-Qwen4-35B-A3B - OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic - Blackfrost-AI/Cyber-Frost-35B - rezraf/Qwen4-…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "qwen4",
+        "qwen4exp",
+        "moe",
+        "swift",
+        "heretic",
+        "cybersecurity",
+        "red-team"
+      ],
+      "model_meta": {
+        "model_id": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+        "author": "CreeJee",
+        "license": "apache-2.0",
+        "base_model": "ukisai/Swift-Qwen4-35B-A3B, OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic, Blackfrost-AI/Cyber-Frost-35B, rezraf/Qwen4-35B-A3B-Cyber, ukisai/Swift-Qwen4-35B-A3B-GGUF",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 2027,
+        "likes": 1,
+        "last_modified": "2026-12-15T16:26:24.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ2_S",
+          "IQ3_S",
+          "IQ3_XXS",
+          "Q2_K_XL",
+          "IQ4_XS",
+          "Q4_K_XL",
+          "Q5_K_XL",
+          "Q6_K_XL",
+          "Q8_K_XL"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 902822016,
+            "files": [
+              "mmproj-BF16.gguf"
+            ],
+            "size": "861.0 MB"
+          },
+          {
+            "quantization": "IQ2_S",
+            "size_bytes": 25678385856,
+            "files": [
+              "GSQ-RCO-IQ2_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ2_S-Multilingual-Fix-00002-of-00002.gguf",
+              "GSQ-RCO-IQ2_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ2_S-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "23.9 GB"
+          },
+          {
+            "quantization": "Q2_K_XL",
+            "size_bytes": 26680824448,
+            "files": [
+              "GSQ-RCO-Q2_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-Q2_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+              "GSQ-RCO-Q2_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-Q2_K_XL-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "24.8 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 27708428992,
+            "files": [
+              "GSQ-RCO-IQ3_XXS/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_XXS-Multilingual-Fix-00002-of-00002.gguf",
+              "GSQ-RCO-IQ3_XXS/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_XXS-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "25.8 GB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 28719256256,
+            "files": [
+              "GSQ-RCO-IQ3_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_S-Multilingual-Fix-00002-of-00002.gguf",
+              "GSQ-RCO-IQ3_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_S-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "26.7 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 32442823072,
+            "files": [
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "30.2 GB"
+          },
+          {
+            "quantization": "Q4_K_XL",
+            "size_bytes": 36362531232,
+            "files": [
+              "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "33.9 GB"
+          },
+          {
+            "quantization": "Q5_K_XL",
+            "size_bytes": 43198980960,
+            "files": [
+              "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q5_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q5_K_XL-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "40.2 GB"
+          },
+          {
+            "quantization": "Q6_K_XL",
+            "size_bytes": 52211487136,
+            "files": [
+              "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q6_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q6_K_XL-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "48.6 GB"
+          },
+          {
+            "quantization": "Q8_K_XL",
+            "size_bytes": 61091348832,
+            "files": [
+              "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q8_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q8_K_XL-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "56.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 32442823072,
+            "files": [
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "30.2 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "low_memory": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 32442823072,
+            "files": [
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00002-of-00002.gguf",
+              "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00001-of-00002.gguf"
+            ],
+            "size": "30.2 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "IQ4_XS",
+          "model_file_size_gib": 30.21,
+          "system_ram_min_gib": 37.0,
+          "system_ram_recommended_gib": 45.0,
+          "full_gpu_vram_rough_gib": 36.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "情報不足",
+            "basis": "対話用途を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "中",
+            "basis": "多言語対応の記載はありますが、日本語の品質は個別に確認する必要があります。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 20,
+        "gguf_files": [
+          {
+            "name": "lora/Swift-Qwen4-35B-A3B-Heretic-Cyber-LoRA.gguf",
+            "quantization": "",
+            "size_bytes": 238314560,
+            "size": "227.3 MB"
+          },
+          {
+            "name": "mmproj-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822016,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "GSQ-RCO-IQ2_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ2_S-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "GSQ-RCO-IQ3_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_S-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "GSQ-RCO-IQ3_XXS/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_XXS-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "GSQ-RCO-Q2_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-Q2_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "Q4_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "GSQ-RCO-IQ2_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ2_S-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 14158127616,
+            "size": "13.2 GB"
+          },
+          {
+            "name": "GSQ-RCO-Q2_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-Q2_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "Q2_K_XL",
+            "size_bytes": 15160566208,
+            "size": "14.1 GB"
+          },
+          {
+            "name": "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q5_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "Q5_K_XL",
+            "size_bytes": 15360344256,
+            "size": "14.3 GB"
+          },
+          {
+            "name": "GSQ-RCO-IQ3_XXS/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_XXS-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 16188170752,
+            "size": "15.1 GB"
+          },
+          {
+            "name": "GSQ-RCO-IQ3_S/Swift-Qwen4-35B-A3B-Heretic-Cyber-GSQ-RCO-IQ3_S-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 17198998016,
+            "size": "16.0 GB"
+          },
+          {
+            "name": "UD-IQ4_XS/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-IQ4_XS-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 20922564832,
+            "size": "19.5 GB"
+          },
+          {
+            "name": "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q6_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "Q6_K_XL",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q8_K_XL-Multilingual-Fix-00002-of-00002.gguf",
+            "quantization": "Q8_K_XL",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "Q4_K_XL",
+            "size_bytes": 24842272992,
+            "size": "23.1 GB"
+          },
+          {
+            "name": "UD-Q5_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q5_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "Q5_K_XL",
+            "size_bytes": 27838636704,
+            "size": "25.9 GB"
+          },
+          {
+            "name": "UD-Q6_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q6_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "Q6_K_XL",
+            "size_bytes": 30450999520,
+            "size": "28.4 GB"
+          },
+          {
+            "name": "UD-Q8_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q8_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+            "quantization": "Q8_K_XL",
+            "size_bytes": 39330861216,
+            "size": "36.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 227.3 MB〜36.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF」が更新されています。確認時点の指標は downloads=2,027、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは ukisai/Swift-Qwen4-35B-A3B, OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic, Blackfrost-AI/Cyber-Frost-35B, rezraf/Qwen4-35B-A3B-Cyber, ukisai/Swift-Qwen4-35B-A3B-GGUF。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ2_S, IQ3_S, IQ3_XXS, Q2_K_XL, IQ4_XS, Q4_K_XL, Q5_K_XL, Q6_K_XL, Q8_K_XL。GGUFファイルは 20 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 227.3 MB〜36.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-16-8b694ad4b46f",
+      "date": "2026-12-15",
+      "title": "Ollama: v0.40.23",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "ollama/ollamaでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "## What's Changed * docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368 * mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343 * docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218 * docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395 * docs: adding Audio capability page by @anra8571 in https://github.com/ollama/ollama/pull/20369 * mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in https://github.com/ollama/ollama/pull/20340 * gemma4: support Nemotron Bolt by @pdevine in https://github.com/ollama/ollama/pull/20464 * surface failed llama-server streams by @milennalim in https://github.com/ollama/ollama/pull/20107 * ml…",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "Metal",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-16-d958b2ccabaa",
+      "date": "2026-12-16",
+      "title": "Hugging Face Blog: Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4 MiniMaxAI • 11 days ago • 67",
+      "source": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "category": "モデル・技術",
+      "priority": "中",
+      "summary": "Hugging Face BlogでローカルLLM利用者に影響する重要な更新が公開されました。実用面で確認する価値がある内容として選定しています。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "公式ページ上で新しい更新候補を検出しました。詳細は出典を確認してください。",
+      "tags": [
+        "Hugging Face Blog"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "その他",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-14-a0ab5cc07afc",
       "date": "2026-12-14",
