@@ -660,9 +660,31 @@
     "https://huggingface.co/GetAwen/Qwen4-35B-A3B-VQ64-GGUF",
     "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
     "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-    "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+    "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "https://openai.com/index/dynamic-weird-machine-programming/"
   ],
   "entries": [
+    {
+      "id": "2026-12-16-2055401b20d5",
+      "date": "2026-12-10",
+      "title": "OpenAI、推論モデルを活用した動的ウィアードマシンプログラミングによる脆弱性評価手法を発表",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAIは、推論モデル「GPT-6 Cyber」と動的ウィアードマシンプログラミングを用いたNGINX HTTP/2の脆弱性評価手法を発表しました。従来は困難とされていたヒープ破損の再現実験において、すべての試行でコード実行に成功したと報告しています。",
+      "impact": "AIを用いた脆弱性探索やエクスプロイト生成の高度化を示すものであり、従来の防御側が想定していなかったリスクに対するセキュリティ評価の見直しを迫る成果です。",
+      "details": "本手法は、ライブ標的のメモリ状態に応じてペイロードや攻撃手法を動的に変更する「動的ウィアードマシンプログラミング」を採用しています。NGINXのHTTP/2脆弱性を対象としたテストでは、従来の手法では失敗する条件下でも、モデルが自律的にコード実行を達成しました。アプリケーションのバージョンや環境の違いによる複雑性をAIが克服できる可能性を示しており、セキュリティ担当者は脆弱性の修正優先度や評価方法の再検討が必要になります。なお、API等を通じた具体的なツール提供や一般公開のスケジュールについては言及されていません。",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-16-89d446739107",
       "date": "2026-12-14",
