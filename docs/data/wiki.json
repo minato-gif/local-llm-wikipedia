@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -661,9 +661,31 @@
     "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
     "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
     "https://huggingface.co/blog/MiniMaxAI/forge-v2",
-    "https://openai.com/index/dynamic-weird-machine-programming/"
+    "https://openai.com/index/dynamic-weird-machine-programming/",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23"
   ],
   "entries": [
+    {
+      "id": "2026-12-17-1c39368d5661",
+      "date": "2026-12-15",
+      "title": "Ollama v0.40.23リリース、Nemotron 3.5 Decision 8Bなどの新興意思決定モデルに対応",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "Ollamaのバージョン0.40.23が公開され、NVIDIA初のオープン意思決定モデル「Nemotron 3.5 Decision 8B」をはじめとする複数の特化型モデルがローカル実行に対応しました。テキストや画像を入力し、選択肢や確率、スコアを出力する機能が利用可能になります。",
+      "impact": "NVIDIA製オープン意思決定モデルのローカル運用が可能になり、チャット生成だけでなく条件分岐や判定を行うAIワークフローを構築しやすくなります。",
+      "details": "今回のアップデートでは、NVIDIAのNemotron 3.5 Decision 8Bに加え、Cloudflareのマルチモーダル意思決定モデル「Clef 2」、vLLM Semantic Routerチームの「d3.1-nano」が新たにサポートされました。Clef 2はApple Silicon環境での実行にも対応しています。いずれのモデルもテキストやJSON、画像を受け取り、確率やスコアを返す用途に特化しています。",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "マルチモーダル"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-16-2055401b20d5",
       "date": "2026-12-10",
