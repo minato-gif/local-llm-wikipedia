@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-18"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -662,9 +662,552 @@
     "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
     "https://huggingface.co/blog/MiniMaxAI/forge-v2",
     "https://openai.com/index/dynamic-weird-machine-programming/",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "https://mistral.ai/news/mistral-5/",
+    "https://typesafe.ai/blog/jev-1-16",
+    "https://huggingface.co/staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+    "https://huggingface.co/SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   ],
   "entries": [
+    {
+      "id": "2026-12-18-28d74d66248d",
+      "date": "2026-12-17",
+      "title": "Mistral 5. Nano and Flash",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/mistral-5/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Mistral Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license. We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition. Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available…",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "マルチモーダル"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-18-9f3865e341b1",
+      "date": "2026-12-16",
+      "title": "Jev 1.16: One small step for model number, one giant leap for prod - TypeSafe AI Blog",
+      "source": "TypeSafe AI Blog",
+      "source_url": "https://typesafe.ai/blog/jev-1-16",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "TypeSafe AI Blogから、既存の生成LLMとは異なる新技術または新しいモデル設計が発表されました。用途、提供形態、検証可能な根拠を整理して追跡します。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Disclaimer: this blog contains no benchmarks, demos, over-optimization for attention, or claims of human demise and is more boring than regular AI releases, by design. Weâre finally launching one of the most boring-to-you but exciting-to-us features: Long-Term Support (or, as we like to call it at TypeSafe, âLTSafeâ). Itâs been such a huge endeavor that weâve actually been working on this since before we left stealth.Â¹ We care a lot about developer experience and have long believed that a big downside of serving via API was that dependencies could break underneath you. There are major serving issues to fragmenting an inference fleet though. Weâve redesigned a lot of things to both be on the frontier of intelligence-per-dollar AND support software that is meant to run in the background for years.Â² We will be marking a subset of future model releases as âLTSafeâ to commu…",
+      "tags": [
+        "TypeSafe AI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "新興技術",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-18-c46accaec97c",
+      "date": "2026-12-18",
+      "title": "Hugging Face: staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF license=apache-2.0 base_model=DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF architecture=不明 context_length=不明 downloads=1,512 likes=0 quantizations=BF16, IQ4_NL, Q4_K_M, Q6_K, Q8_0 recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 6.5, \"system_ram_min_gib\": 9.5, \"system_ram_recommended_gib\": 13.0, \"full_gpu_vram_rough_gib\": 8.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- library_name: gguf base_model: DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF license: apache-2.0 pipeline_tag: image-text-to-text language: - en tags: - gguf - llama-cpp - qwen3.5 - mtp - abliterated - uncensored - open-bake --- [![FullStacc Radio — Night Shift 24/7. Listen live.](https://full…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama-cpp",
+        "qwen3.5",
+        "mtp",
+        "abliterated",
+        "uncensored",
+        "open-bake",
+        "image-text-to-text"
+      ],
+      "model_meta": {
+        "model_id": "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+        "author": "staccs",
+        "license": "apache-2.0",
+        "base_model": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 1512,
+        "likes": 0,
+        "last_modified": "2026-12-18T01:39:33.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ4_NL",
+          "Q4_K_M",
+          "Q6_K",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 921705024,
+            "files": [
+              "mmproj-BF16.gguf"
+            ],
+            "size": "879.0 MB"
+          },
+          {
+            "quantization": "IQ4_NL",
+            "size_bytes": 6755547360,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-IQ4_NL.gguf"
+            ],
+            "size": "6.3 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6979975392,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf"
+            ],
+            "size": "6.5 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 8758786272,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q6_K.gguf"
+            ],
+            "size": "8.2 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 10739611872,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q8_0.gguf"
+            ],
+            "size": "10.0 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6979975392,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf"
+            ],
+            "size": "6.5 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q6_K",
+            "size_bytes": 8758786272,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q6_K.gguf"
+            ],
+            "size": "8.2 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6979975392,
+            "files": [
+              "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf"
+            ],
+            "size": "6.5 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 6.5,
+          "system_ram_min_gib": 9.5,
+          "system_ram_recommended_gib": 13.0,
+          "full_gpu_vram_rough_gib": 8.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "MLX",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          },
+          {
+            "name": "Transformers",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "mmproj-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 921705024,
+            "size": "879.0 MB"
+          },
+          {
+            "name": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-IQ4_NL.gguf",
+            "quantization": "IQ4_NL",
+            "size_bytes": 6755547360,
+            "size": "6.3 GB"
+          },
+          {
+            "name": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 6979975392,
+            "size": "6.5 GB"
+          },
+          {
+            "name": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 8758786272,
+            "size": "8.2 GB"
+          },
+          {
+            "name": "Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-MTP-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 10739611872,
+            "size": "10.0 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 879.0 MB〜10.0 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF」が更新されています。確認時点の指標は downloads=1,512、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ4_NL, Q4_K_M, Q6_K, Q8_0。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 879.0 MB〜10.0 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-18-03707c937229",
+      "date": "2026-12-18",
+      "title": "Hugging Face: SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Hugging Face Modelsで量子化やモデル圧縮に関する重要な更新が公開されました。モデル容量、VRAM/RAM使用量、推論品質とのバランスに関係します。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF license=apache-2.0 base_model=speakleash/Bielik-11B-v3.2-Instruct architecture=不明 context_length=不明 downloads=1,196 likes=0 quantizations=Q4_K_M recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 6.26, \"system_ram_min_gib\": 9.5, \"system_ram_recommended_gib\": 12.5, \"full_gpu_vram_rough_gib\": 8.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: speakleash/Bielik-11B-v3.2-Instruct tags: - gguf - polish - bielik - aions - neural-socket --- # AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF **AIONS Bielik-11B-v3.2 NeuralSocket** is the Polish-language sidecar model in the AIONS Four Engines stack (`aions-revolver`, `aions-spitfire`, `aions-firestarter`, `aions-smack`), running on Tesla M60 alongside `…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "polish",
+        "bielik",
+        "aions",
+        "neural-socket",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "model_meta": {
+        "model_id": "SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF",
+        "author": "SENTYMENTINEL",
+        "license": "apache-2.0",
+        "base_model": "speakleash/Bielik-11B-v3.2-Instruct",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "",
+        "downloads": 1196,
+        "likes": 0,
+        "last_modified": "2026-12-18T01:38:57.000Z",
+        "quantizations": [
+          "Q4_K_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6724115232,
+            "files": [
+              "AIONS-Bielik-11B-v3.2-NeuralSocket.Q4_K_M.gguf"
+            ],
+            "size": "6.3 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6724115232,
+            "files": [
+              "AIONS-Bielik-11B-v3.2-NeuralSocket.Q4_K_M.gguf"
+            ],
+            "size": "6.3 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6724115232,
+            "files": [
+              "AIONS-Bielik-11B-v3.2-NeuralSocket.Q4_K_M.gguf"
+            ],
+            "size": "6.3 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 6724115232,
+            "files": [
+              "AIONS-Bielik-11B-v3.2-NeuralSocket.Q4_K_M.gguf"
+            ],
+            "size": "6.3 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 6.26,
+          "system_ram_min_gib": 9.5,
+          "system_ram_recommended_gib": 12.5,
+          "full_gpu_vram_rough_gib": 8.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "有力候補",
+            "basis": "GGUF形式のため候補になりますが、このアーキテクチャに対応するバージョンを確認する必要があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 2,
+        "gguf_files": [
+          {
+            "name": "aions-omni-voice-steering-v1.gguf",
+            "quantization": "",
+            "size_bytes": 189600,
+            "size": "185.2 KB"
+          },
+          {
+            "name": "AIONS-Bielik-11B-v3.2-NeuralSocket.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 6724115232,
+            "size": "6.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 185.2 KB〜6.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF」が更新されています。確認時点の指標は downloads=1,196、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは speakleash/Bielik-11B-v3.2-Instruct。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q4_K_M。GGUFファイルは 2 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 185.2 KB〜6.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "量子化",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-18-3f339d5b6d0c",
+      "date": "2026-12-18",
+      "title": "Ollama: v0.40.24",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "ollama/ollamaでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "## MolmoWeb2 Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ``` ollama pull molmoweb2:9b ``` Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. ## What's Changed * Clef 2 now runs on Windows and Linux by [@dhiltgen](https://github.com/dhiltgen) in [#20602](https://github.com/ollama/ollama/pull/20602) * `ollama launch pi` now sets up Pi through the Ollama plugin by [@hoyyeva](https://github.com/hoyyeva) in [#19798](https://github.com/ollama/ollama/pull/19798) * More reliable tool calling through the OpenAI-compatible API by [@Sampsonyu](https://github.com/Sampsonyu) in [#20564](https://github.com/ollama/ollama/pull/20564) and [@milennalim](https://github.com/mile…",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-18-765815126969",
+      "date": "2026-12-15",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent… The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also kno…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-17-1c39368d5661",
       "date": "2026-12-15",
