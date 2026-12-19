@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-19"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -668,9 +668,76 @@
     "https://huggingface.co/staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
     "https://huggingface.co/SENTYMENTINEL/AIONS-Bielik-11B-v3.2-NeuralSocket-GGUF",
     "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
-    "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "https://openai.com/index/introducing-gpt-live-1-2/",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   ],
   "entries": [
+    {
+      "id": "2026-12-19-4705cbd6b5e2",
+      "date": "2026-12-18",
+      "title": "OpenAI、全二重ビデオ対応音声モデル「GPT-Live-1.2」を発表",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAIは、音声認識と同時にリアルタイムで映像を認識・応答できる全二重ビデオ対応の新モデル「GPT-Live-1.2」を発表しました。Plus、Pro、Business、Enterpriseユーザーのデフォルト音声モデルとして提供されます。",
+      "impact": "ChatGPTおよびOpenAI APIにおいて、音声とライブビデオ、画面共有を同時に処理するインタラクションが標準化されます。",
+      "details": "GPT-Live-1.2は、音声を聞き取り、話し、映像を見る機能を同時に持つ音声モデルです。iOSおよびAndroidアプリのライブビデオや画面共有機能に対応しており、旅行中の標識翻訳や組み立て作業のリアルタイムな手順確認などに利用できます。なお、API経由や各プランのクラウド環境での提供となり、ローカル環境で直接実行することはできません。",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-19-e88ef272c4e5",
+      "date": "2026-12-18",
+      "title": "Ollama v0.40.24がリリース、MolmoWeb2のローカル実行をサポート",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "Ollamaは最新バージョンv0.40.24を公開し、Ai2のオープンブラウザエージェント「MolmoWeb2」のローカル実行に対応しました。2Bから27Bまでの各サイズが利用可能になり、ツール呼び出しの信頼性向上や不具合修正も含まれています。",
+      "impact": "ローカル環境でブラウザエージェントモデルを手軽に実行できるようになり、ツールの互換性や安定性が向上します。",
+      "details": "v0.40.24では、スクリーンショットを読み取ってウェブサイト上のタスクを完了するオープンブラウザエージェント「MolmoWeb2」ファミリー（2B、4B、9B、27B）がサポートされました。利用にはAi2のChrome拡張機能などのセットアップが必要です。また、OpenAI互換APIにおけるツール呼び出しの信頼性改善や、WindowsおよびLinuxでのClef 2の動作に対応しています。",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-19-0b4aefa6a236",
+      "date": "2026-12-18",
+      "title": "Anthropic、次期Opusモデルでの事前学習研究のブロックなどAI研究における安全策を強化",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "category": "新技術・業界動向",
+      "priority": "中",
+      "summary": "Anthropicは、AIの自律的な高度化を抑制するため、次期OpusモデルにおけるLLMの事前学習に関する研究をブロックする方針を発表しました。また、LLMの研究開発能力の向上速度を緩やかにするための学習プロセスの調整を行っています。",
+      "impact": "AI開発元による能力向上ペースの自主的な制限措置であり、今後のモデル進化のスピードや研究アプローチに影響を与えます。",
+      "details": "責任あるスケーリング責任者であるSam McCandlish氏により発表されたもので、次期Opusモデル以降、LLM構築の第一段階である事前学習に関する研究を制限します。財務モデルや不正検知ツールといったLLM以外の機械学習・コーディング作業は対象外ですが、誤検知が発生する可能性も示唆されています。本施策はAnthropicのクラウドサービスおよびClaude利用における安全策であり、オープンソースやローカル実行モデルの直接的な機能変更ではありません。",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-18-28d74d66248d",
       "date": "2026-12-17",
