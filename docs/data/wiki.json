@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-19"
+    "last_updated": "2026-12-20"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -671,9 +671,475 @@
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://openai.com/index/introducing-gpt-live-1-2/",
     "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://huggingface.co/Xylolabs/Phi-4-reasoning-GGUF",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.25"
   ],
   "entries": [
+    {
+      "id": "2026-12-20-ff1d165fc3d5",
+      "date": "2026-12-20",
+      "title": "MicrosoftのPhi-4-reasoningをベースにしたGGUF量子化モデル「Xylolabs/Phi-4-reasoning-GGUF」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Xylolabs/Phi-4-reasoning-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "MicrosoftのPhi-4-reasoningモデルを元にしたGGUF量子化版「Xylolabs/Phi-4-reasoning-GGUF」がHugging Faceに公開されました。IQ1_SからQ8_0までの多様な量子化バリエーションが提供されており、ローカル環境での実行に対応しています。",
+      "impact": "さまざまな量子化レベルが用意されているため、VRAM容量の限られたローカル環境でもPhi-4-reasoningモデルの検証や導入がしやすくなります。",
+      "details": "ライセンスはMITで、ベースモデルはmicrosoft/Phi-4-reasoningです。モデルファイルのサイズやメモリ要件は量子化手法によって異なり、推奨されるQ4_K_M量子化の場合、モデルファイルサイズは約8.44 GiB、システムRAMの推奨値は約15.5 GiB、フルGPUオフロード時のVRAM目安は約11.0 GiBとなっています。ただし、コンテキスト長やランタイムの実装によって必要なメモリ量は変動するため注意が必要です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "quantized",
+        "text-generation",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us",
+        "imatrix"
+      ],
+      "model_meta": {
+        "model_id": "Xylolabs/Phi-4-reasoning-GGUF",
+        "author": "Xylolabs",
+        "license": "mit",
+        "base_model": "microsoft/Phi-4-reasoning",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "",
+        "downloads": 9013,
+        "likes": 0,
+        "last_modified": "2026-12-20T01:32:52.000Z",
+        "quantizations": [
+          "IQ1_S",
+          "IQ1_M",
+          "IQ2_XXS",
+          "IQ2_S",
+          "IQ2_XS",
+          "IQ2_M",
+          "IQ3_XXS",
+          "Q2_K",
+          "IQ3_S",
+          "IQ3_M",
+          "Q3_K_M",
+          "IQ4_XS",
+          "IQ4_NL",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "IQ1_S",
+            "size_bytes": 3580204384,
+            "files": [
+              "Phi-4-reasoning-IQ1_S.gguf"
+            ],
+            "size": "3.3 GB"
+          },
+          {
+            "quantization": "IQ1_M",
+            "size_bytes": 3831084384,
+            "files": [
+              "Phi-4-reasoning-IQ1_M.gguf"
+            ],
+            "size": "3.6 GB"
+          },
+          {
+            "quantization": "IQ2_XXS",
+            "size_bytes": 4269356384,
+            "files": [
+              "Phi-4-reasoning-IQ2_XXS.gguf"
+            ],
+            "size": "4.0 GB"
+          },
+          {
+            "quantization": "IQ2_S",
+            "size_bytes": 4727248224,
+            "files": [
+              "Phi-4-reasoning-IQ2_S.gguf"
+            ],
+            "size": "4.4 GB"
+          },
+          {
+            "quantization": "IQ2_XS",
+            "size_bytes": 4915397984,
+            "files": [
+              "Phi-4-reasoning-IQ2_XS.gguf"
+            ],
+            "size": "4.6 GB"
+          },
+          {
+            "quantization": "IQ2_M",
+            "size_bytes": 5106128224,
+            "files": [
+              "Phi-4-reasoning-IQ2_M.gguf"
+            ],
+            "size": "4.8 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 5841667424,
+            "files": [
+              "Phi-4-reasoning-IQ3_XXS.gguf"
+            ],
+            "size": "5.4 GB"
+          },
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 5915989888,
+            "files": [
+              "Phi-4-reasoning-Q2_K.gguf"
+            ],
+            "size": "5.5 GB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 6713644384,
+            "files": [
+              "Phi-4-reasoning-IQ3_S.gguf"
+            ],
+            "size": "6.3 GB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 6910969184,
+            "files": [
+              "Phi-4-reasoning-IQ3_M.gguf"
+            ],
+            "size": "6.4 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 7373100928,
+            "files": [
+              "Phi-4-reasoning-Q3_K_M.gguf"
+            ],
+            "size": "6.9 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 8187139968,
+            "files": [
+              "Phi-4-reasoning-IQ4_XS.gguf"
+            ],
+            "size": "7.6 GB"
+          },
+          {
+            "quantization": "IQ4_NL",
+            "size_bytes": 8380552544,
+            "files": [
+              "Phi-4-reasoning-IQ4_NL.gguf"
+            ],
+            "size": "7.8 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 8788105120,
+            "files": [
+              "Phi-4-reasoning-Q4_K_S.gguf"
+            ],
+            "size": "8.2 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 9059260288,
+            "files": [
+              "Phi-4-reasoning-Q4_K_M.gguf"
+            ],
+            "size": "8.4 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 10499741568,
+            "files": [
+              "Phi-4-reasoning-Q5_K_M.gguf"
+            ],
+            "size": "9.8 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 12030252928,
+            "files": [
+              "Phi-4-reasoning-Q6_K.gguf"
+            ],
+            "size": "11.2 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 15580501664,
+            "files": [
+              "Phi-4-reasoning-Q8_0.gguf"
+            ],
+            "size": "14.5 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 9059260288,
+            "files": [
+              "Phi-4-reasoning-Q4_K_M.gguf"
+            ],
+            "size": "8.4 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 10499741568,
+            "files": [
+              "Phi-4-reasoning-Q5_K_M.gguf"
+            ],
+            "size": "9.8 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 6910969184,
+            "files": [
+              "Phi-4-reasoning-IQ3_M.gguf"
+            ],
+            "size": "6.4 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 8.44,
+          "system_ram_min_gib": 12.0,
+          "system_ram_recommended_gib": 15.5,
+          "full_gpu_vram_rough_gib": 11.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 18,
+        "gguf_files": [
+          {
+            "name": "Phi-4-reasoning-IQ1_S.gguf",
+            "quantization": "IQ1_S",
+            "size_bytes": 3580204384,
+            "size": "3.3 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ1_M.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 3831084384,
+            "size": "3.6 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ2_XXS.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 4269356384,
+            "size": "4.0 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ2_S.gguf",
+            "quantization": "IQ2_S",
+            "size_bytes": 4727248224,
+            "size": "4.4 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ2_XS.gguf",
+            "quantization": "IQ2_XS",
+            "size_bytes": 4915397984,
+            "size": "4.6 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ2_M.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 5106128224,
+            "size": "4.8 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ3_XXS.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 5841667424,
+            "size": "5.4 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q2_K.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 5915989888,
+            "size": "5.5 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 6713644384,
+            "size": "6.3 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ3_M.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 6910969184,
+            "size": "6.4 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 7373100928,
+            "size": "6.9 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 8187139968,
+            "size": "7.6 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-IQ4_NL.gguf",
+            "quantization": "IQ4_NL",
+            "size_bytes": 8380552544,
+            "size": "7.8 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 8788105120,
+            "size": "8.2 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 9059260288,
+            "size": "8.4 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 10499741568,
+            "size": "9.8 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 12030252928,
+            "size": "11.2 GB"
+          },
+          {
+            "name": "Phi-4-reasoning-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 15580501664,
+            "size": "14.5 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 3.3 GB〜14.5 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Xylolabs/Phi-4-reasoning-GGUF」が更新されています。確認時点の指標は downloads=9,013、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは microsoft/Phi-4-reasoning。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は IQ1_S, IQ1_M, IQ2_XXS, IQ2_S, IQ2_XS, IQ2_M, IQ3_XXS, Q2_K, IQ3_S, IQ3_M, Q3_K_M, IQ4_XS, IQ4_NL, Q4_K_S, Q4_K_M, Q5_K_M, Q6_K, Q8_0。GGUFファイルは 18 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 3.3 GB〜14.5 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-20-f39dc49da4b3",
+      "date": "2026-12-19",
+      "title": "ローカルランタイム「Ollama v0.40.25」がリリース",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "ローカルLLMランタイムのOllamaがv0.40.25をリリースしました。mlxrunnerへのNemoChonk（Mistral 5）の追加や、llama.cppのバージョンアップなどが含まれています。",
+      "impact": "最新のモデルやApple Silicon向けmlxrunnerの機能拡張が行われており、ローカル環境での対応モデルや実行効率が向上します。",
+      "details": "mlxrunnerにおいてNemoChonk（Mistral 5）の量子化トランクインポートやトークナイザーの修正が行われたほか、llama.cppのバージョンがb13494へ引き上げられています。また、ヘッドレスLinux環境におけるサインイン時のブラウザ自動起動スキップなどの細かい改善も含まれています。APIやローカルランタイムとして直接利用可能です。",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "量子化"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-19-4705cbd6b5e2",
       "date": "2026-12-18",
