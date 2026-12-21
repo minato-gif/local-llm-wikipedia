@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-20"
+    "last_updated": "2026-12-21"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -673,9 +673,539 @@
     "https://github.com/ollama/ollama/releases/tag/v0.40.24",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://huggingface.co/Xylolabs/Phi-4-reasoning-GGUF",
-    "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+    "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "https://openai.com/index/human-oversight-of-ai-research/",
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF",
+    "https://huggingface.co/Maximilian228/Geode-Ternary-Bonsai-2-9B",
+    "https://www.anthropic.com/news/safeguards"
   ],
   "entries": [
+    {
+      "id": "2026-12-21-3a4c9c3244c9",
+      "date": "2026-12-16",
+      "title": "OpenAI、エージェントによるAI研究の人間による監視体制に関する調査結果を公開",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAIは、AIエージェント（Codex）が実験設計などの研究プロセスに関与する現状と、人間による監視の実態に関する調査結果を公開しました。研究の設計判断においてエージェントの利用が急増する中、安全性と制御維持のための証拠に基づく意思決定の重要性が強調されています。",
+      "impact": "AIによる自律的な研究開発が進む中で、人間がどのように意図や判断を把握し制御し続けるかを測定する重要な指標となります。",
+      "details": "OpenAIが公開した報告書によると、AIエージェントであるCodexが実験の設計判断を下すケースが4月から11月の間に16倍に増加したとされています。エージェントが単なる実験の実行にとどまらず、解釈やテスト内容に影響を与える意思決定を担うようになっており、人間の研究者がシステムをどの程度理解し監視できているかの測定が進められています。なお、本発表は自社内での運用や研究に関する動向であり、直接的なローカル実行のモデルリリースやAPIの仕様変更を伴うものではありません。",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-21-9faf8d6f9edc",
+      "date": "2026-12-16",
+      "title": "Anthropic、Armと提携し物理デバイスを操作する「Model Hardware Standard」を拡張",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropicは、ArmおよびHHMI Janeliaと共同で、AIエージェントがセンサーからロボットまでの幅広い物理デバイスを安全に操作できるようにする「Model Hardware Standard（MHS）」の適用範囲拡大を発表しました。MHSは現在リサーチプレビューとして提供されています。",
+      "impact": "AIエージェントがクラウドだけでなく、エッジデバイスやセンサー、ロボットなどの物理ハードウェアを安全に制御するための標準規格として注目されます。",
+      "details": "Model Hardware Standard（MHS）は、単一のインターフェースを通じてAIエージェントが異なるデバイスを安全に操作するための仕様です。Armの参加により、温度センサーなどのメモリや電力が限られたチップ上でもMHSが動作し、ネットワークを介して複数のデバイスやロボットのフリートを協調制御することが可能になります。ライフサイエンスや製造業、ロボット工学などの分野での活用が見込まれていますが、現時点ではリサーチプレビュー段階であり、具体的なローカル環境でのオープンソース実装や利用手順については今後の展開を待つ必要があります。",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-21-031ad3d83a74",
+      "date": "2026-12-21",
+      "title": "Hugging Face：Maincode/Matilda-Quokka-1-40B-GGUFが公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "テキストと画像を入力可能な40B規模の推論モデル「Maincode/Matilda-Quokka-1-40B」のGGUF量子化版が公開されました。llama.cpp等のローカル推論環境で利用可能です。",
+      "impact": "マルチモーダル対応かつ推論能力を持つ比較的大規模なモデルを、各種量子化形式でローカル実行できるようになります。",
+      "details": "本モデルはApache-2.0ライセンスの下で公開されており、F16に加え、IQ2_M、IQ3_XXS、Q3_K_M、IQ4_XS、Q4_K_S、Q4_K_M、Q5_K_M、Q6_K、Q8_0などの多様な量子化ファイルが提供されています。ベースモデルであるMaincode/Matilda-Quokka-1-40Bは画像認識とテキスト応答を行うリトロフィットトランスフォーマー系の推論モデルであり、画像タワーは別個のプロジェクターとして機能します。推奨量子化であるQ4_K_Mのファイルサイズは約22.91 GBであり、実行には十分なシステムRAMおよびVRAM容量が求められます。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "retrofit-transformer",
+        "reasoning",
+        "multimodal",
+        "vision",
+        "image-text-to-text",
+        "license:apache-2.0",
+        "endpoints_compatible"
+      ],
+      "model_meta": {
+        "model_id": "Maincode/Matilda-Quokka-1-40B-GGUF",
+        "author": "Maincode",
+        "license": "apache-2.0",
+        "base_model": "Maincode/Matilda-Quokka-1-40B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 12976,
+        "likes": 13,
+        "last_modified": "2026-12-21T01:33:55.000Z",
+        "quantizations": [
+          "F16",
+          "IQ2_M",
+          "IQ3_XXS",
+          "Q3_K_M",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K",
+          "Q8_0"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 927607072,
+            "files": [
+              "Matilda-Quokka-1-40B-mmproj-F16.gguf"
+            ],
+            "size": "884.6 MB"
+          },
+          {
+            "quantization": "IQ2_M",
+            "size_bytes": 13963732448,
+            "files": [
+              "Matilda-Quokka-1-40B-IQ2_M.gguf"
+            ],
+            "size": "13.0 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 16839042528,
+            "files": [
+              "Matilda-Quokka-1-40B-IQ3_XXS.gguf"
+            ],
+            "size": "15.7 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 19822364128,
+            "files": [
+              "Matilda-Quokka-1-40B-Q3_K_M.gguf"
+            ],
+            "size": "18.5 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 21521722848,
+            "files": [
+              "Matilda-Quokka-1-40B-IQ4_XS.gguf"
+            ],
+            "size": "20.0 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 22864760288,
+            "files": [
+              "Matilda-Quokka-1-40B-Q4_K_S.gguf"
+            ],
+            "size": "21.3 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 24596712928,
+            "files": [
+              "Matilda-Quokka-1-40B-Q4_K_M.gguf"
+            ],
+            "size": "22.9 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 28589247712,
+            "files": [
+              "Matilda-Quokka-1-40B-Q5_K_M.gguf"
+            ],
+            "size": "26.6 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 32631559392,
+            "files": [
+              "Matilda-Quokka-1-40B-Q6_K.gguf"
+            ],
+            "size": "30.4 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 42093493472,
+            "files": [
+              "Matilda-Quokka-1-40B-Q8_0.gguf"
+            ],
+            "size": "39.2 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 24596712928,
+            "files": [
+              "Matilda-Quokka-1-40B-Q4_K_M.gguf"
+            ],
+            "size": "22.9 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 28589247712,
+            "files": [
+              "Matilda-Quokka-1-40B-Q5_K_M.gguf"
+            ],
+            "size": "26.6 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q3_K_M",
+            "size_bytes": 19822364128,
+            "files": [
+              "Matilda-Quokka-1-40B-Q3_K_M.gguf"
+            ],
+            "size": "18.5 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 22.91,
+          "system_ram_min_gib": 28.5,
+          "system_ram_recommended_gib": 35.0,
+          "full_gpu_vram_rough_gib": 27.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "明示あり",
+            "basis": "モデルカードにLM Studioに関する記載があります。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "Transformers",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 10,
+        "gguf_files": [
+          {
+            "name": "Matilda-Quokka-1-40B-mmproj-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 927607072,
+            "size": "884.6 MB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-IQ2_M.gguf",
+            "quantization": "IQ2_M",
+            "size_bytes": 13963732448,
+            "size": "13.0 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-IQ3_XXS.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 16839042528,
+            "size": "15.7 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 19822364128,
+            "size": "18.5 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 21521722848,
+            "size": "20.0 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 22864760288,
+            "size": "21.3 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 24596712928,
+            "size": "22.9 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 28589247712,
+            "size": "26.6 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 32631559392,
+            "size": "30.4 GB"
+          },
+          {
+            "name": "Matilda-Quokka-1-40B-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 42093493472,
+            "size": "39.2 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 884.6 MB〜39.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Maincode/Matilda-Quokka-1-40B-GGUF」が更新されています。確認時点の指標は downloads=12,976、likes=13 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Maincode/Matilda-Quokka-1-40B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, IQ2_M, IQ3_XXS, Q3_K_M, IQ4_XS, Q4_K_S, Q4_K_M, Q5_K_M, Q6_K, Q8_0。GGUFファイルは 10 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 884.6 MB〜39.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-21-5bc5457c59d9",
+      "date": "2026-12-21",
+      "title": "Hugging Face：Geode向け三値量子化モデル「Maximilian228/Geode-Ternary-Bonsai-2-9B」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Maximilian228/Geode-Ternary-Bonsai-2-9B",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "Android端末上でLLMを完全にオフライン実行するためのアプリ「Geode」向けのモデルパックとして、Ternary-Bonsai-2-9Bの三値量子化版が公開されました。",
+      "impact": "モバイルデバイス環境において、効率的な三値量子化ウェイトを用いた9B規模のマルチモーダルモデルの実行を可能にします。",
+      "details": "本モデルはprism-ml/Ternary-Bonsai-2-9B-ggufおよびQwen/Qwen3.5-9Bをベースとしており、重みを-1、0、+1の三値（64グループごとにfp16スケール）に量子化したものです。容量は2.8 GBで、Gated DeltaNetとアテンションを組み合わせた構造やマルチモーダル機能、ドラフトトークン生成用のMTP層を備えています。主にAndroidアプリ「Geode」でのオンデバイス実行を想定したパッケージとなっています。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "android",
+        "on-device",
+        "ternary",
+        "geode",
+        "bonsai",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen3.5-9B"
+      ],
+      "model_meta": {
+        "model_id": "Maximilian228/Geode-Ternary-Bonsai-2-9B",
+        "author": "Maximilian228",
+        "license": "apache-2.0",
+        "base_model": "prism-ml/Ternary-Bonsai-2-9B-gguf, Qwen/Qwen3.5-9B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 214,
+        "likes": 1,
+        "last_modified": "2026-12-20T20:42:42.000Z",
+        "quantizations": [],
+        "quantization_options": [],
+        "quantization_recommendation": {},
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "情報不足",
+            "basis": "対話用途を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 1,
+        "gguf_files": [
+          {
+            "name": "T2/refusal/refusal.gguf",
+            "quantization": "",
+            "size_bytes": 345184,
+            "size": "337.1 KB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 337.1 KB〜337.1 KB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Maximilian228/Geode-Ternary-Bonsai-2-9B」が更新されています。確認時点の指標は downloads=214、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは prism-ml/Ternary-Bonsai-2-9B-gguf, Qwen/Qwen3.5-9B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 337.1 KB〜337.1 KB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-21-4798999de19c",
+      "date": "2026-12-18",
+      "title": "Anthropic、次期Opusモデルの事前学習研究の一時停止など安全性対策を報告",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/safeguards",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropicは、責任あるスケーリング責任者であるSam McCandlish氏による安全性に関する取り組みを公表し、次期Opusモデルの事前学習研究のブロックやClaudeのLLM研究開発における能力向上ペースの抑制を発表しました。また、不正な蒸留（ディスティレーション）の削減率が90%以上になったことも明らかにしています。",
+      "impact": "フロンティアAI開発における安全性確保のための能力スケーリング制御や、モデルの不正コピーを防ぐ対策の現状を示しています。",
+      "details": "本発表では、AIの急速な能力向上に伴うリスクを軽減するため、次期Opusモデルの事前学習研究を意図的にブロックし、Claudeの自己改善速度を調整する方針が示されました。さらに、米国の選挙に向けた安全対策の強化や、モデル開発者が適切な安全対策なしにフロンティア機能を模倣することを防ぐ「不法な蒸留」の割合を90%以上削減したことなどが報告されています。なお、本件はAPIや商用サービス運用に関する方針および安全性ポリシーの変更であり、ローカル実行可能なオープンソースモデルの公開ではありません。",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-20-ff1d165fc3d5",
       "date": "2026-12-20",
