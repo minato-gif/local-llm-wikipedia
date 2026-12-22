@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-22"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -678,9 +678,725 @@
     "https://www.anthropic.com/news/model-hardware-standard-arm",
     "https://huggingface.co/Maincode/Matilda-Quokka-1-40B-GGUF",
     "https://huggingface.co/Maximilian228/Geode-Ternary-Bonsai-2-9B",
-    "https://www.anthropic.com/news/safeguards"
+    "https://www.anthropic.com/news/safeguards",
+    "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF",
+    "https://huggingface.co/EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
+    "https://www.anthropic.com/news/updating-claudes-constitution",
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127"
   ],
   "entries": [
+    {
+      "id": "2026-12-22-5ed6719696dc",
+      "date": "2026-12-21",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities. For Daybreak Red customers: We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock. We’re also giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals. GPT‑6.3 Astra is our strongest general-purpose model for tasks such as patching zero-day vulnerabilities, but it retains restrictions on certain offensive security tasks. For Daybreak Blue customers: We’re inviting a larger set o…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-22-61c91f93513e",
+      "date": "2026-12-21",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos. Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Son…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表",
+        "Vision"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-22-f8a6a4c6c813",
+      "date": "2026-12-22",
+      "title": "Hugging Face: Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF license=apache-2.0 base_model=ukisai/Swift-Qwen4-35B-A3B, Qwen/Qwen4-35B-A3B, jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA, AtomicChat/Qwen4-35B-A3B-Pi-LoRA architecture=不明 context_length=不明 downloads=85,518 likes=5 quantizations=BF16, IQ3_S, IQ4_XS, Q4_K_M, Q4_K_L, Q6_K recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 109.31, \"system_ram_min_gib\": 128.0, \"system_ram_recommended_gib\": 152.0, \"full_gpu_vram_rough_gib\": 127.0, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: - ukisai/Swift-Qwen4-35B-A3B - Qwen/Qwen4-35B-A3B - jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA - AtomicChat/Qwen4-35B-A3B-Pi-LoRA tags: - qwen4 - qwen4exp - moe - gguf - multimodal - vision - pi-agent - swift - mixed-precision - fun…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "qwen4",
+        "qwen4exp",
+        "moe",
+        "multimodal",
+        "vision",
+        "pi-agent",
+        "swift"
+      ],
+      "model_meta": {
+        "model_id": "Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF",
+        "author": "Yanyun233",
+        "license": "apache-2.0",
+        "base_model": "ukisai/Swift-Qwen4-35B-A3B, Qwen/Qwen4-35B-A3B, jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA, AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 85518,
+        "likes": 5,
+        "last_modified": "2026-12-22T03:23:14.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ3_S",
+          "IQ4_XS",
+          "Q4_K_M",
+          "Q4_K_L",
+          "Q6_K"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 902822528,
+            "files": [
+              "mmproj-Qwen4-35B-A3B-v5-BF16.gguf"
+            ],
+            "size": "861.0 MB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 37052085312,
+            "files": [
+              "Qwen4-35B-A3B-v5-Standard-Mixed-IQ4_XS.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-IQ4_XS.gguf"
+            ],
+            "size": "34.5 GB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 99750881216,
+            "files": [
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-IQ3_S.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-IQ3_S.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-IQ3_S.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-IQ3_S.gguf",
+              "Qwen4-35B-A3B-v5-Standard-Mixed-IQ3_S.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-IQ3_S.gguf"
+            ],
+            "size": "92.9 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 117372151744,
+            "files": [
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q4_K_M.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q4_K_M.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q4_K_M.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q4_K_M.gguf",
+              "Qwen4-35B-A3B-v5-Standard-Mixed-Q4_K_M.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q4_K_M.gguf"
+            ],
+            "size": "109.3 GB"
+          },
+          {
+            "quantization": "Q4_K_L",
+            "size_bytes": 132117030848,
+            "files": [
+              "Qwen4-35B-A3B-v5-Standard-Mixed-Q4_K_L.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q4_K_L.gguf",
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q4_K_L.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q4_K_L.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q4_K_L.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q4_K_L.gguf"
+            ],
+            "size": "123.0 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 168498882496,
+            "files": [
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q6_K.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q6_K.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q6_K.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q6_K.gguf",
+              "Qwen4-35B-A3B-v5-Standard-Mixed-Q6_K.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q6_K.gguf"
+            ],
+            "size": "156.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 117372151744,
+            "files": [
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q4_K_M.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q4_K_M.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q4_K_M.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q4_K_M.gguf",
+              "Qwen4-35B-A3B-v5-Standard-Mixed-Q4_K_M.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q4_K_M.gguf"
+            ],
+            "size": "109.3 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q6_K",
+            "size_bytes": 168498882496,
+            "files": [
+              "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q6_K.gguf",
+              "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q6_K.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q6_K.gguf",
+              "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q6_K.gguf",
+              "Qwen4-35B-A3B-v5-Standard-Mixed-Q6_K.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q6_K.gguf"
+            ],
+            "size": "156.9 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 37052085312,
+            "files": [
+              "Qwen4-35B-A3B-v5-Standard-Mixed-IQ4_XS.gguf",
+              "Qwen4-35B-A3B-v5-Uncensored-Mixed-IQ4_XS.gguf"
+            ],
+            "size": "34.5 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 109.31,
+          "system_ram_min_gib": 128.0,
+          "system_ram_recommended_gib": 152.0,
+          "full_gpu_vram_rough_gib": 127.0,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "明示あり",
+            "basis": "モデルカードにLM Studioに関する記載があります。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "MLX",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 30,
+        "gguf_files": [
+          {
+            "name": "imatrix/v5_golden_10240.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 389231776,
+            "size": "371.2 MB"
+          },
+          {
+            "name": "imatrix/v4_golden_1080c.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 389436544,
+            "size": "371.4 MB"
+          },
+          {
+            "name": "imatrix/v4_golden_final.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 389436544,
+            "size": "371.4 MB"
+          },
+          {
+            "name": "mmproj-Qwen4-35B-A3B-v5-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822528,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16569916640,
+            "size": "15.4 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16569916640,
+            "size": "15.4 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16569916640,
+            "size": "15.4 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16569916640,
+            "size": "15.4 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Standard-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16735607328,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Uncensored-Mixed-IQ3_S.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 16735607328,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Standard-Mixed-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 18526042656,
+            "size": "17.3 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Uncensored-Mixed-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 18526042656,
+            "size": "17.3 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562020064,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562020064,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562020064,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562020064,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Standard-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562035744,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 19562035744,
+            "size": "18.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Standard-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 21860514336,
+            "size": "20.4 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 21860514336,
+            "size": "20.4 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 22099000544,
+            "size": "20.6 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 22099000544,
+            "size": "20.6 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 22099000544,
+            "size": "20.6 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q4_K_L.gguf",
+            "quantization": "Q4_K_L",
+            "size_bytes": 22099000544,
+            "size": "20.6 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4-Uncensored-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083141856,
+            "size": "26.2 GB"
+          },
+          {
+            "name": "legacy/Qwen4-35B-A3B-v4.1-Uncensored-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083141856,
+            "size": "26.2 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4-Standard-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083141856,
+            "size": "26.2 GB"
+          },
+          {
+            "name": "legacy/v4/Qwen4-35B-A3B-v4.2-Uncensored-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083141856,
+            "size": "26.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Standard-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083157536,
+            "size": "26.2 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-v5-Uncensored-Mixed-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 28083157536,
+            "size": "26.2 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 371.2 MB〜26.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF」が更新されています。確認時点の指標は downloads=85,518、likes=5 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは ukisai/Swift-Qwen4-35B-A3B, Qwen/Qwen4-35B-A3B, jamesarslan/Qwen4-35B-A3B-Pi-Agent-LoRA, AtomicChat/Qwen4-35B-A3B-Pi-LoRA。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ3_S, IQ4_XS, Q4_K_M, Q4_K_L, Q6_K。GGUFファイルは 30 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 371.2 MB〜26.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-22-55c4cf1c6650",
+      "date": "2026-12-22",
+      "title": "Hugging Face: EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=EnlistedGhost/Mistral-Small-4-119B-2603-GGUF license=apache-2.0 base_model=mistralai/Mistral-Small-4-119B-2603 architecture=不明 context_length=不明 downloads=1,019 likes=2 quantizations=F16, Q2_K_L, Q3_K_XL model_card=--- language: - en - fr - de - es - pt - it - ja - ko - ru - zh - ar - fa - id - ms - ne - pl - ro - sr - sv - tr - uk - vi - hi - bn license: apache-2.0 new_version: EnlistedGhost/Mistral-Small-4-119B-2603-GGUF tags: - MistralAI - Mistral-Small-4 - Vision - Multi-modal - MoE - GGUF - llama.cpp - Ollama - Quantize - 119B - Agentic base_model: - mistralai/Mistral-Small-4-119B-2603 --- <img src=\"https://huggingface.co/EnlistedGhost/Mistral-Small-4-119B-2603-GGUF/resolve/main/resources/Introducing%20Mistral-Small-4.png\" alt=\"Example image\" width=\"398\" height=\"338\"> # Mistral-Small-4-119B-A6B | GGUF Edition <br /> ## Coversion Software/Tools (Safetensors --> GGUF) - Curr…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "MistralAI",
+        "Mistral-Small-4",
+        "Vision",
+        "Multi-modal",
+        "MoE",
+        "llama.cpp"
+      ],
+      "model_meta": {
+        "model_id": "EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
+        "author": "EnlistedGhost",
+        "license": "apache-2.0",
+        "base_model": "mistralai/Mistral-Small-4-119B-2603",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "",
+        "downloads": 1019,
+        "likes": 2,
+        "last_modified": "2026-12-22T03:22:42.000Z",
+        "quantizations": [
+          "F16",
+          "Q2_K_L",
+          "Q3_K_XL"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 857078144,
+            "files": [
+              "mmproj-Mistral-Small-4-119B-2603-F16.gguf"
+            ],
+            "size": "817.4 MB"
+          },
+          {
+            "quantization": "Q2_K_L",
+            "size_bytes": 48631293600,
+            "files": [
+              "Mistral-Small-4-119B-GH2TS-Q2_K_L.gguf"
+            ],
+            "size": "45.3 GB"
+          },
+          {
+            "quantization": "Q3_K_XL",
+            "size_bytes": 62433863328,
+            "files": [
+              "Mistral-Small-4-119B-GH3TS-Q3_K_XL.gguf"
+            ],
+            "size": "58.1 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。"
+        },
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 3,
+        "gguf_files": [
+          {
+            "name": "mmproj-Mistral-Small-4-119B-2603-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 857078144,
+            "size": "817.4 MB"
+          },
+          {
+            "name": "Mistral-Small-4-119B-GH2TS-Q2_K_L.gguf",
+            "quantization": "Q2_K_L",
+            "size_bytes": 48631293600,
+            "size": "45.3 GB"
+          },
+          {
+            "name": "Mistral-Small-4-119B-GH3TS-Q3_K_XL.gguf",
+            "quantization": "Q3_K_XL",
+            "size_bytes": 62433863328,
+            "size": "58.1 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 817.4 MB〜58.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「EnlistedGhost/Mistral-Small-4-119B-2603-GGUF」が更新されています。確認時点の指標は downloads=1,019、likes=2 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは mistralai/Mistral-Small-4-119B-2603。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, Q2_K_L, Q3_K_XL。GGUFファイルは 3 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 817.4 MB〜58.1 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-22-826eac62fbd0",
+      "date": "2026-12-21",
+      "title": "Updating Claude’s constitution",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning. The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s everyday behavior. Rather, most of the edits are aimed at refining and clarifying the document, addressing some particular areas more explicitly (for example, how Claude should approac…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-22-97a581f78593",
+      "date": "2026-12-21",
+      "title": "KoboldCpp: koboldcpp-1.127",
+      "source": "GitHub Releases / LostRuins/koboldcpp",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "LostRuins/koboldcppでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "# koboldcpp-1.127 - **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/tree/main), and [Mistral NemoChonk Nano 95BA7B](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/main) - **NEW:** Added optional `.srt` transcription option (subtitle generation with timestamp) to whisper transcriptions. - **NEW:** Added support for [tiny-voca TTS](https://huggingface.co/koboldcpp/tts/resolve/main/audiocpp/tiny-voca-f32.gguf) (very fast lightweight TTS). - **NEW:** Added support for [Ace Music V1 Flash](https://huggingface.co/koboldcpp/music/resolve/main/ace-music-v1-flash/ace-music-v1-flash-q4_0.gguf) music generation. Load it as a `--musicllm`, then launch in musicui. - Added support for swapping custom engram files or other model shards (same as upstream flag `--ple`)…",
+      "tags": [
+        "KoboldCpp",
+        "GitHub Release",
+        "GGUF",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-21-3a4c9c3244c9",
       "date": "2026-12-16",
