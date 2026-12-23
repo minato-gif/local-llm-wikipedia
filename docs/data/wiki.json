@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-23"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -684,9 +684,33 @@
     "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF",
     "https://huggingface.co/EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
     "https://www.anthropic.com/news/updating-claudes-constitution",
-    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127"
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
+    "https://mistral.ai/news/mistral-discovery/"
   ],
   "entries": [
+    {
+      "id": "2026-12-23-79fa89ba9816",
+      "date": "2026-12-22",
+      "title": "Mistral AIが科学研究向けの新チーム「Mistral Discovery」を発足",
+      "source": "Mistral News",
+      "source_url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Mistral AIは、物理学、化学、数学などの領域で科学的発見を推進するため、オープンな科学研究チーム「Mistral Discovery」を立ち上げました。オープンなモデル、データセット、ツールを提供し、世界中の研究機関と協力してオープンサイエンスに貢献することを目指しています。",
+      "impact": "科学分野におけるAIの活用をオープンに進めることで、大手企業によるツールの独占を牽制し、研究の透明性と再現性を高める重要な取り組みです。",
+      "details": "Mistral Discoveryは、ドメイン科学者、AI研究者、エンジニアを組み合わせたチームであり、量子物理学のシミュレーションやインタラクティブな研究ツールの構築に取り組みます。CNRS、INRIA、CERNなどのグローバルパートナーと協力し、AI手法やモデルへのオープンアクセスを推進する方針です。API専用ではなく、公開されるモデルやツールがローカル環境や自社インフラで実行可能になるかについては、今後の具体的なモデル公開を待つ必要があります。",
+      "tags": [
+        "Mistral AI",
+        "AI業界動向",
+        "公式発表",
+        "量子化",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-22-5ed6719696dc",
       "date": "2026-12-21",
