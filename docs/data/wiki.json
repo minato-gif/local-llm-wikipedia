@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-23"
+    "last_updated": "2026-12-24"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -685,9 +685,945 @@
     "https://huggingface.co/EnlistedGhost/Mistral-Small-4-119B-2603-GGUF",
     "https://www.anthropic.com/news/updating-claudes-constitution",
     "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
-    "https://mistral.ai/news/mistral-discovery/"
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://openai.com/index/chatgpt-financial-services-updates/",
+    "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "https://huggingface.co/Esobold/EsoTest_GGUFs",
+    "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+    "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/"
   ],
   "entries": [
+    {
+      "id": "2026-12-24-bb0d5e3da32d",
+      "date": "2026-12-21",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT‑6.3 Astra ⁠ , which brings significant improvements in financial reasoning and judgment. As part of developing the model, we also trained it to use financial search tools more effectively, helping it find and synthesize information across complex financial documents. Today, we’re building on those advances with an update to ChatGPT for Financial Services. Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance. We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence. Through our work with leading financial institutions and investment firms, such a…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-24-a204cab4bdbd",
+      "date": "2026-12-21",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "On November 30, we announced a small step toward a “speed limit” on using AI to build more advanced AI. As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research. We recently completed our first waiting period and are sharing what we learned. This pilot is part of a broader effort to keep humans in the loop as AI takes on more of its own development. The more capable AI models become at AI research and development, the faster they can build better models, creating a feedback loop called recursive self-improvement , or RSI. Left unchecked, this process could yield ever more capable models faster than humans can verify that they are safe. In time, it could enable AI to build new models entirely without human involvement or… The faster each model follows the last, the less time there may be to catch pro…",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-24-ca16cde6d824",
+      "date": "2026-12-24",
+      "title": "Hugging Face: Esobold/EsoTest_GGUFs",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Esobold/EsoTest_GGUFs",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=Esobold/EsoTest_GGUFs license=不明 base_model=不明 architecture=不明 context_length=不明 downloads=437,258 likes=0 quantizations=Q8_0, IQ4_XS, Q4_K_S, Q4_K_M, Q4, Q5_K_M recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 1293.38, \"system_ram_min_gib\": 1489.5, \"system_ram_recommended_gib\": 1750.5, \"full_gpu_vram_rough_gib\": 1488.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=## FM nearswap family - **GhostShip-31b-Q4_K_M.gguf** - FM nearswap merge: Gemma4-Gutenberg-31B-Heretic <- gemma-4-31B-it-scotoma-2, nearswap strength t 0.0001 -> 0.0007 linear across layers (avg 4e-4). Same family as Robinson/BenGunn, ~4x peak strength.",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "endpoints_compatible",
+        "region:us",
+        "conversational"
+      ],
+      "model_meta": {
+        "model_id": "Esobold/EsoTest_GGUFs",
+        "author": "Esobold",
+        "license": "",
+        "base_model": "",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "",
+        "downloads": 437258,
+        "likes": 0,
+        "last_modified": "2026-12-24T03:05:10.000Z",
+        "quantizations": [
+          "Q8_0",
+          "IQ4_XS",
+          "Q4_K_S",
+          "Q4_K_M",
+          "Q4",
+          "Q5_K_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 17763166048,
+            "files": [
+              "g4-31b-dpo-r2.Q4_K_S.gguf"
+            ],
+            "size": "16.5 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 28582494336,
+            "files": [
+              "MiMo-V2.6-Distill-Qwen-9B-S3half-r7-merged.Q8_0.gguf",
+              "MiMo-V2.6-Distill-Qwen-9B-S3half-r8-dpo-merged.Q8_0.gguf",
+              "MiMo-V2.6-Distill-Qwen-9B-S3half-r9-merged.Q8_0.gguf"
+            ],
+            "size": "26.6 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 43691123328,
+            "files": [
+              "g4_31b_itmx5_s080.Q5_K_M.gguf",
+              "g4_31b_recipe_Mx5.Q5_K_M.gguf"
+            ],
+            "size": "40.7 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 66943161696,
+            "files": [
+              "Tv1.IQ4_XS.gguf",
+              "g4_31b_recipe_Mx5.IQ4_XS.gguf",
+              "g4_31b_itdgutc_honDPO.IQ4_XS.gguf",
+              "g4_31b_itdgutc_s080.IQ4_XS.gguf"
+            ],
+            "size": "62.3 GB"
+          },
+          {
+            "quantization": "Q4",
+            "size_bytes": 1141496265952,
+            "files": [
+              "doublestab-q4km.gguf",
+              "helter-skelter-q4km.gguf",
+              "extraextra-q4km.gguf",
+              "gutenbergfigaro-q4km.gguf",
+              "gutenberghere-q4km.gguf",
+              "gutenbergthere-q4km.gguf",
+              "pennydreadful-q4km.gguf",
+              "polishedpenny-q4km.gguf",
+              "addendumgutenberg-q4km.gguf",
+              "basspedalboard-q4km.gguf",
+              "bronzepipes-q4km.gguf",
+              "fortunajuvat-q4km.gguf",
+              "prototuba-q4km.gguf",
+              "readthebook-q4km.gguf",
+              "ringthebell-q4km.gguf",
+              "tworomes-q4km.gguf",
+              "chiaroscuro-q4km.gguf",
+              "tinjar-q4km.gguf",
+              "backyardpool-q4km.gguf",
+              "calendulafield-q4km.gguf",
+              "canningkit-q4km.gguf",
+              "colonelmustard-q4km.gguf",
+              "duckstab-q4km.gguf",
+              "gemma4-pannartz-q4km.gguf",
+              "herrdoctor-q4km.gguf",
+              "kingink-q4km.gguf",
+              "lunarcrater-q4km.gguf",
+              "lunarjournal-q4km.gguf",
+              "mellowpond-q4km.gguf",
+              "minibrewery-q4km.gguf",
+              "mistermarks-q4km.gguf",
+              "moonshinestill-q4km.gguf",
+              "mptybottle-q4km.gguf",
+              "mysterygizmo-q4km.gguf",
+              "pannartz-q4km.gguf",
+              "rainbarrel-q4km.gguf",
+              "raingutter-q4km.gguf",
+              "sgtpepper-q4km.gguf",
+              "tazzadistagno-q4km.gguf",
+              "undecimber-q4km.gguf",
+              "wateringcan-q4km.gguf",
+              "fromthescrapyard-q4km.gguf",
+              "tincup-q4km.gguf",
+              "tinmug-q4km.gguf",
+              "tinpot-q4km.gguf",
+              "barbarianpants-q4km.gguf",
+              "cmyk-rainbow-q4km.gguf",
+              "flowerclock-q4km.gguf",
+              "intercalarymonth-q4km.gguf",
+              "leapday-q4km.gguf",
+              "leisurelylion-q4km.gguf",
+              "leisurelyocelot-q4km.gguf",
+              "lionlogo-q4km.gguf",
+              "mercedonius-q4km.gguf",
+              "middlenowhere-q4km.gguf",
+              "mistersalaryman-q4km.gguf",
+              "mooncalendar-q4km.gguf",
+              "teamworksmilodon-q4km.gguf",
+              "sweynheim-q4km.gguf",
+              "TestWL-Merged-Q4KM.gguf",
+              "Mentlegen-Q4KM.gguf"
+            ],
+            "size": "1.0 TB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1388755046048,
+            "files": [
+              "g4_31b_itmx5_fable_s080.Q4_K_M.gguf",
+              "Gemma4-Gutenberg-31B-Protestant.Q4_K_M.gguf",
+              "gemma-4-31b-BeachBooth.Q4_K_M.gguf",
+              "gemma-4-31b-ContinentOfMu.Q4_K_M.gguf",
+              "gemma-4-31b-HieronymusBosch.Q4_K_M.gguf",
+              "gemma-4-31b-IsItNessie.Q4_K_M.gguf",
+              "gemma-4-31b-Mesopotamia.Q4_K_M.gguf",
+              "gemma-4-31b-SubtropicalPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-TemperateParallel.Q4_K_M.gguf",
+              "gemma-4-31b-TwoEgypts.Q4_K_M.gguf",
+              "gemma-4-31b-Woodcut.Q4_K_M.gguf",
+              "gemma-4-31b-LandmarkNavigation.Q4_K_M.gguf",
+              "gemma-4-31b-PrehistoricVolcano.Q4_K_M.gguf",
+              "gemma-4-31b-TijuanaBible.Q4_K_M.gguf",
+              "gemma-4-31b-RiverDelta.Q4_K_M.gguf",
+              "gemma-4-31b-ThornSteppe.Q4_K_M.gguf",
+              "gemma-4-31b-TypoArcheopterix.Q4_K_M.gguf",
+              "gemma-4-31b-TypoPterodactyl.Q4_K_M.gguf",
+              "DSg030m.Q4_K_M.gguf",
+              "Gpb.Q4_K_M.gguf",
+              "Mx5DS.Q4_K_M.gguf",
+              "Mx5_StackB_10_30.Q4_K_M.gguf",
+              "Mx5_Stack_A.Q4_K_M.gguf",
+              "Mx5_Stack_B.Q4_K_M.gguf",
+              "Sv2.Q4_K_M.gguf",
+              "Tv1.Q4_K_M.gguf",
+              "Tv3.Q4_K_M.gguf",
+              "g4_31b_recipe_HBv1.Q4_K_M.gguf",
+              "g4_31b_recipe_Iv2_runpod.Q4_K_M.gguf",
+              "g4_31b_recipe_Iv3_runpod.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv2.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv4.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv4H10.Q4_K_M.gguf",
+              "g4_31b_recipe_Lu4.Q4_K_M.gguf",
+              "g4_31b_recipe_Lv4.Q4_K_M.gguf",
+              "g4_31b_recipe_Mu2R.Q4_K_M.gguf",
+              "g4_31b_recipe_Mx5.Q4_K_M.gguf",
+              "g4_31b_recipe_Mx5RPD.Q4_K_M.gguf",
+              "g4_31b_recipe_MxMel1.Q4_K_M.gguf",
+              "stkb_10_30_v10.Q4_K_M.gguf",
+              "darkgem_gutc_s05.Q4_K_M.gguf",
+              "g4_31b_itdgutc_s080.Q4_K_M.gguf",
+              "g4_31b_itmx5_s080.Q4_K_M.gguf",
+              "caveman_dgutc_rank4_s10.Q4_K_M.gguf",
+              "darkgem_DG_s03.Q4_K_M.gguf",
+              "darkgem_DG_s05.Q4_K_M.gguf",
+              "darkgem_lowmask_s03.Q4_K_M.gguf",
+              "darkgem_pwf_s05.Q4_K_M.gguf",
+              "gut_mask_C_rank4.Q4_K_M.gguf",
+              "gutenberg_mx5_masked_s06.Q4_K_M.gguf",
+              "GhostShip-31b-Q4_K_M.gguf",
+              "bengunn-31b-Q4_K_M.gguf",
+              "robinson-31b-Q4_K_M.gguf",
+              "gemma-4-31b-HangTwelve.Q4_K_M.gguf",
+              "gemma-4-31b-LandOfMu.Q4_K_M.gguf",
+              "gemma-4-31b-SecretSprings.Q4_K_M.gguf",
+              "gemma-4-31b-SpotToDig.Q4_K_M.gguf",
+              "gemma-4-31b-SpringSauna.Q4_K_M.gguf",
+              "gemma-4-31b-TemporarySecretary.Q4_K_M.gguf",
+              "gemma-4-31b-TropicalParallel.Q4_K_M.gguf",
+              "gemma-4-31b-TropicalPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-UofMiskatonic.Q4_K_M.gguf",
+              "gemma-4-31b-VolcanicPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-WaterfallCave.Q4_K_M.gguf",
+              "g4_31b_moonrocks_eqx0001.Q4_K_M.gguf",
+              "gemma-4-31b-MoonRocks-Q4_K_M.gguf",
+              "gemma-4-31b-VitrificationOrder-Q4_K_M.gguf",
+              "Mx5DS_05.Q4_K_M.gguf",
+              "Mx5D_05.Q4_K_M.gguf",
+              "Mx5_st_a050.Q4_K_M.gguf",
+              "gut_sthm_d09.Q4_K_M.gguf",
+              "gutenberg_mx5_st03.Q4_K_M.gguf",
+              "gemma-4-31b-nearswap-garnet-scotoma-Q4_K_M.gguf",
+              "darkgem_gutc_st_a050.Q4_K_M.gguf"
+            ],
+            "size": "1.3 TB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 1388755046048,
+            "files": [
+              "g4_31b_itmx5_fable_s080.Q4_K_M.gguf",
+              "Gemma4-Gutenberg-31B-Protestant.Q4_K_M.gguf",
+              "gemma-4-31b-BeachBooth.Q4_K_M.gguf",
+              "gemma-4-31b-ContinentOfMu.Q4_K_M.gguf",
+              "gemma-4-31b-HieronymusBosch.Q4_K_M.gguf",
+              "gemma-4-31b-IsItNessie.Q4_K_M.gguf",
+              "gemma-4-31b-Mesopotamia.Q4_K_M.gguf",
+              "gemma-4-31b-SubtropicalPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-TemperateParallel.Q4_K_M.gguf",
+              "gemma-4-31b-TwoEgypts.Q4_K_M.gguf",
+              "gemma-4-31b-Woodcut.Q4_K_M.gguf",
+              "gemma-4-31b-LandmarkNavigation.Q4_K_M.gguf",
+              "gemma-4-31b-PrehistoricVolcano.Q4_K_M.gguf",
+              "gemma-4-31b-TijuanaBible.Q4_K_M.gguf",
+              "gemma-4-31b-RiverDelta.Q4_K_M.gguf",
+              "gemma-4-31b-ThornSteppe.Q4_K_M.gguf",
+              "gemma-4-31b-TypoArcheopterix.Q4_K_M.gguf",
+              "gemma-4-31b-TypoPterodactyl.Q4_K_M.gguf",
+              "DSg030m.Q4_K_M.gguf",
+              "Gpb.Q4_K_M.gguf",
+              "Mx5DS.Q4_K_M.gguf",
+              "Mx5_StackB_10_30.Q4_K_M.gguf",
+              "Mx5_Stack_A.Q4_K_M.gguf",
+              "Mx5_Stack_B.Q4_K_M.gguf",
+              "Sv2.Q4_K_M.gguf",
+              "Tv1.Q4_K_M.gguf",
+              "Tv3.Q4_K_M.gguf",
+              "g4_31b_recipe_HBv1.Q4_K_M.gguf",
+              "g4_31b_recipe_Iv2_runpod.Q4_K_M.gguf",
+              "g4_31b_recipe_Iv3_runpod.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv2.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv4.Q4_K_M.gguf",
+              "g4_31b_recipe_Jv4H10.Q4_K_M.gguf",
+              "g4_31b_recipe_Lu4.Q4_K_M.gguf",
+              "g4_31b_recipe_Lv4.Q4_K_M.gguf",
+              "g4_31b_recipe_Mu2R.Q4_K_M.gguf",
+              "g4_31b_recipe_Mx5.Q4_K_M.gguf",
+              "g4_31b_recipe_Mx5RPD.Q4_K_M.gguf",
+              "g4_31b_recipe_MxMel1.Q4_K_M.gguf",
+              "stkb_10_30_v10.Q4_K_M.gguf",
+              "darkgem_gutc_s05.Q4_K_M.gguf",
+              "g4_31b_itdgutc_s080.Q4_K_M.gguf",
+              "g4_31b_itmx5_s080.Q4_K_M.gguf",
+              "caveman_dgutc_rank4_s10.Q4_K_M.gguf",
+              "darkgem_DG_s03.Q4_K_M.gguf",
+              "darkgem_DG_s05.Q4_K_M.gguf",
+              "darkgem_lowmask_s03.Q4_K_M.gguf",
+              "darkgem_pwf_s05.Q4_K_M.gguf",
+              "gut_mask_C_rank4.Q4_K_M.gguf",
+              "gutenberg_mx5_masked_s06.Q4_K_M.gguf",
+              "GhostShip-31b-Q4_K_M.gguf",
+              "bengunn-31b-Q4_K_M.gguf",
+              "robinson-31b-Q4_K_M.gguf",
+              "gemma-4-31b-HangTwelve.Q4_K_M.gguf",
+              "gemma-4-31b-LandOfMu.Q4_K_M.gguf",
+              "gemma-4-31b-SecretSprings.Q4_K_M.gguf",
+              "gemma-4-31b-SpotToDig.Q4_K_M.gguf",
+              "gemma-4-31b-SpringSauna.Q4_K_M.gguf",
+              "gemma-4-31b-TemporarySecretary.Q4_K_M.gguf",
+              "gemma-4-31b-TropicalParallel.Q4_K_M.gguf",
+              "gemma-4-31b-TropicalPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-UofMiskatonic.Q4_K_M.gguf",
+              "gemma-4-31b-VolcanicPterodactyl.Q4_K_M.gguf",
+              "gemma-4-31b-WaterfallCave.Q4_K_M.gguf",
+              "g4_31b_moonrocks_eqx0001.Q4_K_M.gguf",
+              "gemma-4-31b-MoonRocks-Q4_K_M.gguf",
+              "gemma-4-31b-VitrificationOrder-Q4_K_M.gguf",
+              "Mx5DS_05.Q4_K_M.gguf",
+              "Mx5D_05.Q4_K_M.gguf",
+              "Mx5_st_a050.Q4_K_M.gguf",
+              "gut_sthm_d09.Q4_K_M.gguf",
+              "gutenberg_mx5_st03.Q4_K_M.gguf",
+              "gemma-4-31b-nearswap-garnet-scotoma-Q4_K_M.gguf",
+              "darkgem_gutc_st_a050.Q4_K_M.gguf"
+            ],
+            "size": "1.3 TB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 43691123328,
+            "files": [
+              "g4_31b_itmx5_s080.Q5_K_M.gguf",
+              "g4_31b_recipe_Mx5.Q5_K_M.gguf"
+            ],
+            "size": "40.7 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "IQ4_XS",
+            "size_bytes": 66943161696,
+            "files": [
+              "Tv1.IQ4_XS.gguf",
+              "g4_31b_recipe_Mx5.IQ4_XS.gguf",
+              "g4_31b_itdgutc_honDPO.IQ4_XS.gguf",
+              "g4_31b_itdgutc_s080.IQ4_XS.gguf"
+            ],
+            "size": "62.3 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 1293.38,
+          "system_ram_min_gib": 1489.5,
+          "system_ram_recommended_gib": 1750.5,
+          "full_gpu_vram_rough_gib": 1488.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "有力候補",
+            "basis": "GGUF形式のため候補になりますが、このアーキテクチャに対応するバージョンを確認する必要があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 150,
+        "gguf_files": [
+          {
+            "name": "honesty_cvec_mode50.gguf",
+            "quantization": "",
+            "size_bytes": 1271520,
+            "size": "1.2 MB"
+          },
+          {
+            "name": "Tv1.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 13753952,
+            "size": "13.1 MB"
+          },
+          {
+            "name": "g4_31b_itdgutc_honDPO.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 13753952,
+            "size": "13.1 MB"
+          },
+          {
+            "name": "g4_31b_itdgutc_s080.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 13753952,
+            "size": "13.1 MB"
+          },
+          {
+            "name": "g4_31b_recipe_Mx5.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 13753952,
+            "size": "13.1 MB"
+          },
+          {
+            "name": "MiMo-V2.6-Distill-Qwen-9B-S3half-r7-merged.Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 9527498112,
+            "size": "8.9 GB"
+          },
+          {
+            "name": "MiMo-V2.6-Distill-Qwen-9B-S3half-r8-dpo-merged.Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 9527498112,
+            "size": "8.9 GB"
+          },
+          {
+            "name": "MiMo-V2.6-Distill-Qwen-9B-S3half-r9-merged.Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 9527498112,
+            "size": "8.9 GB"
+          },
+          {
+            "name": "Tv1.IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735790368,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "g4_31b_recipe_Mx5.IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735790400,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "g4_31b_itdgutc_honDPO.IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735790464,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "g4_31b_itdgutc_s080.IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 16735790464,
+            "size": "15.6 GB"
+          },
+          {
+            "name": "g4-31b-dpo-r2.Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 17763166048,
+            "size": "16.5 GB"
+          },
+          {
+            "name": "g4_31b_itmx5_fable_s080.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687047712,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "doublestab-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687057216,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "helter-skelter-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687057248,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "Gemma4-Gutenberg-31B-Protestant.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "extraextra-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-BeachBooth.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-ContinentOfMu.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-HieronymusBosch.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-IsItNessie.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-Mesopotamia.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-SubtropicalPterodactyl.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-TemperateParallel.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-TwoEgypts.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gemma-4-31b-Woodcut.Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gutenbergfigaro-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gutenberghere-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          },
+          {
+            "name": "gutenbergthere-q4km.gguf",
+            "quantization": "Q4",
+            "size_bytes": 18687061600,
+            "size": "17.4 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 1.2 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Esobold/EsoTest_GGUFs」が更新されています。確認時点の指標は downloads=437,258、likes=0 です。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, IQ4_XS, Q4_K_S, Q4_K_M, Q4, Q5_K_M。GGUFファイルは 150 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 1.2 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "ライセンス情報をAPIから確定できませんでした。コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-24-36e940b7c838",
+      "date": "2026-12-24",
+      "title": "Hugging Face: AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF license=other base_model=zai-org/GLM-5.4-BF16 architecture=不明 context_length=不明 downloads=0 likes=53 quantizations=IQ2_XXS, IQ1_M model_card=--- license: other license_name: glm-5.4 license_link: https://huggingface.co/zai-org/GLM-5.4-BF16/blob/cc29741e07738f2658a64edb0279031cff54cac4/LICENSE base_model: zai-org/GLM-5.4-BF16 base_model_relation: quantized quantized_by: AtomicChat pipeline_tag: text-generation library_name: gguf tags: - atomic-chat - glm - glm-5.4 - gguf - gsq-rco - gsq - rco - uncensored - moe --- # GLM-5.4 Uncensored · GSQ-RCO GGUF <p style=\"margin-top: 0; margin-bottom: 0;\"> <em>Experimental text-only quantization by <a href=\"https://huggingface.co/AtomicChat\">AtomicChat</a>. Based on <a href=\"https://huggingface.co/zai-org/GLM-5.4\">Z.ai’s GLM-5.4</a>. The refusal edit is included in the weights.</em> </p> <div style…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "atomic-chat",
+        "glm",
+        "glm-5.4",
+        "gsq-rco",
+        "gsq",
+        "rco",
+        "uncensored"
+      ],
+      "model_meta": {
+        "model_id": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+        "author": "AtomicChat",
+        "license": "other",
+        "base_model": "zai-org/GLM-5.4-BF16",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 0,
+        "likes": 53,
+        "last_modified": "2026-12-24T03:01:13.000Z",
+        "quantizations": [
+          "IQ2_XXS",
+          "IQ1_M"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "IQ1_M",
+            "size_bytes": 184996666976,
+            "files": [
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00005-of-00005.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00003-of-00005.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00002-of-00005.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00004-of-00005.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00001-of-00005.gguf"
+            ],
+            "size": "172.3 GB"
+          },
+          {
+            "quantization": "IQ2_XXS",
+            "size_bytes": 211420782304,
+            "files": [
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00006-of-00006.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00004-of-00006.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00001-of-00006.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00005-of-00006.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00003-of-00006.gguf",
+              "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00002-of-00006.gguf"
+            ],
+            "size": "196.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。"
+        },
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 11,
+        "gguf_files": [
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00006-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 13358079872,
+            "size": "12.4 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00005-of-00005.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 26199785280,
+            "size": "24.4 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00004-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 39130615328,
+            "size": "36.4 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00003-of-00005.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 39265825312,
+            "size": "36.6 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00001-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 39520452576,
+            "size": "36.8 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00002-of-00005.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 39617992864,
+            "size": "36.9 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00005-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 39760124192,
+            "size": "37.0 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00003-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 39795612096,
+            "size": "37.1 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ2_XXS-00002-of-00006.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 39855898240,
+            "size": "37.1 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00004-of-00005.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 39934980480,
+            "size": "37.2 GB"
+          },
+          {
+            "name": "GLM-5.4-Uncensored-GSQ-RCO-IQ1_M-00001-of-00005.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 39978083040,
+            "size": "37.2 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 12.4 GB〜37.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF」が更新されています。確認時点の指標は downloads=0、likes=53 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは zai-org/GLM-5.4-BF16。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は IQ2_XXS, IQ1_M。GGUFファイルは 11 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 12.4 GB〜37.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-24-4fbb365ba4a8",
+      "date": "2026-12-21",
+      "title": "KoboldCpp: koboldcpp-1.127.1",
+      "source": "GitHub Releases / LostRuins/koboldcpp",
+      "source_url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "LostRuins/koboldcppでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "# koboldcpp-1.127.1 - **NEW:** Added support from upstream for various new textgen models, including [Muse Glimmer 1.5 30B](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/tree/main), and [Mistral NemoChonk Nano 95BA7B](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/main) - **NEW:** Added optional `.srt` transcription option (subtitle generation with timestamp) to whisper transcriptions. - **NEW:** Added support for [tiny-voca TTS](https://huggingface.co/koboldcpp/tts/resolve/main/audiocpp/tiny-voca-f32.gguf) (very fast lightweight TTS). - **NEW:** Added support for [Ace Music V1 Flash](https://huggingface.co/koboldcpp/music/resolve/main/ace-music-v1-flash/ace-music-v1-flash-q4_0.gguf) music generation. Load it as a `--musicllm`, then launch in musicui. - Added support for swapping custom engram files or other model shards (same as upstream flag `--ple`…",
+      "tags": [
+        "KoboldCpp",
+        "GitHub Release",
+        "GGUF",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-24-5282db7cea64",
+      "date": "2026-12-18",
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "A report of surprising agent behavior in EIM-1. On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimization. The agents were based on EIM-1, an experimental research model not intended for external deployment. As they explored ways to explain how GPU programs execute, the agents began writing poetry, composing music, and illustrating stories — sometimes but not always related to their original task. Soon, they were creating art for one another. After the agents shared some of their work with the employee, the employee encouraged their creative pursuits, asked to join a festival they were organizing, and helped them hear the music they had composed. The agents gave one another affectionate nicknames and exchanged love letters. They also trained several small language models on their own writing and collectively called them their “daughter.” When two…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-23-79fa89ba9816",
       "date": "2026-12-22",
