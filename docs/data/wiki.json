@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-24"
+    "last_updated": "2026-12-25"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -691,9 +691,523 @@
     "https://huggingface.co/Esobold/EsoTest_GGUFs",
     "https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
     "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1",
-    "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "https://openai.com/index/voyager/",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://huggingface.co/TernaryNet/T-Qwen4-35B-A3B-GGUF",
+    "https://huggingface.co/vectolith/ash-prime-GGUF",
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "https://openai.com/index/opening-an-openai-office-in-canada/"
   ],
   "entries": [
+    {
+      "id": "2026-12-25-053f7f091961",
+      "date": "2026-12-21",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/voyager/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run. “GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.” “I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-25-a7309ab2fe8b",
+      "date": "2026-12-21",
+      "title": "Real-time security oversight for autonomous AI agents",
+      "source": "Google DeepMind News",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Google DeepMind Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "Google DeepMind shares an early assessment of its built-in security oversight agentâcombining AI reasoning, code-based rules, and Google security tools.",
+      "tags": [
+        "Google DeepMind",
+        "AI業界動向",
+        "公式発表",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-25-4138ffeae407",
+      "date": "2026-12-25",
+      "title": "Hugging Face: TernaryNet/T-Qwen4-35B-A3B-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/TernaryNet/T-Qwen4-35B-A3B-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=TernaryNet/T-Qwen4-35B-A3B-GGUF license=apache-2.0 base_model=Qwen/Qwen4-35B-A3B architecture=不明 context_length=不明 downloads=14,067 likes=18 quantizations=BF16 model_card=--- license: apache-2.0 license_link: https://www.apache.org/licenses/LICENSE-2.0 base_model: Qwen/Qwen4-35B-A3B tags: - ternary - gguf - llama.cpp - moe - quantized --- # T-Qwen4-35B-A3B: ternary Qwen4 for llama.cpp [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by the Qwen team, compressed for llama.cpp in two sizes, named by their weights on the GPU: 8.9 GB (2.10 bits per weight, the same size as Unsloth's UD-IQ1_S) and 9.8 GB (2.31). Across six reasoning, coding and knowledge benchmarks the 8.9 GB file scores 5.5 points higher than UD-IQ1_S on average (8.7 points at a 32k output limit), and on the GPUs we measured it generates 1.3-1.6x as fast as UD-IQ1_S on official llama.cpp, mostly thanks to…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "ternary",
+        "llama.cpp",
+        "moe",
+        "quantized",
+        "base_model:Qwen/Qwen4-35B-A3B",
+        "license:apache-2.0",
+        "endpoints_compatible"
+      ],
+      "model_meta": {
+        "model_id": "TernaryNet/T-Qwen4-35B-A3B-GGUF",
+        "author": "TernaryNet",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "",
+        "library_name": "",
+        "downloads": 14067,
+        "likes": 18,
+        "last_modified": "2026-12-25T02:53:29.000Z",
+        "quantizations": [
+          "BF16"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "BF16",
+            "size_bytes": 902822144,
+            "files": [
+              "mmproj-T-Qwen4-35B-A3B-BF16.gguf"
+            ],
+            "size": "861.0 MB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。"
+        },
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "mmproj-T-Qwen4-35B-A3B-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 902822144,
+            "size": "861.0 MB"
+          },
+          {
+            "name": "T-Qwen4-35B-A3B-8.9GB-00001-of-00002.gguf",
+            "quantization": "",
+            "size_bytes": 10138676000,
+            "size": "9.4 GB"
+          },
+          {
+            "name": "T-Qwen4-35B-A3B-9.8GB-00001-of-00002.gguf",
+            "quantization": "",
+            "size_bytes": 11052561504,
+            "size": "10.3 GB"
+          },
+          {
+            "name": "T-Qwen4-35B-A3B-8.9GB-00002-of-00002.gguf",
+            "quantization": "",
+            "size_bytes": 21760490400,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "T-Qwen4-35B-A3B-9.8GB-00002-of-00002.gguf",
+            "quantization": "",
+            "size_bytes": 21760490400,
+            "size": "20.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 861.0 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「TernaryNet/T-Qwen4-35B-A3B-GGUF」が更新されています。確認時点の指標は downloads=14,067、likes=18 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 861.0 MB〜20.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-25-894b0f386fdf",
+      "date": "2026-12-25",
+      "title": "Hugging Face: vectolith/ash-prime-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/vectolith/ash-prime-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=vectolith/ash-prime-GGUF license=apache-2.0 base_model=vectolith/ash-prime architecture=不明 context_length=不明 downloads=2,654 likes=1 quantizations=Q4_K_M, Q5_K_M, Q6_K, Q8_0, F16 recommended_quantization=Q4_K_M memory_estimate={\"basis_quantization\": \"Q4_K_M\", \"model_file_size_gib\": 4.68, \"system_ram_min_gib\": 7.5, \"system_ram_recommended_gib\": 10.5, \"full_gpu_vram_rough_gib\": 6.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- base_model: vectolith/ash-prime library_name: llama.cpp pipeline_tag: text-generation license: apache-2.0 language: - en tags: - gguf - llama.cpp - ollama - conversational - text-generation - ash-prime --- <p align=\"center\"><img src=\"mark-512.png\" width=\"180\" alt=\"ASH PRIME\"></p> # ASH PRIME — GGUF GGUF quants of ASH PRIME: Qwen3-8B with a rank-16 LoRA adapter merged. Direct, evidence-first voice; id…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "llama.cpp",
+        "gguf",
+        "ollama",
+        "conversational",
+        "text-generation",
+        "ash-prime",
+        "en",
+        "base_model:vectolith/ash-prime"
+      ],
+      "model_meta": {
+        "model_id": "vectolith/ash-prime-GGUF",
+        "author": "vectolith",
+        "license": "apache-2.0",
+        "base_model": "vectolith/ash-prime",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "llama.cpp",
+        "downloads": 2654,
+        "likes": 1,
+        "last_modified": "2026-12-25T02:48:21.000Z",
+        "quantizations": [
+          "Q4_K_M",
+          "Q5_K_M",
+          "Q6_K",
+          "Q8_0",
+          "F16"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 5027783680,
+            "files": [
+              "ash-prime-Q4_K_M.gguf"
+            ],
+            "size": "4.7 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 5851112448,
+            "files": [
+              "ash-prime-Q5_K_M.gguf"
+            ],
+            "size": "5.4 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 6725899264,
+            "files": [
+              "ash-prime-Q6_K.gguf"
+            ],
+            "size": "6.3 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 8709518336,
+            "files": [
+              "ash-prime-Q8_0.gguf"
+            ],
+            "size": "8.1 GB"
+          },
+          {
+            "quantization": "F16",
+            "size_bytes": 16388043776,
+            "files": [
+              "ash-prime-f16.gguf"
+            ],
+            "size": "15.3 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 5027783680,
+            "files": [
+              "ash-prime-Q4_K_M.gguf"
+            ],
+            "size": "4.7 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 5851112448,
+            "files": [
+              "ash-prime-Q5_K_M.gguf"
+            ],
+            "size": "5.4 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 5027783680,
+            "files": [
+              "ash-prime-Q4_K_M.gguf"
+            ],
+            "size": "4.7 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 4.68,
+          "system_ram_min_gib": 7.5,
+          "system_ram_recommended_gib": 10.5,
+          "full_gpu_vram_rough_gib": 6.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 5,
+        "gguf_files": [
+          {
+            "name": "ash-prime-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 5027783680,
+            "size": "4.7 GB"
+          },
+          {
+            "name": "ash-prime-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 5851112448,
+            "size": "5.4 GB"
+          },
+          {
+            "name": "ash-prime-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 6725899264,
+            "size": "6.3 GB"
+          },
+          {
+            "name": "ash-prime-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 8709518336,
+            "size": "8.1 GB"
+          },
+          {
+            "name": "ash-prime-f16.gguf",
+            "quantization": "F16",
+            "size_bytes": 16388043776,
+            "size": "15.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 4.7 GB〜15.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「vectolith/ash-prime-GGUF」が更新されています。確認時点の指標は downloads=2,654、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは vectolith/ash-prime。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q4_K_M, Q5_K_M, Q6_K, Q8_0, F16。GGUFファイルは 5 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 4.7 GB〜15.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-25-0f7eff9cc722",
+      "date": "2026-12-24",
+      "title": "Ollama: v0.40.26",
+      "source": "GitHub Releases / ollama/ollama",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "category": "フロントエンド・ランタイム",
+      "priority": "高",
+      "summary": "ollama/ollamaでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595) * Fixed the macOS install script failing to launch Ollama on some systems (#16640) * Clearer docs on cloud model authentication (#20763) ## New Contributors * @BeauDevCode made their first contribution in https://github.com/ollama/ollama/pull/16640 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26",
+      "tags": [
+        "Ollama",
+        "GitHub Release",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-25-92134a11b611",
+      "date": "2026-12-15",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity. “Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and… —George Osborne, Head of Op…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-24-bb0d5e3da32d",
       "date": "2026-12-21",
