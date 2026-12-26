@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-25"
+    "last_updated": "2026-12-26"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -697,9 +697,468 @@
     "https://huggingface.co/TernaryNet/T-Qwen4-35B-A3B-GGUF",
     "https://huggingface.co/vectolith/ash-prime-GGUF",
     "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-    "https://openai.com/index/opening-an-openai-office-in-canada/"
+    "https://openai.com/index/opening-an-openai-office-in-canada/",
+    "https://huggingface.co/mrchevyceleb/Igneus-shield-1-GGUF",
+    "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF"
   ],
   "entries": [
+    {
+      "id": "2026-12-26-064986ef7a93",
+      "date": "2026-12-26",
+      "title": "オープンウェイトのサイバーセキュリティ向けモデル「Igneus-shield-1-GGUF」公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/mrchevyceleb/Igneus-shield-1-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "Qwen4-35B-A3Bをベースにしたオープンウェイトのサイバーセキュリティおよびコードセキュリティ向けモデルのGGUF版が公開されました。Apache 2.0ライセンスの下で提供され、ローカル環境でのプライベートな実行に対応しています。",
+      "impact": "セキュリティエンジニアリング業務における正当なリクエストに対して拒否を起こさない設計となっており、ローカルでの脆弱性パッチ適用やインシデント対応の効率化に貢献します。",
+      "details": "model_idはmrchevyceleb/Igneus-shield-1-GGUFで、ライセンスはApache 2.0です。ベースモデルにはQwen/Qwen4-35B-A3Bが使用されており、Q4_K_XL、Q8_0、Q6_K_XLなどの量子化フォーマットが用意されています。メモリ要件の概算として、Q8_0量子化時のモデルファイルサイズは約55.87GiBであり、システムRAMは最低66.5GiB、推奨79.5GiB、フルGPUオフロードには約65.5GiBのVRAMが必要です。コンテキスト長やKVキャッシュにより追加メモリが必要となるため、実行環境の仕様には注意してください。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "cybersecurity",
+        "defensive-security",
+        "code-security",
+        "vulnerability-patching",
+        "devsecops",
+        "incident-response",
+        "appsec"
+      ],
+      "model_meta": {
+        "model_id": "mrchevyceleb/Igneus-shield-1-GGUF",
+        "author": "mrchevyceleb",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-generation",
+        "library_name": "gguf",
+        "downloads": 1779,
+        "likes": 0,
+        "last_modified": "2026-12-26T02:47:02.000Z",
+        "quantizations": [
+          "Q4_K_XL",
+          "Q8_0",
+          "Q6_K_XL"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q4_K_XL",
+            "size_bytes": 36239364384,
+            "files": [
+              "UD-Q4_K_XL/Igneus-shield-1-UD-Q4_K_XL-00002-of-00002.gguf",
+              "UD-Q4_K_XL/Igneus-shield-1-UD-Q4_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "33.8 GB"
+          },
+          {
+            "quantization": "Q6_K_XL",
+            "size_bytes": 52211487008,
+            "files": [
+              "UD-Q6_K_XL/Igneus-shield-1-UD-Q6_K_XL-00002-of-00002.gguf",
+              "UD-Q6_K_XL/Igneus-shield-1-UD-Q6_K_XL-00001-of-00002.gguf"
+            ],
+            "size": "48.6 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 59993231392,
+            "files": [
+              "Q8_0/Igneus-shield-1-Q8_0-00002-of-00002.gguf",
+              "Q8_0/Igneus-shield-1-Q8_0-00001-of-00002.gguf"
+            ],
+            "size": "55.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "quality": {
+            "quantization": "Q8_0",
+            "size_bytes": 59993231392,
+            "files": [
+              "Q8_0/Igneus-shield-1-Q8_0-00002-of-00002.gguf",
+              "Q8_0/Igneus-shield-1-Q8_0-00001-of-00002.gguf"
+            ],
+            "size": "55.9 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q8_0",
+          "model_file_size_gib": 55.87,
+          "system_ram_min_gib": 66.5,
+          "system_ram_recommended_gib": 79.5,
+          "full_gpu_vram_rough_gib": 65.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "有力候補",
+            "basis": "GGUF形式のため候補になりますが、このアーキテクチャに対応するバージョンを確認する必要があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "vLLM",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          },
+          {
+            "name": "MLX",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          },
+          {
+            "name": "SGLang",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "情報不足",
+            "basis": "画像入力対応を裏付ける明確な情報を取得できませんでした。"
+          }
+        ],
+        "gguf_file_count": 6,
+        "gguf_files": [
+          {
+            "name": "UD-Q4_K_XL/Igneus-shield-1-UD-Q4_K_XL-00002-of-00002.gguf",
+            "quantization": "Q4_K_XL",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "Q8_0/Igneus-shield-1-Q8_0-00002-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "UD-Q6_K_XL/Igneus-shield-1-UD-Q6_K_XL-00002-of-00002.gguf",
+            "quantization": "Q6_K_XL",
+            "size_bytes": 21760487616,
+            "size": "20.3 GB"
+          },
+          {
+            "name": "UD-Q4_K_XL/Igneus-shield-1-UD-Q4_K_XL-00001-of-00002.gguf",
+            "quantization": "Q4_K_XL",
+            "size_bytes": 24719106144,
+            "size": "23.0 GB"
+          },
+          {
+            "name": "UD-Q6_K_XL/Igneus-shield-1-UD-Q6_K_XL-00001-of-00002.gguf",
+            "quantization": "Q6_K_XL",
+            "size_bytes": 30450999392,
+            "size": "28.4 GB"
+          },
+          {
+            "name": "Q8_0/Igneus-shield-1-Q8_0-00001-of-00002.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 38232743776,
+            "size": "35.6 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 10.7 GB〜35.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「mrchevyceleb/Igneus-shield-1-GGUF」が更新されています。確認時点の指標は downloads=1,779、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B。用途タグは text-generation。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q4_K_XL, Q8_0, Q6_K_XL。GGUFファイルは 6 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 10.7 GB〜35.6 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-26-498d0d410034",
+      "date": "2026-12-26",
+      "title": "ループ機構を持つMoEモデル「Inkling-2-Mini-Metal-GGUF」の公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "Thinking MachinesのInkling 2 Miniを量子化したGGUFモデルが公開されました。Apple SiliconのMetalやNVIDIAのCUDA環境での実行を想定したファイル構成となっています。",
+      "impact": "特定のレイヤーを複数回実行する特殊なループ機構を持つMixture-of-Expertsモデルを、llama.cppを通じて手元のハードウェアで効率的に動作させることが可能になります。",
+      "details": "model_idはMe-Daniel/Inkling-2-Mini-Metal-GGUF、ライセンスはApache 2.0です。ベースモデルはthinkingmachines/Inkling-2-Miniであり、Q8_0やIQ2_XXS、IQ3_XXSなどの量子化版が提供されています。モデルはレイヤー6から17までを同じ専門ウェイト上で3回実行するMoE構造を採用しており、約0.32GiBから数GBクラスまでのファイルサイズが用意されています。メモリ要件は最小2.5GiB、推奨4.5GiB、フルGPU VRAMは約1.5GiBと比較的軽量です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "inkling2_loop",
+        "apple-silicon",
+        "cuda",
+        "image-text-to-text",
+        "arxiv:2411.17525",
+        "arxiv:2210.17323"
+      ],
+      "model_meta": {
+        "model_id": "Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+        "author": "Me-Daniel",
+        "license": "apache-2.0",
+        "base_model": "thinkingmachines/Inkling-2-Mini",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 13169,
+        "likes": 2,
+        "last_modified": "2026-12-26T02:46:28.000Z",
+        "quantizations": [
+          "Q8_0",
+          "IQ2_XXS",
+          "IQ3_XXS"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 345911296,
+            "files": [
+              "vision/mmproj-Inkling-2-Mini-Q8_0.gguf"
+            ],
+            "size": "329.9 MB"
+          },
+          {
+            "quantization": "IQ2_XXS",
+            "size_bytes": 8879049088,
+            "files": [
+              "Inkling-2-Mini-Metal-8.9G-IQ2_XXS.gguf"
+            ],
+            "size": "8.3 GB"
+          },
+          {
+            "quantization": "IQ3_XXS",
+            "size_bytes": 11658506368,
+            "files": [
+              "Inkling-2-Mini-Metal-11.6G-IQ3_XXS.gguf"
+            ],
+            "size": "10.9 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "quality": {
+            "quantization": "Q8_0",
+            "size_bytes": 345911296,
+            "files": [
+              "vision/mmproj-Inkling-2-Mini-Q8_0.gguf"
+            ],
+            "size": "329.9 MB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q8_0",
+          "model_file_size_gib": 0.32,
+          "system_ram_min_gib": 2.5,
+          "system_ram_recommended_gib": 4.5,
+          "full_gpu_vram_rough_gib": 1.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "高",
+            "basis": "Reasoning/Thinking/Math系の記載があります。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 7,
+        "gguf_files": [
+          {
+            "name": "vision/mmproj-Inkling-2-Mini-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 345911296,
+            "size": "329.9 MB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal-8.9G-IQ2_XXS.gguf",
+            "quantization": "IQ2_XXS",
+            "size_bytes": 8879049088,
+            "size": "8.3 GB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal-8.9G.gguf",
+            "quantization": "",
+            "size_bytes": 8879049088,
+            "size": "8.3 GB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal.gguf",
+            "quantization": "",
+            "size_bytes": 11514054944,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal-refined.gguf",
+            "quantization": "",
+            "size_bytes": 11566703648,
+            "size": "10.8 GB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal-refined2.gguf",
+            "quantization": "",
+            "size_bytes": 11566703648,
+            "size": "10.8 GB"
+          },
+          {
+            "name": "Inkling-2-Mini-Metal-11.6G-IQ3_XXS.gguf",
+            "quantization": "IQ3_XXS",
+            "size_bytes": 11658506368,
+            "size": "10.9 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 329.9 MB〜10.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Me-Daniel/Inkling-2-Mini-Metal-GGUF」が更新されています。確認時点の指標は downloads=13,169、likes=2 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは thinkingmachines/Inkling-2-Mini。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q8_0, IQ2_XXS, IQ3_XXS。GGUFファイルは 7 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 329.9 MB〜10.9 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-25-053f7f091961",
       "date": "2026-12-21",
