@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-26"
+    "last_updated": "2026-12-27"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -699,9 +699,515 @@
     "https://github.com/ollama/ollama/releases/tag/v0.40.26",
     "https://openai.com/index/opening-an-openai-office-in-canada/",
     "https://huggingface.co/mrchevyceleb/Igneus-shield-1-GGUF",
-    "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF"
+    "https://huggingface.co/Me-Daniel/Inkling-2-Mini-Metal-GGUF",
+    "https://www.anthropic.com/news/policy",
+    "https://openai.com/index/animating-worlds/",
+    "https://huggingface.co/STEL-LIUM/Triton-V1.1-GGUF",
+    "https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
+    "https://lmstudio.ai/changelog/bionic-v1.2.9",
+    "https://lmstudio.ai/changelog/bionic-v1.2.8"
   ],
   "entries": [
+    {
+      "id": "2026-12-27-716b78f70f1b",
+      "date": "2026-12-21",
+      "title": "Policy",
+      "source": "Anthropic Newsroom",
+      "source_url": "https://www.anthropic.com/news/policy",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Anthropic Newsroomから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "What we learned from holding a new frontier model back from capabilities research for 14 days. What we learned from holding a new frontier model back from capabilities research for 14 days. We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude. Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "tags": [
+        "Anthropic",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-27-23ab1a76a0b5",
+      "date": "2026-12-23",
+      "title": "Animating worlds",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/animating-worlds/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "OpenAI Newsから、AIモデル・研究・製品戦略に関する重要な公式発表が公開されました。機能だけでなく、提供形態や安全性、開発者への影響を確認する価値があります。",
+      "impact": "直接ローカル実行できる発表とは限りません。提供形態、公開ウェイトの有無、API利用条件、ローカルLLM分野への波及を公式情報から区別して確認してください。",
+      "details": "What you are about to see was created by humans using one of our Voyager models. A deeper preview of how artists can use AI to create and refine fully editable animations. We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile. Through OpenAI Voyager ⁠ , we’re giving select companies and research organizations earlier access to these most advanced AI capabilities. One of the first models in the program is GPT‑Ada, a model that can write code and use pr…",
+      "tags": [
+        "OpenAI",
+        "AI業界動向",
+        "公式発表",
+        "Tool Calling"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-27-cf741efa05e1",
+      "date": "2026-12-27",
+      "title": "Hugging Face: STEL-LIUM/Triton-V1.1-GGUF",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/STEL-LIUM/Triton-V1.1-GGUF",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=STEL-LIUM/Triton-V1.1-GGUF license=apache-2.0 base_model=Qwen/Qwen4-35B-A3B, AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF architecture=不明 context_length=不明 downloads=1,316 likes=0 quantizations=F16, IQ3_S model_card=--- license: apache-2.0 base_model: - Qwen/Qwen4-35B-A3B - AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF library_name: gguf pipeline_tag: image-text-to-text language: - en tags: - gguf - llama.cpp - moe - agent - tool-use - coding - vision - abliterated - stellium --- # Triton V1.1 by Stellium Triton V1.1 is the Qwen4-35B-A3B model (35B parameters, about 3B active per token, vision) in a 3-bit GGUF that fits on two 16 GB graphics cards, with the settings and tests that Stellium uses for it in the Triton OS app. It replaces Triton v1 in the app. Where it comes from: the starting weights are the \"Qwen4-35B-A3B-Uncensored\" IQ3_S files made by AtomicChat from Qwen's Qwen4-35B-A3…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "moe",
+        "agent",
+        "tool-use",
+        "coding",
+        "vision",
+        "abliterated"
+      ],
+      "model_meta": {
+        "model_id": "STEL-LIUM/Triton-V1.1-GGUF",
+        "author": "STEL-LIUM",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen4-35B-A3B, AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "gguf",
+        "downloads": 1316,
+        "likes": 0,
+        "last_modified": "2026-12-27T02:20:48.000Z",
+        "quantizations": [
+          "F16",
+          "IQ3_S"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "F16",
+            "size_bytes": 899283104,
+            "files": [
+              "mmproj-Qwen4-35B-A3B-F16.gguf"
+            ],
+            "size": "857.6 MB"
+          },
+          {
+            "quantization": "IQ3_S",
+            "size_bytes": 31088349664,
+            "files": [
+              "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00002-of-00002.gguf",
+              "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf"
+            ],
+            "size": "29.0 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。"
+        },
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "高",
+            "basis": "Tool/Function CallingまたはAgent系の記載があります。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 3,
+        "gguf_files": [
+          {
+            "name": "mmproj-Qwen4-35B-A3B-F16.gguf",
+            "quantization": "F16",
+            "size_bytes": 899283104,
+            "size": "857.6 MB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00002-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 11520258240,
+            "size": "10.7 GB"
+          },
+          {
+            "name": "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf",
+            "quantization": "IQ3_S",
+            "size_bytes": 19568091424,
+            "size": "18.2 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 857.6 MB〜18.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「STEL-LIUM/Triton-V1.1-GGUF」が更新されています。確認時点の指標は downloads=1,316、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen4-35B-A3B, AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は F16, IQ3_S。GGUFファイルは 3 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 857.6 MB〜18.2 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-27-d0e2a826521f",
+      "date": "2026-12-27",
+      "title": "Hugging Face: benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
+      "category": "モデル",
+      "priority": "高",
+      "summary": "主要ローカルLLM候補として注目度の高いモデル更新が公開されました。モデル規模、ライセンス、量子化方式、対応ランタイムを確認する価値があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "model_id=benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX license=apache-2.0 base_model=Qwen/Qwen3-VL-8B-Instruct architecture=不明 context_length=不明 downloads=7,725 likes=1 quantizations=BF16, IQ1_M, IQ3_M, Q3_K_XL, Q5_K_XL memory_estimate={\"basis_quantization\": \"IQ3_M\", \"model_file_size_gib\": 3.79, \"system_ram_min_gib\": 6.5, \"system_ram_recommended_gib\": 9.5, \"full_gpu_vram_rough_gib\": 5.5, \"note\": \"概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。\"} model_card=--- license: apache-2.0 base_model: - Qwen/Qwen3-VL-8B-Instruct base_model_relation: finetune quantized_by: AtomicChat pipeline_tag: text-to-image library_name: gguf tags: - atomic-chat - qwen - qwen-image - qwen3-vl - text-encoder - stable-diffusion.cpp - gguf - abliteration - refusal-direction --- <div align=\"center\"> <img src=\"assets/banner.png\" alt=\"Qwen-Image-2.1-Turbo Uncensored GGUF and M…",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "safetensors",
+        "atomic-chat",
+        "qwen",
+        "qwen-image",
+        "qwen3-vl",
+        "text-encoder",
+        "stable-diffusion.cpp"
+      ],
+      "model_meta": {
+        "model_id": "benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
+        "author": "benANONYMOUS",
+        "license": "apache-2.0",
+        "base_model": "Qwen/Qwen3-VL-8B-Instruct",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-to-image",
+        "library_name": "gguf",
+        "downloads": 7725,
+        "likes": 1,
+        "last_modified": "2026-12-27T02:19:10.000Z",
+        "quantizations": [
+          "BF16",
+          "IQ1_M",
+          "IQ3_M",
+          "Q3_K_XL",
+          "Q5_K_XL"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "IQ1_M",
+            "size_bytes": 2998065504,
+            "files": [
+              "qwen-image-2.1-8b-turbo-uncensored-iq1_m.gguf"
+            ],
+            "size": "2.8 GB"
+          },
+          {
+            "quantization": "IQ3_M",
+            "size_bytes": 4066826592,
+            "files": [
+              "qwen-image-2.1-8b-turbo-uncensored-iq3_m.gguf"
+            ],
+            "size": "3.8 GB"
+          },
+          {
+            "quantization": "Q3_K_XL",
+            "size_bytes": 4316314560,
+            "files": [
+              "qwen-image-2.1-8b-turbo-uncensored-q3_k_xl.gguf"
+            ],
+            "size": "4.0 GB"
+          },
+          {
+            "quantization": "Q5_K_XL",
+            "size_bytes": 5882801088,
+            "files": [
+              "qwen-image-2.1-8b-turbo-uncensored-q5_k_xl.gguf"
+            ],
+            "size": "5.5 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 17550614464,
+            "files": [
+              "mmproj-qwen-image-2.1-8b-turbo-uncensored-bf16.gguf",
+              "qwen-image-2.1-8b-turbo-uncensored-bf16.gguf"
+            ],
+            "size": "16.3 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "low_memory": {
+            "quantization": "IQ3_M",
+            "size_bytes": 4066826592,
+            "files": [
+              "qwen-image-2.1-8b-turbo-uncensored-iq3_m.gguf"
+            ],
+            "size": "3.8 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "IQ3_M",
+          "model_file_size_gib": 3.79,
+          "system_ram_min_gib": 6.5,
+          "system_ram_recommended_gib": 9.5,
+          "full_gpu_vram_rough_gib": 5.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "明示あり",
+            "basis": "モデルカードにOllamaに関する記載があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "MLX",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 7,
+        "gguf_files": [
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored.imatrix.gguf",
+            "quantization": "",
+            "size_bytes": 10701984,
+            "size": "10.2 MB"
+          },
+          {
+            "name": "mmproj-qwen-image-2.1-8b-turbo-uncensored-bf16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 1162568928,
+            "size": "1.1 GB"
+          },
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored-iq1_m.gguf",
+            "quantization": "IQ1_M",
+            "size_bytes": 2998065504,
+            "size": "2.8 GB"
+          },
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored-iq3_m.gguf",
+            "quantization": "IQ3_M",
+            "size_bytes": 4066826592,
+            "size": "3.8 GB"
+          },
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored-q3_k_xl.gguf",
+            "quantization": "Q3_K_XL",
+            "size_bytes": 4316314560,
+            "size": "4.0 GB"
+          },
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored-q5_k_xl.gguf",
+            "quantization": "Q5_K_XL",
+            "size_bytes": 5882801088,
+            "size": "5.5 GB"
+          },
+          {
+            "name": "qwen-image-2.1-8b-turbo-uncensored-bf16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 16388045536,
+            "size": "15.3 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 10.2 MB〜15.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX」が更新されています。確認時点の指標は downloads=7,725、likes=1 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは Qwen/Qwen3-VL-8B-Instruct。用途タグは text-to-image。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は BF16, IQ1_M, IQ3_M, Q3_K_XL, Q5_K_XL。GGUFファイルは 7 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 10.2 MB〜15.3 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-27-4d61a453b989",
+      "date": "2026-12-27",
+      "title": "LM Studio Changelog: Bionic 1.2.9",
+      "source": "LM Studio Changelog",
+      "source_url": "https://lmstudio.ai/changelog/bionic-v1.2.9",
+      "category": "フロントエンド",
+      "priority": "高",
+      "summary": "LM Studio ChangelogでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "公式ページ上で新しい更新候補を検出しました。詳細は出典を確認してください。",
+      "tags": [
+        "LM Studio Changelog"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
+    {
+      "id": "2026-12-27-1b37b12046eb",
+      "date": "2026-12-27",
+      "title": "LM Studio Changelog: Bionic 1.2.8",
+      "source": "LM Studio Changelog",
+      "source_url": "https://lmstudio.ai/changelog/bionic-v1.2.8",
+      "category": "フロントエンド",
+      "priority": "高",
+      "summary": "LM Studio ChangelogでローカルLLM利用者への影響が大きいアップデートが公開されました。モデル互換性や推論機能、実行環境に関係する変更を含む可能性があります。",
+      "impact": "ローカル環境で同じモデルやランタイムを利用している場合、更新前に公式情報で互換性、必要VRAM/RAM、対応バックエンドを確認することを推奨します。",
+      "details": "公式ページ上で新しい更新候補を検出しました。詳細は出典を確認してください。",
+      "tags": [
+        "LM Studio Changelog"
+      ],
+      "curated": true,
+      "quality_status": "needs_review",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "ルールベース候補整理（公開保留）"
+    },
     {
       "id": "2026-12-26-064986ef7a93",
       "date": "2026-12-26",
