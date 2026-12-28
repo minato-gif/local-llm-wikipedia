@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-27"
+    "last_updated": "2026-12-28"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -705,9 +705,32 @@
     "https://huggingface.co/STEL-LIUM/Triton-V1.1-GGUF",
     "https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
     "https://lmstudio.ai/changelog/bionic-v1.2.9",
-    "https://lmstudio.ai/changelog/bionic-v1.2.8"
+    "https://lmstudio.ai/changelog/bionic-v1.2.8",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
   ],
   "entries": [
+    {
+      "id": "2026-12-28-02aaa5108daa",
+      "date": "2026-12-27",
+      "title": "Google DeepMind、Geminiにおける暗号解読の悪用を防ぐセーフガードを発表",
+      "source": "Google DeepMind News",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "Google DeepMindは、広く使われている暗号スキームの解読にGeminiが悪用されるのを防ぐためのセーフガードを発表した。AIによる暗号解読リスクの急増を受け、政府機関の助言や他社との協調に対応してセーフガードを更新する。",
+      "impact": "大手AI開発元による安全性の取り組みであり、サイバー攻撃リスクに関するモデルの利用制限やセーフガードの適用範囲に影響を与えます。",
+      "details": "近代暗号は通信や金融インフラのセキュリティを支えているが、AIや量子コンピュータを用いた暗号解読リスクが急増している。これを受け米国政府機関がポスト量子暗号への移行を促すなか、Google DeepMindは他社と協調して対策に取り組む姿勢を示した。サイバー攻撃やCBRN分野の規制と同様に、暗号解読に関する生成AIモデルの悪用を防ぐためセーフガードを更新する方針である。なお、本発表はAPIやクラウドを介した提供に関するものであり、オープンウェイトモデルやローカル実行環境向けの変更ではない。",
+      "tags": [
+        "Google DeepMind",
+        "AI業界動向",
+        "公式発表",
+        "量子化"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-27-716b78f70f1b",
       "date": "2026-12-21",
