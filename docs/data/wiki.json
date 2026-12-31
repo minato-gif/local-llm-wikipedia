@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -707,9 +707,433 @@
     "https://lmstudio.ai/changelog/bionic-v1.2.9",
     "https://lmstudio.ai/changelog/bionic-v1.2.8",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "https://huggingface.co/patrickbdevaney/Kimi-K3.1-Pro-24GB-Trunk-GGUF"
+    "https://huggingface.co/patrickbdevaney/Kimi-K3.1-Pro-24GB-Trunk-GGUF",
+    "https://huggingface.co/tkhshtsh0917/torenia-4B-GGUF",
+    "https://lmstudio.ai/changelog/bionic-v1.2.7"
   ],
   "entries": [
+    {
+      "id": "2026-12-31-767455a7f41c",
+      "date": "2026-12-31",
+      "title": "tkhshtsh0917、日本語検索・意思決定向けモデルのGGUF版「torenia-4B-GGUF」を公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/tkhshtsh0917/torenia-4B-GGUF",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "tkhshtsh0917氏が、日本語の検索やリランキング、意思決定タスクに対応する4BモデルのGGUF版「torenia-4B-GGUF」を公開しました。Apache-2.0ライセンスの下で提供され、Q4_K_Mなどの多彩な量子化フォーマットが用意されています。",
+      "impact": "ローカル環境で日本語の検索停止判定や文書検索、意思決定タスクを軽量に実行したいユーザーにとって、手軽に導入できる選択肢となります。",
+      "details": "ベースモデルはtkhshtsh0917/torenia-4Bであり、ライセンスはapache-2.0です。推奨量子化方式はQ4_K_Mで、モデルファイルサイズは約2.89 GiB、実行には最低5.5 GiB（推奨8.0 GiB）のシステムRAMと約4.5 GiBのVRAMが概算として必要になります。v0.3.0への移行に伴い、検索停止判定で旧版を利用する場合は--revision v0.1.0の指定が必要という注意書きがあります。llama.cpp等の互換ランタイムでのローカル実行が可能です。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "llama.cpp",
+        "search",
+        "retrieval",
+        "reranking",
+        "japanese",
+        "decision-model",
+        "text-ranking"
+      ],
+      "model_meta": {
+        "model_id": "tkhshtsh0917/torenia-4B-GGUF",
+        "author": "tkhshtsh0917",
+        "license": "apache-2.0",
+        "base_model": "tkhshtsh0917/torenia-4B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "text-ranking",
+        "library_name": "",
+        "downloads": 2476,
+        "likes": 0,
+        "last_modified": "2026-12-31T03:24:39.000Z",
+        "quantizations": [
+          "Q2_K",
+          "Q3_K_S",
+          "Q3_K_M",
+          "Q3_K_L",
+          "Q4_0",
+          "IQ4_XS",
+          "Q4_K_S",
+          "IQ4_NL",
+          "Q4_K_M",
+          "Q5_0",
+          "Q5_K_S",
+          "Q5_K_M",
+          "Q6_K",
+          "Q8_0",
+          "BF16"
+        ],
+        "quantization_options": [
+          {
+            "quantization": "Q2_K",
+            "size_bytes": 2183048896,
+            "files": [
+              "torenia-4b-Q2_K.gguf"
+            ],
+            "size": "2.0 GB"
+          },
+          {
+            "quantization": "Q3_K_S",
+            "size_bytes": 2343038656,
+            "files": [
+              "torenia-4b-Q3_K_S.gguf"
+            ],
+            "size": "2.2 GB"
+          },
+          {
+            "quantization": "Q3_K_M",
+            "size_bytes": 2571267776,
+            "files": [
+              "torenia-4b-Q3_K_M.gguf"
+            ],
+            "size": "2.4 GB"
+          },
+          {
+            "quantization": "Q3_K_L",
+            "size_bytes": 2759356096,
+            "files": [
+              "torenia-4b-Q3_K_L.gguf"
+            ],
+            "size": "2.6 GB"
+          },
+          {
+            "quantization": "Q4_0",
+            "size_bytes": 2901487296,
+            "files": [
+              "torenia-4b-Q4_0.gguf"
+            ],
+            "size": "2.7 GB"
+          },
+          {
+            "quantization": "IQ4_XS",
+            "size_bytes": 2906074816,
+            "files": [
+              "torenia-4b-IQ4_XS.gguf"
+            ],
+            "size": "2.7 GB"
+          },
+          {
+            "quantization": "Q4_K_S",
+            "size_bytes": 2925407936,
+            "files": [
+              "torenia-4b-Q4_K_S.gguf"
+            ],
+            "size": "2.7 GB"
+          },
+          {
+            "quantization": "IQ4_NL",
+            "size_bytes": 3010277056,
+            "files": [
+              "torenia-4b-IQ4_NL.gguf"
+            ],
+            "size": "2.8 GB"
+          },
+          {
+            "quantization": "Q4_K_M",
+            "size_bytes": 3098832576,
+            "files": [
+              "torenia-4b-Q4_K_M.gguf"
+            ],
+            "size": "2.9 GB"
+          },
+          {
+            "quantization": "Q5_0",
+            "size_bytes": 3427086016,
+            "files": [
+              "torenia-4b-Q5_0.gguf"
+            ],
+            "size": "3.2 GB"
+          },
+          {
+            "quantization": "Q5_K_S",
+            "size_bytes": 3427086016,
+            "files": [
+              "torenia-4b-Q5_K_S.gguf"
+            ],
+            "size": "3.2 GB"
+          },
+          {
+            "quantization": "Q5_K_M",
+            "size_bytes": 3528748736,
+            "files": [
+              "torenia-4b-Q5_K_M.gguf"
+            ],
+            "size": "3.3 GB"
+          },
+          {
+            "quantization": "Q6_K",
+            "size_bytes": 3985534656,
+            "files": [
+              "torenia-4b-Q6_K.gguf"
+            ],
+            "size": "3.7 GB"
+          },
+          {
+            "quantization": "Q8_0",
+            "size_bytes": 5157833280,
+            "files": [
+              "torenia-4b-Q8_0.gguf"
+            ],
+            "size": "4.8 GB"
+          },
+          {
+            "quantization": "BF16",
+            "size_bytes": 9695791680,
+            "files": [
+              "torenia-4b-BF16.gguf"
+            ],
+            "size": "9.0 GB"
+          }
+        ],
+        "quantization_recommendation": {
+          "method": "ファイル名と容量に基づく一般的なGGUFの選択目安。品質や速度はモデルごとに異なります。",
+          "balanced": {
+            "quantization": "Q4_K_M",
+            "size_bytes": 3098832576,
+            "files": [
+              "torenia-4b-Q4_K_M.gguf"
+            ],
+            "size": "2.9 GB",
+            "label": "バランス重視",
+            "reason": "容量と品質のバランスを取りやすい候補として選んでいます。実際の品質はモデルごとに異なります。"
+          },
+          "quality": {
+            "quantization": "Q5_K_M",
+            "size_bytes": 3528748736,
+            "files": [
+              "torenia-4b-Q5_K_M.gguf"
+            ],
+            "size": "3.3 GB",
+            "label": "品質重視",
+            "reason": "比較的多くの情報を保持する候補。必要メモリは増えます。"
+          },
+          "low_memory": {
+            "quantization": "Q3_K_M",
+            "size_bytes": 2571267776,
+            "files": [
+              "torenia-4b-Q3_K_M.gguf"
+            ],
+            "size": "2.4 GB",
+            "label": "省メモリ重視",
+            "reason": "比較的容量の小さい実用候補。品質低下とのトレードオフがあります。"
+          }
+        },
+        "memory_estimate": {
+          "basis_quantization": "Q4_K_M",
+          "model_file_size_gib": 2.89,
+          "system_ram_min_gib": 5.5,
+          "system_ram_recommended_gib": 8.0,
+          "full_gpu_vram_rough_gib": 4.5,
+          "note": "概算です。コンテキスト長、KVキャッシュ、GPUオフロード率、ランタイムの実装によって必要量は変わります。特に長いコンテキストでは追加メモリが必要です。"
+        },
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          },
+          {
+            "name": "Transformers",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグ内に関連記載があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "情報不足",
+            "basis": "コード特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "高",
+            "basis": "日本語対応を示す記載があります。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 15,
+        "gguf_files": [
+          {
+            "name": "torenia-4b-Q2_K.gguf",
+            "quantization": "Q2_K",
+            "size_bytes": 2183048896,
+            "size": "2.0 GB"
+          },
+          {
+            "name": "torenia-4b-Q3_K_S.gguf",
+            "quantization": "Q3_K_S",
+            "size_bytes": 2343038656,
+            "size": "2.2 GB"
+          },
+          {
+            "name": "torenia-4b-Q3_K_M.gguf",
+            "quantization": "Q3_K_M",
+            "size_bytes": 2571267776,
+            "size": "2.4 GB"
+          },
+          {
+            "name": "torenia-4b-Q3_K_L.gguf",
+            "quantization": "Q3_K_L",
+            "size_bytes": 2759356096,
+            "size": "2.6 GB"
+          },
+          {
+            "name": "torenia-4b-Q4_0.gguf",
+            "quantization": "Q4_0",
+            "size_bytes": 2901487296,
+            "size": "2.7 GB"
+          },
+          {
+            "name": "torenia-4b-IQ4_XS.gguf",
+            "quantization": "IQ4_XS",
+            "size_bytes": 2906074816,
+            "size": "2.7 GB"
+          },
+          {
+            "name": "torenia-4b-Q4_K_S.gguf",
+            "quantization": "Q4_K_S",
+            "size_bytes": 2925407936,
+            "size": "2.7 GB"
+          },
+          {
+            "name": "torenia-4b-IQ4_NL.gguf",
+            "quantization": "IQ4_NL",
+            "size_bytes": 3010277056,
+            "size": "2.8 GB"
+          },
+          {
+            "name": "torenia-4b-Q4_K_M.gguf",
+            "quantization": "Q4_K_M",
+            "size_bytes": 3098832576,
+            "size": "2.9 GB"
+          },
+          {
+            "name": "torenia-4b-Q5_0.gguf",
+            "quantization": "Q5_0",
+            "size_bytes": 3427086016,
+            "size": "3.2 GB"
+          },
+          {
+            "name": "torenia-4b-Q5_K_S.gguf",
+            "quantization": "Q5_K_S",
+            "size_bytes": 3427086016,
+            "size": "3.2 GB"
+          },
+          {
+            "name": "torenia-4b-Q5_K_M.gguf",
+            "quantization": "Q5_K_M",
+            "size_bytes": 3528748736,
+            "size": "3.3 GB"
+          },
+          {
+            "name": "torenia-4b-Q6_K.gguf",
+            "quantization": "Q6_K",
+            "size_bytes": 3985534656,
+            "size": "3.7 GB"
+          },
+          {
+            "name": "torenia-4b-Q8_0.gguf",
+            "quantization": "Q8_0",
+            "size_bytes": 5157833280,
+            "size": "4.8 GB"
+          },
+          {
+            "name": "torenia-4b-BF16.gguf",
+            "quantization": "BF16",
+            "size_bytes": 9695791680,
+            "size": "9.0 GB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 2.0 GB〜9.0 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「tkhshtsh0917/torenia-4B-GGUF」が更新されています。確認時点の指標は downloads=2,476、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは tkhshtsh0917/torenia-4B。用途タグは text-ranking。"
+        },
+        {
+          "title": "量子化・ファイル構成",
+          "text": "ファイル名から確認できた量子化方式は Q2_K, Q3_K_S, Q3_K_M, Q3_K_L, Q4_0, IQ4_XS, Q4_K_S, IQ4_NL, Q4_K_M, Q5_0, Q5_K_S, Q5_K_M, Q6_K, Q8_0, BF16。GGUFファイルは 15 件確認できました。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 2.0 GB〜9.0 GB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2026-12-31-a0ae0aed2185",
+      "date": "2026-12-31",
+      "title": "LM Studio、チェンジログにて「Bionic 1.2.7」を公開",
+      "source": "LM Studio Changelog",
+      "source_url": "https://lmstudio.ai/changelog/bionic-v1.2.7",
+      "category": "フロントエンド",
+      "priority": "中",
+      "summary": "ローカルLLM実行クライアントのLM Studioが、公式チェンジログにおいて「Bionic 1.2.7」を公開しました。デスクトップ環境におけるモデル管理や推論機能の改善や不具合修正が含まれています。",
+      "impact": "LM Studioを利用しているユーザーは、最新のBionic 1.2.7へアップデートすることで、より安定したローカルLLMの運用やUI操作が可能になります。",
+      "details": "公式の変更履歴ページによると、詳細な更新項目は提供されているものの、具体的な新機能の追加や破壊的変更については出典元のチェンジログを参照する必要があります。ローカル環境でのモデルのロードやチャット機能の安定性向上が期待されます。",
+      "tags": [
+        "LM Studio Changelog"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "LM Studio / Ollama",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-29-ee65ac4b8d59",
       "date": "2026-12-29",
