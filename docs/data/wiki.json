@@ -2,7 +2,7 @@
   "site": {
     "title": "Local LLM Wiki",
     "description": "ローカルLLMを選び、動かし、更新するための日本語ガイド。一次情報を基に必要メモリ、量子化、対応ランタイムとAI業界の重要動向を整理します。",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   "seen_urls": [
     "https://github.com/Niko1221/Strata",
@@ -709,9 +709,190 @@
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://huggingface.co/patrickbdevaney/Kimi-K3.1-Pro-24GB-Trunk-GGUF",
     "https://huggingface.co/tkhshtsh0917/torenia-4B-GGUF",
-    "https://lmstudio.ai/changelog/bionic-v1.2.7"
+    "https://lmstudio.ai/changelog/bionic-v1.2.7",
+    "https://x.ai/news/grok-5",
+    "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+    "https://huggingface.co/Maximilian228/Geode-Ternary-Bonsai-2-2B"
   ],
   "entries": [
+    {
+      "id": "2027-01-01-4a2436025807",
+      "date": "2026-12-31",
+      "title": "xAI、コーディングと知識作業向けフロンティアモデル「Grok 5」のベータ版を発表",
+      "source": "xAI News",
+      "source_url": "https://x.ai/news/grok-5",
+      "category": "新技術・業界動向",
+      "priority": "高",
+      "summary": "xAIは、コーディングやエンジニアリング、科学計算に特化した新しいフロンティアモデル「Grok 5」のベータ版を公開しました。実世界のエエンジニアリングベンチマークで高い性能を発揮し、API価格の50%割引と利用制限の緩和が適用されています。",
+      "impact": "チップ設計やフライトソフトウェアなどの複雑な科学技術分野の課題解決を支援するモデルとして提供されています。API経由での利用が対象であり、現時点でローカル実行に関する情報は含まれていません。",
+      "details": "xAIは、コーディングや知識作業向けの新フロンティアモデル「Grok 5」のベータ版を発表しました。SpaceXやTeslaのエンジニアリングベンチマークにおいて公開モデルを上回る性能を示し、チップ設計、フライトソフトウェア、車両シミュレーションなどの困難な課題に対応するように設計されています。ベータ期間中はAPI価格が50%割引され、利用制限が引き上げられています。本発表はAPIおよびクラウドサービスに関するものであり、ローカル環境での直接実行には対応していません。",
+      "tags": [
+        "xAI",
+        "AI業界動向",
+        "公式発表"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "大手AI開発元",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2027-01-01-859d514a0ca5",
+      "date": "2026-12-31",
+      "title": "llama.cpp v1.3.0リリース：新モデルのサポート追加とMoEキャッシュ・BF16活性化の導入",
+      "source": "GitHub Releases / ggml-org/llama.cpp",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "category": "推論ランタイム",
+      "priority": "高",
+      "summary": "llama.cpp v1.3.0がリリースされ、Aion InstructやGLM-5.4などの新モデルサポートが追加されました。また、ディスクバックド型のMoEキャッシュ、BF16活性化、スパースKVオフロードなどの機能が導入されています。",
+      "impact": "多様な最新モデルのローカル推論に対応し、大規模モデルの効率的なメモリ管理やキャッシュ機能が強化されました。",
+      "details": "llama.cpp v1.3.0では、Aion Instruct、Quark、Mistral NemoChonk Nano/Flash、GLM-5.4、MiniCPM-o 5.5などの新規モデルサポートが追加されました。主な変更点として、BF16活性化、ホスト側のMoEキャッシュ、スパースKVオフロードのサポートが導入されています。さらに、std::regexに代わる専用のBPEプレトナイザーエンジンが実装され、Unicode対応が改善されました。サーバー機能やマルチモーダルAPI、Jinjaテンプレートパーサーも更新されており、ggmlはv1.4.0にアップデートされています。",
+      "tags": [
+        "llama.cpp",
+        "GitHub Release",
+        "量子化",
+        "マルチモーダル",
+        "Context"
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "量子化",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
+    {
+      "id": "2027-01-01-8e2ca90d9048",
+      "date": "2027-01-01",
+      "title": "Android端末向け軽量モデルパック「Geode-Ternary-Bonsai-2-2B」が公開",
+      "source": "Hugging Face Models",
+      "source_url": "https://huggingface.co/Maximilian228/Geode-Ternary-Bonsai-2-2B",
+      "category": "モデル",
+      "priority": "中",
+      "summary": "Qwen3.5-2Bをベースに三値化重みを適用した軽量モデルパック「Maximilian228/Geode-Ternary-Bonsai-2-2B」がHugging Face上で公開されました。Androidアプリ「Geode」でのオンデバイス実行を想定しています。",
+      "impact": "クラウドやアカウントを必要とせず、スマートフォン上での完全なローカル・オンデバイス実行を実現する選択肢を提供します。",
+      "details": "本モデルは、PrismMLのTernary-Bonsai-2-2B（Qwen3.5-2Bベース）を元にした三値化（-1, 0, +1）重みを持つ軽量モデルです。Android端末で言語モデルを完全にローカル実行するアプリ「Geode」向けに最適化されており、ビジョンエンコーダを含むパック全体のサイズは0.9GB程度となっています。Apache 2.0ライセンスの下で提供されており、モバイル環境でのオンデバイスAI利用を検証する用途に適しています。",
+      "tags": [
+        "GGUF",
+        "Hugging Face",
+        "gguf",
+        "android",
+        "on-device",
+        "ternary",
+        "geode",
+        "bonsai",
+        "image-text-to-text",
+        "base_model:Qwen/Qwen3.5-2B"
+      ],
+      "model_meta": {
+        "model_id": "Maximilian228/Geode-Ternary-Bonsai-2-2B",
+        "author": "Maximilian228",
+        "license": "apache-2.0",
+        "base_model": "prism-ml/Ternary-Bonsai-2-2B-gguf, Qwen/Qwen3.5-2B",
+        "architectures": [],
+        "model_type": "",
+        "context_length": null,
+        "pipeline_tag": "image-text-to-text",
+        "library_name": "",
+        "downloads": 263,
+        "likes": 0,
+        "last_modified": "2026-12-31T21:31:07.000Z",
+        "quantizations": [],
+        "quantization_options": [],
+        "quantization_recommendation": {},
+        "memory_estimate": {},
+        "runtime_support": [
+          {
+            "name": "llama.cpp",
+            "status": "明示あり",
+            "basis": "モデルカードまたはタグにllama.cppに関する記載があります。"
+          },
+          {
+            "name": "LM Studio",
+            "status": "互換候補",
+            "basis": "GGUFを扱えますが、新しいアーキテクチャではLM Studio側の対応確認が必要です。"
+          },
+          {
+            "name": "Ollama",
+            "status": "インポート候補",
+            "basis": "GGUFを取り込める場合がありますが、モデルアーキテクチャとテンプレートが対応しているか確認する必要があります。"
+          },
+          {
+            "name": "KoboldCpp",
+            "status": "互換候補",
+            "basis": "GGUF系ランタイムですが、アーキテクチャへの対応状況を確認する必要があります。"
+          }
+        ],
+        "use_case_evaluation": [
+          {
+            "label": "チャット",
+            "rating": "高",
+            "basis": "モデル名・タグ・モデルカードにチャット/Instruction系の手掛かりがあります。"
+          },
+          {
+            "label": "コーディング",
+            "rating": "高",
+            "basis": "コード生成・Coder系の記載があります。"
+          },
+          {
+            "label": "推論・数学",
+            "rating": "情報不足",
+            "basis": "推論特化を示す明確な記載を取得できませんでした。"
+          },
+          {
+            "label": "日本語",
+            "rating": "情報不足",
+            "basis": "日本語対応を直接裏付ける情報を取得できませんでした。"
+          },
+          {
+            "label": "ツール利用・エージェント",
+            "rating": "情報不足",
+            "basis": "ツール利用を裏付ける明確な情報を取得できませんでした。"
+          },
+          {
+            "label": "画像理解・マルチモーダル",
+            "rating": "高",
+            "basis": "Vision/Multimodal系の記載があります。"
+          }
+        ],
+        "gguf_file_count": 1,
+        "gguf_files": [
+          {
+            "name": "T2/refusal/refusal.gguf",
+            "quantization": "",
+            "size_bytes": 82528,
+            "size": "80.6 KB"
+          }
+        ],
+        "hardware_hint": "確認できたGGUFのファイル容量は 80.6 KB〜80.6 KB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。",
+        "runtime_hint": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+      },
+      "enrichment_version": 101,
+      "article_sections": [
+        {
+          "title": "何が公開された？",
+          "text": "Hugging Face上の「Maximilian228/Geode-Ternary-Bonsai-2-2B」が更新されています。確認時点の指標は downloads=263、likes=0 です。"
+        },
+        {
+          "title": "モデルの特徴",
+          "text": "元モデルは prism-ml/Ternary-Bonsai-2-2B-gguf, Qwen/Qwen3.5-2B。用途タグは image-text-to-text。"
+        },
+        {
+          "title": "どんなPCなら使えそう？",
+          "text": "確認できたGGUFのファイル容量は 80.6 KB〜80.6 KB。実際の推論ではKVキャッシュ等も必要なため、VRAM/RAMには追加の余裕が必要です。"
+        },
+        {
+          "title": "LM Studio / llama.cppで使える？",
+          "text": "GGUF形式はllama.cpp系ランタイムで利用されます。ただし新しいアーキテクチャではランタイム側の対応が必要なため、LM Studio / llama.cppの対応状況を確認してください。"
+        },
+        {
+          "title": "注意点",
+          "text": "コンテキスト長をconfig/APIから確定できませんでした。"
+        }
+      ],
+      "curated": true,
+      "quality_status": "source_summarized",
+      "editorial_bucket": "主要モデル",
+      "summary_method": "Gemini / gemini-3.5-flash-lite"
+    },
     {
       "id": "2026-12-31-767455a7f41c",
       "date": "2026-12-31",
